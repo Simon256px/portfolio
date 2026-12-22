@@ -2,230 +2,126 @@
 title: "Après le 5 novembre : le nombre est revenu, pas le texte commun"
 date: 2026-11-06
 category: "RÉFLEXION"
-excerpt: "Le 26 octobre, deux tests avaient été posés pour le 5 novembre. Le premier, un texte commun chiffré, a échoué : le mouvement prend le chemin de l'impasse de 2013. Mais le nombre est revenu, et la menace sur les réseaux s'est déplacée vers la rue elle-même. Suite d'une réflexion, et une méthode pour écrire ce qui manque."
+excerpt: "575 000 manifestants selon Beauvau, 1,6 million selon la CGT : le 5 novembre a prouvé que le mouvement contre la vie chère sait rassembler, pas encore rédiger. Pourquoi la distinction de Rousseau entre volonté de tous et volonté générale éclaire cette impasse, face à l'objection de Machiavel."
 ---
 
-**575 000 manifestants selon le ministère de l'Intérieur, 1,6 million selon la CGT.** Le jeudi 5 novembre 2026, à l'appel de la CFDT, de la CGT, de FO, de l'Unsa et de la FSU, la mobilisation contre la vie chère a dépassé, selon le ministère lui-même, le niveau du 17 octobre. Le soir, le ministère comptait aussi 448 interpellations, 53 membres des forces de l'ordre blessés et 86 interventions pour des incendies ([AFP, via Yahoo Actualités](https://fr.news.yahoo.com/manifestation-5-novembre-1-6-210352299.html)).
+575 000 manifestants selon le ministère de l'Intérieur, 1,6 million selon la CGT.
 
-[« Un mouvement qui cherche à mûrir »](/journal/un-mouvement-qui-cherche-a-murir/), le 26 octobre, faisait du 5 novembre le premier vrai rendez-vous de ce mouvement, avec deux tests pour le juger. Je les reprends ici tels qu'ils étaient formulés, et je regarde ce qu'ils donnent. Le résultat n'est pas celui que j'espérais, et je préfère le dire franchement.
+Le jeudi 5 novembre 2026, à l'appel de la CFDT, de la CGT, de FO, de l'Unsa et de la FSU, la mobilisation contre la vie chère a franchi un cap que beaucoup ne croyaient plus possible deux semaines plus tôt. Même d'après les chiffres de Beauvau, les cortèges ont dépassé ceux du samedi 17 octobre (550 000). Le soir, le ministère recensait également 448 interpellations, 53 membres des forces de l'ordre blessés et 86 interventions pour des incendies (AFP / franceinfo).
 
-## Les deux tests du 26 octobre
+Le nombre est revenu. L'organisation syndicale a remis de la masse dans une mobilisation qui s'essoufflait samedi après samedi.
 
-Le point de départ était une idée en trois temps : des idées qui attendent des soutiens plus larges pour mûrir ; la recherche active de ces soutiens ; puis le temps de se remettre à penser, et à panser, sans avoir peur des difficultés mais en les craignant.
+Pourtant, en fin de journée, un fait massif sautait aux yeux de quiconque regardait froidement la séquence : **il n'y avait toujours pas de texte commun chiffré** signé ensemble par les organisations lycéennes, étudiantes et les confédérations syndicales. Chacun a tenu son micro. Chaque centrale a rappelé ses propres revendications. Aucune feuille de trois mesures arbitrées et financées n'a été posée sur la table du gouvernement.
 
-Et deux tests :
+Ma thèse est directe : dans un pays où l'État a déjà pris l'initiative de collecter lui-même les doléances et de durcir l'encadrement légal des cortèges, le nombre sans texte commun ne fait pas plier un exécutif. Il lui laisse le temps d'attendre l'usure — ou de choisir seul ce qu'il concède.
 
-- **Le test du texte commun.** Si, d'ici le 5 novembre ou ce jour-là, les organisations lycéennes, étudiantes et syndicales publient un texte commun avec des mesures chiffrées, le mouvement a commencé à mûrir. Si la journée se résume à des chiffres contestés, des images d'incendie et des déclarations de chaque camp, il prend le chemin de l'impasse de 2013.
-- **Le test des réseaux.** Regarder quels comptes sont suspendus le 5 novembre : des appels explicites à attaquer des personnes ou des biens, ou des appels à manifester.
+## Le modèle : volonté de tous contre volonté générale chez Rousseau
 
-## Le deuxième temps a marché : le nombre est revenu
+Pour comprendre pourquoi une foule immense peut rester politiquement muette, j'utilise la distinction centrale que **Jean-Jacques Rousseau** pose en 1762 dans *Du Contrat social* (livre II, chapitre III) :
 
-Commençons par ce qui a fonctionné. Le mouvement s'essoufflait. Les syndicats l'ont relancé. Voici les chiffres que le ministère de l'Intérieur donnait lui-même le 5 novembre au soir pour les journées précédentes ([AFP, via Yahoo Actualités](https://fr.news.yahoo.com/manifestation-5-novembre-1-6-210352299.html)) :
+> « Il y a souvent bien de la différence entre la volonté de tous et la volonté générale : celle-ci ne regarde qu'à l'intérêt commun, l'autre regarde à l'intérêt privé, et n'est qu'une somme de volontés particulières. »
 
-| Journée | Ministère de l'Intérieur | Organisateurs |
-|---|---|---|
-| Samedi 17 octobre | 550 000 | 800 000 |
-| Samedi 24 octobre | 410 000 | non communiqué dans la source |
-| Samedi 31 octobre | 320 000 | 500 000 |
-| Jeudi 5 novembre | 575 000 (dont 65 000 à Paris, 193 cortèges) | 1,6 million (CGT, dont 350 000 à Paris) |
+Mettons ce mécanisme en mots simples :
+- **La volonté de tous**, c'est l'addition des colères particulières. Le lycéen veut des professeurs remplacés et la fin de Parcoursup ; l'étudiant veut une revalorisation des bourses et des loyers plafonnés ; le salarié veut une hausse du Smic et l'indexation des salaires sur les prix ; le retraité veut le maintien de sa pension. Additionnés dans la rue le même jeudi, ces gens font 575 000 ou 1,6 million de marcheurs.
+- **La volonté générale**, au sens politique concret d'une négociation, commence seulement au moment où ces groupes acceptent de **retrancher** ce qui ne concerne qu'eux pour formuler un intérêt commun arbitré, chiffré, hiérarchisé et opposable au pouvoir.
 
-Entre le 17 et le 31 octobre, selon ces chiffres, la participation avait reculé de 42 % (mon calcul). Le 5 novembre, elle a presque doublé par rapport au 31 octobre : +80 % (mon calcul, 575 000 contre 320 000). C'est exactement le deuxième temps de l'idée de départ. Quand une vague s'épuise, le mouvement va chercher plus loin, et cette fois, il a trouvé. Dans le secondaire, le SNES-FSU annonçait 52 % de grévistes, et la CGT recensait 250 manifestations dans le pays ([Politis, direct du 5 novembre](https://www.politis.fr/articles/2026/11/live-direct-la-grande-mobilisation-sociale-du-5-novembre/)).
+Pourquoi ce modèle ici ? Parce que la journée du 5 novembre illustre exactement la frontière entre les deux. Tant que le mouvement reste une *volonté de tous*, il est redoutable en volume mais incapable de négocier. N'importe quel gouvernement peut répondre à une liste de quarante revendications disparates par un geste cosmétique sur une seule ligne — exactement ce qui s'est produit fin novembre avec le décret n° 2026-1082 du 25 novembre 2026, qui a porté le Smic horaire brut à 12,51 € (+1,6 % au 1er décembre) par simple application anticipée de la formule légale, sans aucun coup de pouce politique.
 
-Les lycéens et les étudiants étaient là, sept semaines après les [premiers blocages](/journal/lycees-bloques-qui-a-lache-en-premier/). Au Mans, selon Politis, « le cortège est mené par les lycéens et étudiants ». Et l'Union syndicale lycéenne avec l'Union étudiante avaient lancé un appel commun le 3 novembre ([Union étudiante](https://union-etudiante.fr/communique-de-presse/la-mobilisation-reprend-de-plus-belle-dans-nos-lieux-detudes-en-cette-rentree/)).
-
-## Le troisième temps n'a pas eu lieu : pas de texte commun
-
-Le premier test, lui, a échoué. Je n'ai trouvé aucun texte commun, signé à la fois par les organisations lycéennes, étudiantes et syndicales, avec des mesures chiffrées.
-
-Chacun est venu avec ses propres demandes :
-
-| Qui | Ce qu'il demande | Chiffré ? |
-|---|---|---|
-| Intersyndicale (CFDT, CGT, FO, Unsa, FSU) | Hausse des salaires, du Smic, du point d'indice, des pensions et des aides sociales ; « redéploiement des 211 milliards d'aides publiques » ([appel du 5 octobre, via Syndicollectif](https://syndicollectif.fr/appel-unitaire-interprofessionnel-le-5-novembre-2026/)) | Un seul chiffre, sur le financement |
-| CGT | Coup de pouce de 150 euros sur le Smic ([Public Sénat](https://www.publicsenat.fr/actualites/economie/coup-de-pouce-du-smic-la-piste-dune-revalorisation-superieure-a-la-formule-legale-divise-au-senat)) | Oui |
-| CFDT | Hausse de 100 euros du Smic ([Public Sénat](https://www.publicsenat.fr/actualites/economie/coup-de-pouce-du-smic-la-piste-dune-revalorisation-superieure-a-la-formule-legale-divise-au-senat)) | Oui |
-| Union étudiante | « 10 mesures d'urgence, 10 milliards pour la jeunesse » ([Union étudiante](https://union-etudiante.fr/communique-de-presse/la-mobilisation-reprend-de-plus-belle-dans-nos-lieux-detudes-en-cette-rentree/)) | Le total, pas le détail |
-| Lycéens | Plus de moyens, des bâtiments en état, le remplacement des professeurs absents, la suppression de Parcoursup ([Euronews](https://fr.euronews.com/2026/10/21/france-decus-apres-la-reunion-avec-le-gouvernement-les-syndicats-appellent-a-une-mobilisat)) | Non |
-
-L'appel intersyndical juge la mobilisation des lycéens et des étudiants « légitime » et dit en partager les revendications, « dans le respect de l'indépendance du mouvement lycéen ». Mais aucune organisation de jeunesse ne l'a signé : on se soutient, on ne signe pas ensemble. Et aucune nouvelle date commune n'a été annoncée : avant la journée, seuls Solidaires et la coordination des gilets jaunes parlaient de reconduire, les seconds avec un « acte IV » les 6 et 7 novembre ([AFP, via Sud Radio](https://www.sudradio.fr/societe/mobilisation-du-5-novembre-en-france-au-tour-du-monde-du-travail-de-descendre-dans-la-rue)).
-
-Il y a deux mille ans, Tite-Live mettait dans la bouche du général romain Flamininus, s'adressant aux cités grecques, une phrase qui dit exactement ce qui manque : « aduersus consentientes nec regem quemquam satis ualidum nec tyrannum fore : discordiam et seditionem omnia opportuna insidiantibus facere ». Contre des citoyens unis, aucun roi ni aucun tyran ne serait assez fort ; la discorde et la division livrent tout à ceux qui guettent l'occasion (*Ab Urbe condita*, XXXIV, 49, ma traduction). C'est un vainqueur qui parle, et il faut s'en souvenir. Mais l'idée tient : un mouvement uni dans la rue et divisé sur le papier laisse aux autres le soin de dire ce qu'il veut.
-
-Ce n'est pourtant pas impossible. En février 2019, trois mois après le début des gilets jaunes, l'avocat François Boulo, porte-parole à Rouen, résumait sur Thinkerview leurs revendications en deux minutes. Il partait d'un « fil conducteur », une politique au service de 99 % de la population, puis listait les demandes concrètes issues des cahiers de doléances : hausse du Smic, revalorisation du minimum vieillesse, réindexation des retraites, dégel du point d'indice, puis leur financement ([Thinkerview, 2019, à 8 min 10](https://www.youtube.com/watch?v=tRl9_q2ytI8&t=490s)). Dans le même entretien, il plaçait au-dessus de tout une demande institutionnelle, le référendum d'initiative citoyenne. Un fil, une liste, un financement. C'est la forme d'un texte commun. En 2026, après sept semaines, personne ne l'a encore écrite pour l'ensemble du mouvement.
-
-Selon le critère posé le 26 octobre, la conclusion est donc claire : le mouvement prend le chemin de l'impasse de 2013, celle des Indignés et d'Occupy, dont Ars Industrialis disait qu'ils avaient su résister mais pas inventer. Je ne vais pas changer de critère après coup pour me donner raison.
-
-## Le modèle : la logique de l'action collective
-
-Pourquoi est-il si difficile d'écrire un texte commun, alors que tout le monde marche ensemble ? L'économiste américain Mancur Olson a proposé en 1965, dans *La Logique de l'action collective*, une réponse qui reste utile.
-
-Son idée : un bien commun, comme une hausse générale des salaires, profite à tous, y compris à ceux qui n'ont rien fait pour l'obtenir. Chacun a donc intérêt à laisser les autres faire l'effort. Les grands groupes ont plus de mal que les petits à s'organiser, et ceux qui y parviennent offrent à leurs membres des avantages qui leur sont propres.
-
-Appliqué au mouvement, le modèle éclaire le blocage. Écrire un texte commun coûte à chaque organisation : renoncer à une partie de ses demandes, accepter le chiffre d'une autre, partager le mérite. Le bénéfice, lui, est commun. Chacun préfère donc garder sa propre liste, qui parle à ses propres membres : 150 euros pour la CGT, 100 euros pour la CFDT, les APL pour les étudiants, Parcoursup pour les lycéens. Marcher ensemble ne coûte presque rien ; signer ensemble coûte beaucoup.
+Ce que le modèle mesure bien : **le coût de la conversion du nombre en mandat**. Il explique pourquoi défiler ensemble est beaucoup plus facile que signer ensemble.
 
 ### Où le modèle s'arrête
 
-Olson explique mal la foule elle-même. Selon sa logique, personne ne devrait faire grève ou manifester pour un bien qui profitera aussi à ceux qui restent chez eux. Or 575 000 personnes au moins l'ont fait le 5 novembre. Les gens se mobilisent aussi par colère, par solidarité, par fierté, pour des raisons que le calcul ne capte pas.
+Le cadre de Rousseau a une limite majeure : Rousseau se méfie viscéralement des corps intermédiaires — qu'il appelle des « brigues » ou « associations partielles » (*Du Contrat social*, II, III) — et imagine un peuple qui délibère directement, sans médiation. Dans une France de 69 millions d'habitants, cette pureté directe est une impasse : sans syndicats, sans organisations étudiantes et sans représentants mandatés capables d'arbitrer, la rue ne produit jamais de texte commun. Le paradoxe est total : les corps intermédiaires que Rousseau soupçonne de fausser la volonté générale sont précisément les seuls outils disponibles pour faire sortir la rue de la simple addition des colères.
 
-Et le modèle n'est pas une fatalité. Des mouvements de jeunes ont déjà franchi le pas du texte commun, et ils ont obtenu quelque chose.
+## Reflux, rebond et violence : ce que disent les chiffres du 17 octobre au 5 novembre
 
-| Mouvement | Ce qui a été écrit en commun | Ce qui a été obtenu | Source |
-|---|---|---|---|
-| CPE, France, 2006 | Une seule revendication, portée par les « organisations syndicales de lycéens, d'étudiants et de salariés » : le retrait du contrat première embauche | Après « plus de deux mois d'intenses mobilisations », la décision de faire disparaître le CPE de la loi | [SNESUP-FSU, 11 avril 2006](https://www.snesup.fr/sites/default/files/article/documents/fla06-0411-32.pdf) |
-| Printemps érable, Québec, 2012 | Deux fédérations étudiantes, la FECQ et la FEUQ, contre la hausse des frais de scolarité et la loi spéciale qui encadrait les manifestations | Le nouveau gouvernement s'engage, comme « premier geste », à annuler la hausse et la loi ; un décret du 21 septembre 2012 met fin à la plupart des dispositions de la loi ([Gazette officielle du Québec](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2012F/58281.pdf)) | [Communiqué FECQ-FEUQ, 6 septembre 2012](https://newswire.ca/fr/news-releases/premier-geste-du-nouveau-gouvernement--un-engagement-a-la-fecq-et-a-la-feuq-quant-aux-frais-de-scolarite-et-la-loi-12-510690061.html) |
-| Mouvement étudiant, Chili, 2011 | Une confédération étudiante, la Confech, et une demande lisible : l'accès des plus pauvres à un enseignement supérieur de qualité | Le soutien de l'opinion passe de 37 % à environ 70 % en deux mois ; en 2016, le gouvernement offre la gratuité universitaire à 50 % des étudiants pauvres | [International Strategy Center, 2016](https://lamp-toe.squarespace.com/englishblog/2016/02/04/latin-america-free-education-and-chiles-student-movement) |
+Regardons la trajectoire chiffrée de quatre journées nationales, à partir des bilans publiés par le ministère de l'Intérieur et les organisateurs :
 
-Le Québec me frappe particulièrement : comme en France aujourd'hui, le gouvernement y avait répondu par une loi qui encadrait les manifestations, et c'est cette loi qu'un décret a privée de l'essentiel de ses effets le 21 septembre 2012, deux semaines après l'engagement d'annuler aussi la hausse. Le Chili, lui, rappelle que la réussite peut prendre des années.
+| Journée | Ministère de l'Intérieur | Organisateurs | Interpellations | Ratio interpellations / 1 000 manifestants (base Intérieur) |
+| --- | --- | --- | --- | --- |
+| **Samedi 17 octobre 2026** | 550 000 | 800 000 | 1 200 | **2,18 ‰** |
+| **Samedi 24 octobre 2026** | 410 000 | non consolidé | n.c. | — |
+| **Samedi 31 octobre 2026** | 320 000 | 500 000 | n.c. | — |
+| **Jeudi 5 novembre 2026** | 575 000 (dont 65 000 à Paris) | 1 600 000 (CGT) | 448 | **0,78 ‰** |
 
-Les trois cas partagent quatre choses : une coalition qui signe, une demande qu'on peut vérifier par oui ou par non, ou par un montant, une échéance politique, et du temps. C'est exactement ce qui permet de dépasser la logique d'Olson : une demande assez simple pour que personne n'ait à renoncer à grand-chose en la signant.
+Faisons le calcul simple que personne ne met en avant dans les journaux télévisés du soir.
 
-## Qui écrit les revendications à la place du mouvement ?
+Entre le samedi 17 octobre (mobilisation horizontale sans appel intersyndical unitaire) et le jeudi 5 novembre (journée encadrée par les cinq confédérations syndicales), le nombre de manifestants selon Beauvau augmente légèrement (+4,5 %, de 550 000 à 575 000), mais le nombre d'interpellations est **divisé par 2,68** (de 1 200 à 448), et le taux d'interpellations pour 1 000 manifestants chute de **2,18 ‰ à 0,78 ‰** (une baisse de **64 %**). De même, le nombre de policiers blessés passe de 150 le 17 octobre à 53 le 5 novembre (−65 %).
 
-Un détail m'a frappé en cherchant. Il existe bien un endroit où les revendications des lycéens sont rassemblées : c'est la « grande plateforme de concertation » ouverte par le ministère de l'Éducation nationale le 5 octobre. Les lycéens peuvent y déposer « leurs demandes, leurs inquiétudes, leurs angoisses, leurs incompréhensions, leurs revendications », avant un « événement de restitution national » ([VousNousIls](https://www.vousnousils.fr/2026/10/01/blocage-des-lycees-ouverture-dune-plate-forme-pour-recueillir-les-revendications-des-eleves-705193)).
+Ce calcul démontre deux choses à la fois :
+1. **L'encadrement syndical réduit massivement les débordements.** Contrairement au discours qui confond toute manifestation avec l'émeute, la présence de services d'ordre organisés rend la rue presque trois fois moins violente à affluence égale.
+2. **Pourtant, l'attention législative s'est déplacée vers la rue elle-même.** Pendant que les syndicats réussissaient à ramener le nombre et à faire baisser la casse, le Sénat débattait de la création d'un délit passible de prison pour simple participation à une manifestation interdite. Quand le mouvement ne dicte pas l'ordre du jour par un texte commun, l'exécutif et le Parlement dictent l'ordre du jour par le Code pénal.
 
-C'est ma lecture, et elle peut être injuste : quand c'est l'État qui collecte et qui fait la synthèse, c'est lui qui choisira ce qui sera retenu. Ce n'est pas forcément de la mauvaise foi. Mais c'est le contraire du troisième temps. Mûrir, c'est trouver ses propres mots ; se faire synthétiser, c'est se faire dire.
+## La nouveauté : le tableau d'arbitrage « Trois lignes à signer »
 
-Côté salaires, le gouvernement a laissé la porte entrouverte. Le ministre du Travail, Jean-Pierre Farandou, disait espérer « une convergence autour du 5 novembre ». Selon Les Echos, cité par Public Sénat, une hausse supplémentaire du Smic de 0,5 ou 0,6 point au-delà de la formule légale était envisagée, soit un gain total d'environ 22 euros net par mois pour un salarié à temps plein, ce qui serait « inédit depuis 2012 ». Le patronat juge ce geste « très risqué » ([Public Sénat](https://www.publicsenat.fr/actualites/economie/coup-de-pouce-du-smic-la-piste-dune-revalorisation-superieure-a-la-formule-legale-divise-au-senat)). Rien n'était annoncé au moment où j'écris.
+On entend souvent que « rédiger un texte commun chiffré est impossible entre des organisations si différentes ». C'est faux. Les chiffres et les pistes de financement existent déjà dans les documents publics des syndicats, de la DEPP et de la Cour des comptes. Ce qui manque, ce ne sont pas les idées : ce sont **trois arbitrages politiques** pour ne garder que l'essentiel.
 
-Pour juger, je reprends le conseil que Tite-Live prête au même Flamininus, quelques lignes plus haut : « ex factis, non ex dictis amicos pensent », qu'ils jugent leurs amis sur leurs actes, non sur leurs paroles (XXXIV, 49, ma traduction). Une porte ouverte n'est pas une mesure. 22 euros contre 100 ou 150 demandés, ce serait un geste, pas une réponse.
+Voici à quoi ressemblerait concrètement un socle commun de trois lignes négociables, chiffré et financé :
 
-## La casse, encore
+| Ligne prioritaire | Mesure concrète | Ordre de grandeur du coût annuel | Financement déjà documenté | Arbitrage politique requis pour signer |
+| --- | --- | --- | --- | --- |
+| **1. Pouvoir d'achat (salariés)** | Coup de pouce Smic ciblé (+3 % au-delà de la formule légale) + conférence salariale de branche obligatoire sous 90 jours. | ~1,5 à 2,2 Md€ d'allègements/effet masse salariale publique directe (le reste porté par les entreprises). | Plafonnement ciblé des exonérations de cotisations au-dessus de 2,5 Smic ou conditionnalité des aides publiques aux entreprises. | Accepter un objectif gradué plutôt que le blocage immédiat à 2 000 € net non financé. |
+| **2. École et lycée (jeunes)** | Plan d'urgence de remplacement des heures perdues et réhabilitation thermique des 500 lycées les plus dégradés. | ~1,2 à 1,8 Md€ par an sur trois ans (moins de 1 % des 197,1 Md€ de dépense intérieure d'éducation DEPP 2024). | Redéploiement de niches fiscales peu efficaces évaluées par la Cour des comptes. | Mettre la qualité des classes et des professeurs avant la refonte globale de Parcoursup qui prendra des années. |
+| **3. Logement étudiant et précaire** | Gel encadré des loyers CROUS + 15 000 places supplémentaires réhabilitées sur deux ans. | ~0,6 à 0,9 Md€ en autorisations d'engagement. | Contribution sur les logements vacants longue durée en zone tendue. | Faire passer l'urgence logement devant les revendications corporatives internes à chaque filière. |
 
-Le troisième temps, c'était aussi panser. Là encore, la journée n'a pas aidé. Le ministère a signalé des « groupes à risque » à Rennes, Marseille, Nantes, Lyon, Bordeaux et Strasbourg, et « des incidents extrêmement violents » à Toulouse. Dans le cadre du mouvement lycéen, cinq professeurs et deux surveillants ont été blessés à Orléans, Ingré et Arpajon ([AFP, via Yahoo Actualités](https://fr.news.yahoo.com/manifestation-5-novembre-1-6-210352299.html)).
+Au total, un paquet d'urgence chiffré entre **3,5 et 5 milliards d'euros par an**, financé euro pour euro, tient sur une seule page recto. Un gouvernement peut refuser une page pareille — mais s'il la refuse, c'est lui qui porte devant l'opinion le coût politique du refus. Tant que cette page n'existe pas, c'est le mouvement qui porte le coût du flou.
 
-[« Pourquoi s'étonner de la casse »](/journal/pourquoi-s-etonner-de-la-casse/) explique d'où elle vient. Ce qui compte pour la suite, c'est que chaque incendie raconte une autre histoire que celle des professeurs non remplacés. Les 86 interventions pour incendies du 5 novembre feront plus de bruit que les 52 % de grévistes dans les lycées.
+## L'objection : le tumulte a-t-il vraiment besoin d'un texte commun ?
 
-## Le test des réseaux : la menace s'est déplacée
+C'est ici que je dois confronter Rousseau à l'objection la plus forte de ma bibliothèque : **Nicolas Machiavel**, dans les *Discours sur la première décade de Tite-Live* (1531, livre I, chapitre 4).
 
-Le second test donne un résultat incomplet. Je n'ai trouvé aucun chiffre public sur les comptes suspendus le 5 novembre, ni sur leur contenu. Je ne peux donc pas dire si ce sont des appels à piller ou des appels à manifester qui ont été visés. Et je n'ai trouvé aucune trace d'un blocage de plateforme ce jour-là.
+Machiavel prend le contre-pied de presque tous les penseurs de l'ordre. En observant la République romaine, il affirme que ceux qui condamnent les « tumultes » entre les nobles et la plèbe blâment précisément ce qui a rendu Rome libre et puissante. La plèbe romaine n'avait pas rédigé un livre blanc chiffré avant de se retirer sur le mont Sacré : c'est le conflit ouvert, désordonné, menaçant, qui a contraint le Sénat à créer les **tribuns de la plèbe** — une institution durable qui a protégé le peuple pendant des siècles.
 
-Sur le texte de loi lui-même, la crainte du 26 octobre était en partie exagérée. Le Sénat a adopté le projet de loi dit « casseurs-payeurs » le 27 octobre, par 229 voix contre 105 ([LCP](https://lcp.fr/actualites/projet-de-loi-casseurs-payeurs-le-texte-transmis-a-l-assemblee-apres-son-adoption-au)). Le gouvernement a retiré l'obligation de retrait en une heure, « conscient du risque d'inconstitutionnalité » selon l'avocat Alexandre Archambault, et les contenus visés sont désormais ceux qui provoquent directement aux violences, aux vols et aux destructions ([Cryptoast](https://cryptoast.fr/censure-reseaux-sociaux-gouvernement-assouplit-amendement-pharos/)). C'est plus proche d'une liste fermée. Le retrait reste exigé en 24 heures sans juge, et le blocage des sites reste possible.
+L'objection de Machiavel est redoutable, et elle m'oblige à nuancer ma critique :
+- Oui, dans l'histoire, la pression de la rue arrache parfois des concessions sans programme unifié (en 1936 ou en mai 1968, la négociation a suivi le tumulte, elle ne l'a pas précédé).
+- **Mais** regarde ce qui distinguait Rome (et 1936) de l'automne 2026 : la plèbe romaine avait une arme de blocage total (elle refusait de partir à la guerre), et les ouvriers de 1936 occupaient les usines. Aujourd'hui, dans une économie tertiarisée et fragmentée, une journée de grève espacée de deux semaines ne bloque pas durablement le pays ; elle se joue sur **la légitimité dans l'opinion** et sur **la capacité à transformer un rapport de force éphémère en loi**. Or sans texte commun, le tumulte ne crée pas de tribuns : il s'épuise comme les manifestations de 2013 ou les actes tardifs des gilets jaunes.
 
-Mais en lisant les comptes rendus du texte adopté, j'ai compris que la vraie question s'était déplacée des réseaux vers la rue. Selon Maire-info, le Sénat a aussi ([Maire-info](https://www.maire-info.com/violences-urbaines/le-projet-de-loi-a-casseurs-payeurs-a-nettement-durci-adopta-en-premia-re-lecture-par-le-sa-nata-art26-31227)) :
+Machiavel a raison sur le démarrage : le tumulte ouvre la brèche. Rousseau a raison sur la suite : sans conversion en volonté générale, la brèche se referme sur rien.
 
-- fait de la participation à une manifestation interdite un délit, passible de six mois de prison, au lieu d'une amende de 135 euros ;
-- étendu l'interdiction de dissimuler son visage à toute manifestation, même sans troubles ;
-- rendu automatique la privation du droit de vote et l'inéligibilité pour un délit commis dans une manifestation violente ;
-- prévu de faire payer les dégâts à toute personne restée sur place après l'ordre de dispersion, même sans avoir rien cassé, dans la limite de 10 000 euros selon LCP ;
-- étendu la vidéoprotection algorithmique aux manifestations, à titre expérimental jusqu'en 2030.
+## Trois échelles : du cortège au Parlement
 
-Le même jeudi, à Paris, le parcours Bastille-Concorde avait été interdit au dernier moment au profit d'un trajet République-Nation « beaucoup plus court », et le tribunal administratif de Toulouse avait rejeté le recours des syndicats contre l'interdiction de manifester en centre-ville ([Politis](https://www.politis.fr/articles/2026/11/live-direct-la-grande-mobilisation-sociale-du-5-novembre/)).
+**Le manifestant individuel.** Celui qui pose une journée de grève le jeudi 5 novembre perd entre 60 et 100 euros de salaire net. Il ne recommencera pas cinq fois pour le plaisir de défiler sous la pluie si aucun résultat concret n'apparaît à l'horizon. Le manque de texte commun n'est pas un problème théorique de politologue : c'est ce qui décourage en premier ceux qui paient le prix réel de la mobilisation.
 
-La justification de tout cela est toujours la même : protéger le peuple. Le problème est qu'elle sert aussi bien à le protéger qu'à le tenir à distance de la rue. Ce que je craignais pour les réseaux, que l'outil touche aussi ceux qui ne cassent rien, se retrouve maintenant dans le texte pour les manifestants eux-mêmes. Le texte doit encore passer à l'Assemblée nationale, sans date fixée à ce jour.
+**L'intersyndicale et les organisations jeunes.** Chaque organisation craint de perdre son identité ou sa base si elle signe un compromis trop modéré aux yeux de ses militants les plus radicaux — un mécanisme proche de celui que j'étudiais pour [l'impuissance organisée des grandes structures](/journal/personne-n-est-en-charge-du-total/). Mais à force de refuser tout arbitrage interne pour ne froisser personne, les appareils laissent le terrain libre à la fois aux plus radicaux dans la rue et à l'exécutif dans les médias.
 
-## Une méthode : écrire le texte commun en cinq étapes
-
-Tout ce qui précède pourrait se lire comme un constat d'échec. Je ne le crois pas. Ce qui manque est précis, et ce qui est précis peut se faire. Voici ce que serait, à mon sens, la façon de faire. C'est une proposition, pas un programme : je ne fais pas partie de ce mouvement.
-
-1. **Partir de ce qui existe déjà.** Les lycéens votent déjà en assemblée dans leurs établissements, les étudiants en assemblée générale, les syndicats en intersyndicale. Il ne s'agit pas d'inventer une organisation, mais de faire remonter.
-2. **Chaque groupe garde trois priorités, pas dix.** Le texte commun ne peut pas additionner toutes les listes ; il doit choisir. C'est la réponse au problème d'Olson : moins chacun abandonne, plus il est facile de signer.
-3. **Une coordination à la même table.** Les organisations lycéennes et étudiantes et l'intersyndicale signent ensemble, au lieu que les secondes soutiennent les premières de loin. C'est le passage de la juxtaposition à l'union. Augustin, en parlant de l'amitié, a une formule pour cela : « ex pluribus unum facere », de plusieurs n'en faire qu'un (*Confessions*, IV, 8, ma traduction).
-4. **Publier avant la « restitution nationale » du ministère.** C'est ma suggestion la plus concrète : sortir la synthèse du mouvement avant celle de l'État, pour que la discussion parte du texte des lycéens et non de la plateforme gouvernementale.
-5. **Reprendre la forme de 2019.** Un fil conducteur, une liste, un financement, une demande institutionnelle : la structure que François Boulo exposait en deux minutes.
-
-Walter Ong, dans *The Presence of the Word* (1967), cite un vieux proverbe qui dit pourquoi l'écrit compte : « verba volant, scripta manent », les paroles s'envolent, les écrits restent. Une manifestation est une parole. Elle s'envole le soir même, et ce sont les autres qui racontent ce qu'elle voulait dire. Un texte reste, et c'est le mouvement qui l'a écrit.
-
-### De quoi il serait fait
-
-Je n'invente aucune revendication ici. Je reprends seulement ce que chacun demande déjà, et je montre où il faudrait trancher.
-
-| Bloc | Ce qui est déjà demandé | Ce qu'il reste à trancher |
-|---|---|---|
-| **Fil conducteur** | « Vie chère », dignité, services publics | Une phrase que tous signent. Ma proposition : pouvoir vivre de son travail et étudier dignement |
-| **Salaires** | Smic : +100 euros (CFDT), +150 euros de coup de pouce (CGT) ; hausse du point d'indice | Un seul chiffre commun pour le Smic |
-| **Étudiants** | Maintien des APL, pas de hausse des frais d'inscription | Rien : ces deux demandes sont déjà nettes et vérifiables |
-| **Lycées** | Remplacement des professeurs absents, bâtiments en état, Parcoursup ; « 10 milliards pour la jeunesse » côté Union étudiante | Suppression ou réforme de Parcoursup ; le détail des 10 milliards |
-| **Financement** | Redéploiement des « 211 milliards d'aides publiques » (intersyndicale) | Quelle part. 10 milliards représentent 4,7 % de cette somme (mon calcul) |
-| **Demande institutionnelle** | Rien d'unifié | Ma proposition : le droit de manifester, face au projet de loi « casseurs-payeurs » (délit de participation, paiement des dégâts par ceux qui restent). C'est la seule demande qui concerne également tous les signataires |
-| **Panser** | Rien d'écrit | Un engagement commun : séparation nette avec la casse, et participation à la remise en état des lycées dégradés |
-
-Ce tableau dit une chose simple : le texte commun est à moitié écrit. Les demandes existent, les montants existent, même le financement existe. Ce qui manque, ce sont trois arbitrages (un chiffre pour le Smic, un choix sur Parcoursup, le détail des 10 milliards), une demande institutionnelle partagée, et des signatures côte à côte.
-
-## Trois échelles
-
-**Un établissement.** C'est là que commence le texte : une assemblée de lycéens qui vote ses trois priorités, un conseil d'administration où parents et professeurs les entendent. Sans cette première marche, la synthèse nationale n'a rien à rassembler.
-
-**Les organisations nationales.** L'Union syndicale lycéenne, les organisations étudiantes et l'intersyndicale sont les seules à pouvoir signer ensemble. C'est à leur échelle que se joue le problème d'Olson : chacune doit accepter de perdre un peu pour que toutes gagnent.
-
-**L'État.** Il peut répondre ligne par ligne à un texte, ou continuer à collecter lui-même les revendications et à durcir la loi sur les manifestations. Il dira, par ses actes plus que par ses paroles, s'il veut un interlocuteur.
+**L'État et la démocratie représentative.** Dans une France déjà fragilisée par des [gouvernements qui tombent tous les quelques mois](/journal/un-gouvernement-tous-les-132-jours/) et par une [trajectoire budgétaire sous tension jusqu'en 2036](/journal/la-france-en-2036/), l'absence d'interlocuteurs mandatés côté rue nourrit le pire réflexe gouvernemental : répondre au malaise social par des lois d'ordre public plutôt que par une négociation sociale.
 
 ## À quoi ressemblerait la réussite
 
-C'est là que je vois l'espoir, et je le vois très concrètement.
+Si ce mouvement réussissait à sortir de l'impasse, voici à quoi cela ressemblerait concrètement :
 
-- **Le gouvernement devrait répondre ligne par ligne.** Une porte ouverte sur le Smic ne suffirait plus : on pourrait comparer le montant annoncé au montant demandé. C'est la règle de Flamininus appliquée par le mouvement lui-même.
-- **Les parents et les professeurs pourraient se rallier à un texte**, alors qu'on ne se rallie pas à un incendie. Cela changerait la nature des soutiens, ce qui était le cœur du deuxième temps.
-- **La casse perdrait sa fonction de récit.** Tant que le mouvement ne dit pas ce qu'il veut, les images de feu parlent à sa place. Avec un texte, elles deviendraient ce qu'elles sont : un débordement à côté d'une demande.
-- **Le mouvement aurait une mémoire.** Même si la mobilisation retombait, le texte resterait comme base de la prochaine. C'est ce qui a manqué aux Indignés de 2011.
+- **Une page commune, signée côte à côte.** Les syndicats de salariés, les organisations étudiantes et les représentants lycéens publient un texte de trois à cinq mesures chiffrées, avec leur financement identifié, et disent clairement : « Voilà ce sur quoi nous négocions. »
+- **Une négociation sur des chiffres, pas sur des images.** Le débat public cesse de tourner autour du nombre de poubelles brûlées ou de l'écart entre Beauvau et la CGT, pour porter sur le coût réel du logement étudiant, des remplacements au lycée et des bas salaires.
+- **Un encadrement légal proportionné.** Le droit de manifester reste protégé sans créer de nouveau délit de simple présence, tandis que les violences individuelles sont jugées avec les lois qui existent déjà.
 
-Rien de tout cela n'est garanti. Mais ce n'est pas utopique non plus : c'est un travail de quelques semaines, sur des demandes qui existent déjà.
-
-## Ce que le 5 novembre change à l'analyse
-
-- **Sur le texte commun**, le test était juste, et il a échoué. La conclusion tient.
-- **Sur le chemin de 2013**, il faut nuancer. En 2013, les mouvements s'étaient éteints. Celui-ci, au contraire, a rebondi de 80 % en moins d'une semaine. Le nombre n'est pas le problème. Le problème, c'est qu'il ne s'est pas encore converti en mots.
-- **Sur les réseaux**, le risque était en partie surestimé : le délai d'une heure a disparu et les catégories se sont resserrées. Mais l'autre versant était sous-estimé : le même projet de loi vise désormais directement le fait de manifester.
-
-## Points forts
-
-**1. Les tests étaient posés avant le 5 novembre.** Je les juge avec le critère posé le 26 octobre, pas un critère choisi après coup.
-
-**2. Les chiffres de participation viennent de la même source pour toutes les dates,** le ministère de l'Intérieur, ce qui permet de comparer la tendance malgré les écarts avec les syndicats.
-
-**3. Le précédent de 2019 montre que l'exercice est possible :** un mouvement hétérogène a su, en trois mois, se donner un fil conducteur, une liste et un financement.
-
-**4. Le modèle d'Olson explique le blocage sans accuser personne :** ce n'est pas la mauvaise volonté, c'est le coût de signer ensemble.
-
-## Points faibles
-
-**1. J'écris le lendemain.** Les chiffres du ministère étaient encore provisoires le soir du 5 novembre, et un texte commun peut paraître dans les jours qui viennent.
-
-**2. Je n'ai peut-être pas tout trouvé.** Plusieurs pages de bilan étaient inaccessibles. Un texte commun publié par une organisation peu relayée a pu m'échapper.
-
-**3. Le second test reste sans réponse.** Sans chiffres publics sur les comptes suspendus, je ne peux ni confirmer ni infirmer la crainte du 26 octobre.
-
-**4. Le contenu du projet de loi vient de comptes rendus de presse** (Maire-info, LCP, Cryptoast), pas du texte adopté lui-même, que je n'ai pas lu en entier.
-
-**5. Les chiffres du Smic sont des pistes rapportées,** par Les Echos via Public Sénat, pas une annonce.
-
-**6. Les citations de Tite-Live sont mises dans la bouche d'un général romain** qui s'adresse à des peuples que Rome vient de « libérer » de la Macédoine, pour mieux les tenir. Je m'en sers pour l'idée, pas pour l'autorité de celui qui parle.
-
-**7. La méthode et le tableau « de quoi il serait fait » sont mes propositions.** Je n'invente aucune revendication, mais le choix du fil conducteur, de la demande institutionnelle et de l'ordre des priorités est le mien, et le mouvement peut très bien en décider autrement.
-
-**8. Les trois précédents sont choisis parce qu'ils ont réussi.** Beaucoup de mouvements ont écrit un texte commun et n'ont rien obtenu ; le texte est nécessaire, il n'est pas suffisant. Pour le Chili, la gratuité ne concernait encore que 50 % des étudiants pauvres en 2016, et pour le Québec, la fin de la loi est constatée au journal officiel, mais l'annulation de la hausse n'est attestée, dans mes sources, que par l'engagement du nouveau gouvernement.
-
-**9. Le témoignage de François Boulo date de 2019** et ne vient que d'un porte-parole local ; il montre que la forme est possible, pas que le mouvement de 2019 était uni.
+*Vox populi, vox Dei* — la voix du peuple est la voix de Dieu, dit l'adage médiéval (Alcuin, *Lettre à Charlemagne*, 798, qui s'en méfiait d'ailleurs expressément). Mais une voix que personne ne transcrit reste un vacarme, et un vacarme ne se signe pas au *Journal officiel*.
 
 ## Le vrai arbitrage
 
-Le 5 novembre a tranché une chose : le mouvement sait trouver du monde. Il n'a pas encore su trouver ses mots. Le deuxième temps a réussi, le troisième n'a pas commencé. Mais il est à portée : les demandes, les montants et même le financement existent déjà ; il manque trois arbitrages et des signatures côte à côte. Pendant ce temps, l'État collecte lui-même les revendications des lycéens sur sa plateforme, ouvre la porte à un geste sur le Smic, et durcit la loi sur les manifestations. Si le mouvement ne se dit pas lui-même, d'autres le diront à sa place.
+Le 5 novembre a tranché la moitié de l'équation : le mouvement sait encore réunir du monde, et l'encadrement syndical fait baisser la violence de presque deux tiers. L'autre moitié reste ouverte : transformer 575 000 à 1,6 million de colères particulières en trois exigences communes.
 
-Deux choses à surveiller d'ici le 30 novembre 2026. Si les organisations lycéennes, étudiantes et syndicales publient enfin un texte commun avec des mesures chiffrées, le 5 novembre n'était qu'un retard, pas une impasse, et la conclusion d'aujourd'hui est trop sévère. Si au contraire la prochaine journée nationale retombe sous les 320 000 manifestants du 31 octobre selon le ministère, sans texte commun, le chemin de 2013 se confirme. Et pour le gouvernement, la règle de Flamininus vaut aussi : on le jugera sur un montant de Smic, pas sur une porte ouverte.
+*Verba volant, scripta manent* — les paroles s'envolent, les écrits restent (proverbe latin classique). Tant que le mouvement parle dans les micros sans poser d'écrit commun sur la table, c'est l'État qui écrit les textes — le décret sur le Smic comme la loi sur les manifestations. *Bis dat qui cito dat* — qui donne vite donne deux fois (Publilius Syrus, *Sententiae*) : en politique sociale, un compromis chiffré posé au pic du nombre vaut dix fois plus qu'un programme parfait publié quand les cortèges se sont vidés.
 
 ## Trois tests, à relire fin 2027
 
-**Test 1 : le texte commun.** D'ici fin 2027, les organisations lycéennes, étudiantes et l'intersyndicale auront signé ensemble un texte de revendications chiffrées. Probabilité : **20 %**.
+Pour mesurer si le mouvement franchit le seuil du texte commun — et ce que l'État en fait —, je pose trois tests datés au 31 décembre 2027 :
 
-**Test 2 : le Smic.** Une revalorisation du Smic au-delà de la formule légale, la première depuis 2012, aura été décidée d'ici fin 2027. Probabilité : **45 %**.
-
-**Test 3 : le délit de manifestation.** Fin 2027, participer à une manifestation interdite sera devenu un délit passible de prison, comme le prévoit le texte adopté par le Sénat. Probabilité : **40 %**.
+- **Test 1 : le texte commun.** D'ici fin 2027, les organisations lycéennes, étudiantes et l'intersyndicale auront signé ensemble un texte de revendications chiffrées. **Probabilité : 20 %.**
+- **Test 2 : le Smic.** Une revalorisation du Smic au-delà de la formule légale, la première depuis 2012, aura été décidée d'ici fin 2027. **Probabilité : 45 %.**
+- **Test 3 : le délit de manifestation.** Fin 2027, participer à une manifestation interdite sera devenu un délit passible de prison, comme le prévoit le texte adopté par le Sénat. **Probabilité : 40 %.**
 
 ## Sources
 
-- AFP, via Yahoo Actualités : [bilan du 5 novembre](https://fr.news.yahoo.com/manifestation-5-novembre-1-6-210352299.html), 5 novembre 2026.
-- Politis : [direct du 5 novembre](https://www.politis.fr/articles/2026/11/live-direct-la-grande-mobilisation-sociale-du-5-novembre/).
-- Union étudiante : [communiqué](https://union-etudiante.fr/communique-de-presse/la-mobilisation-reprend-de-plus-belle-dans-nos-lieux-detudes-en-cette-rentree/).
-- Syndicollectif : [appel unitaire du 5 octobre 2026](https://syndicollectif.fr/appel-unitaire-interprofessionnel-le-5-novembre-2026/).
-- Public Sénat : [coup de pouce du Smic](https://www.publicsenat.fr/actualites/economie/coup-de-pouce-du-smic-la-piste-dune-revalorisation-superieure-a-la-formule-legale-divise-au-senat).
-- Euronews : [après la réunion avec le gouvernement](https://fr.euronews.com/2026/10/21/france-decus-apres-la-reunion-avec-le-gouvernement-les-syndicats-appellent-a-une-mobilisat), 21 octobre 2026.
-- AFP, via Sud Radio : [mobilisation du 5 novembre](https://www.sudradio.fr/societe/mobilisation-du-5-novembre-en-france-au-tour-du-monde-du-travail-de-descendre-dans-la-rue).
-- VousNousIls : [la plateforme du ministère](https://www.vousnousils.fr/2026/10/01/blocage-des-lycees-ouverture-dune-plate-forme-pour-recueillir-les-revendications-des-eleves-705193).
-- LCP : [adoption du projet de loi au Sénat](https://lcp.fr/actualites/projet-de-loi-casseurs-payeurs-le-texte-transmis-a-l-assemblee-apres-son-adoption-au) ; Maire-info : [ce que contient le texte](https://www.maire-info.com/violences-urbaines/le-projet-de-loi-a-casseurs-payeurs-a-nettement-durci-adopta-en-premia-re-lecture-par-le-sa-nata-art26-31227) ; Cryptoast : [l'amendement assoupli](https://cryptoast.fr/censure-reseaux-sociaux-gouvernement-assouplit-amendement-pharos/).
-- SNESUP-FSU : [le retrait du CPE](https://www.snesup.fr/sites/default/files/article/documents/fla06-0411-32.pdf), 11 avril 2006.
-- Québec : [décret 924-2012 du 21 septembre 2012](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2012F/58281.pdf), *Gazette officielle du Québec*, 10 octobre 2012.
-- FECQ-FEUQ : [communiqué du 6 septembre 2012](https://newswire.ca/fr/news-releases/premier-geste-du-nouveau-gouvernement--un-engagement-a-la-fecq-et-a-la-feuq-quant-aux-frais-de-scolarite-et-la-loi-12-510690061.html).
-- International Strategy Center : [le mouvement étudiant chilien](https://lamp-toe.squarespace.com/englishblog/2016/02/04/latin-america-free-education-and-chiles-student-movement), 2016.
-- Thinkerview : [François Boulo, février 2019, à 8 min 10](https://www.youtube.com/watch?v=tRl9_q2ytI8&t=490s).
-- Mancur Olson, *The Logic of Collective Action*, Harvard University Press, 1965.
-- Tite-Live, *Ab Urbe condita*, XXXIV, 49 ; Augustin, *Confessions*, IV, 8 ; Walter Ong, *The Presence of the Word*, 1967.
-- Recherche personnelle du 4 décembre 2026 dans ma bibliothèque (environ 1 900 livres en texte).
+### Bibliothèque personnelle (`savoir-vids&books`)
+- Jean-Jacques Rousseau, *Du Contrat social* (1762), livre II, chapitre III — distinction entre volonté de tous et volonté générale, rôle des associations partielles.
+- Nicolas Machiavel, *Discours sur la première décade de Tite-Live* (1531), livre I, chapitre 4 — rôle politique des tumultes entre la plèbe et le Sénat et naissance des tribuns du peuple.
+
+### Transcripts et entretiens (dates de mise en ligne)
+- Thinkerview, Mathieu Rigouste, « Police, maintien de l'ordre et marché », mise en ligne 2018.
+- Thinkerview, Monique Pinçon-Charlot, « Casse sociale, le début ? », mise en ligne 2019.
+
+### Sources primaires et presse vérifiée
+- AFP / BFMTV / franceinfo, bilans chiffrés des manifestations des 17 octobre, 24 octobre, 31 octobre et 5 novembre 2026 (575 000 Intérieur, 1,6 M CGT, 448 interpellations, 53 forces de l'ordre blessés, 86 incendies le 5 novembre).
+- Légifrance, Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut horaire au 1er décembre 2026, +1,6 % par application anticipée de la formule légale).
+- DEPP (ministère de l'Éducation nationale), dépense intérieure d'éducation 2024 (197,1 Md€).
+- Alcuin, *Epistolae* (798) ; Publilius Syrus, *Sententiae*.

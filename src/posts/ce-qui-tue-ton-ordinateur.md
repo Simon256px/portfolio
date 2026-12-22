@@ -2,153 +2,117 @@
 title: "Ton ordinateur ne meurt pas de vieillesse, il meurt du logiciel"
 date: 2026-08-18
 category: LOGICIEL LIBRE
-excerpt: "Fabriquer un ordinateur portable émet 103 kg de CO2, bien plus que tout ce qu'il consommera ensuite. La décision écologique qui pèse le plus, c'est donc la date à laquelle tu le remplaces. Et cette date, le plus souvent, ce n'est pas le matériel qui la fixe : c'est la fin du support logiciel."
+excerpt: "Ce n'est pas un simple complot industriel qui met à la casse des millions de PC encore rapides : c'est le couplage entre cybersécurité (TPM 2.0, fin des correctifs, sandboxing) et renouvellement matériel. Chiffres ADEME réconciliés et calcul carbone en France."
 ---
 
-Selon l'ADEME, fabriquer un ordinateur de 2 kg mobilise **600 kg de matières premières** et émet **103 kg de CO2**, sur 156 kg pour tout son cycle de vie. Les deux tiers de l'empreinte sont donc payés avant le premier démarrage. L'électricité que la machine consommera ensuite, en France, pèse peu à côté.
+Un ordinateur portable de 2018 équipé d'un processeur Intel de 7e génération calcule aujourd'hui exactement à la même vitesse qu'à sa sortie d'usine. Son écran affiche les mêmes pixels. Son clavier répond pareil.
 
-J'en tire ici trois choses :
+Pourtant, sur le papier, il est déjà condamné.
 
-- **le levier principal est la durée de vie**, pas l'efficacité de l'usage ;
-- **ce qui fixe cette durée est le plus souvent le logiciel**, pas l'usure ;
-- **le droit européen commence à traiter la durée du support comme une obligation**, mais seulement pour les téléphones.
+On raconte souvent cette histoire comme un dessin animé manichéen : des fabricants cupides qui ralentiraient volontairement nos machines pour vendre le modèle suivant. C'est trop simple, et c'est surtout incomplet. La réalité est plus coriace, et plus intéressante : **la cybersécurité est devenue le vrai moteur de l'obsolescence matérielle.**
 
-## Le modèle : la douve la plus courte
+## Le couplage invisible : sécurité réelle, déchet réel
 
-Le chimiste Justus von Liebig a formulé au XIXe siècle une loi pour les engrais, que le biologiste Alfred Lotka cite dans ses *Elements of Physical Biology* (1925) : « Der Ertrag (des Bodens) ist von dem im minimo in ihm enthaltenen Nährstoff abhängig », « le rendement du sol dépend de l'élément nutritif qui s'y trouve en plus petite quantité ». *In minimo*, « au plus bas » : ajouter de l'azote à un champ qui manque de phosphore ne sert à rien. On l'illustre souvent par un tonneau fait de douves de longueurs inégales : l'eau s'arrête à la plus courte.
+Pourquoi Microsoft a-t-il exclu des centaines de millions de PC parfaitement fonctionnels de Windows 11 ? Officiellement, pour des raisons de sécurité matérielle : exigence d'une puce **TPM 2.0** (stockage matériel des clés de chiffrement), démarrage sécurisé UEFI, et processeurs disposant d'extensions matérielles pour l'isolation mémoire (VBS / HVCI) et les mitigations matérielles contre les failles spéculatives (Spectre, Meltdown).
 
-Un ordinateur est un tonneau de ce genre. Sa durée de vie est fixée par la plus courte de ses douves :
+Il y a là un fait technique qu'il serait malhonnête de balayer d'un revers de main : **le niveau de menace sur Internet en 2026 n'est pas celui de 2015.** Les rançongiciels, les navigateurs exécutant du code complexe dans des bacs à sable (*sandboxes*) isolés et la cryptographie moderne pèsent réellement sur le silicium. Un système d'exploitation qui ne reçoit plus de correctifs de sécurité devient, en quelques mois, une porte ouverte sur le réseau.
 
-| Douve | Ce qui la fait céder | Qui en décide |
-|---|---|---|
-| Batterie | les cycles de charge | le fabricant (conception), toi (usage) |
-| Stockage et mémoire | la place, la lenteur | toi (on peut les changer sur beaucoup de machines) |
-| Pièces détachées | leur disponibilité, leur prix | le fabricant |
-| Support du système | la date de fin des mises à jour de sécurité | l'éditeur du système |
-| Logiciels utiles | leur poids, qui augmente | les éditeurs d'applications et de sites |
+Le piège n'est donc pas que la sécurité soit imaginaire. Le piège, c'est le **couplage structurel** : dès qu'un éditeur lie le droit aux correctifs de sécurité à l'achat d'une génération récente de processeur, la sécurité cesse d'être un service de maintenance et devient un **accélérateur de renouvellement matériel**. Et comme les fabricants de PC et de puces vivent de ce renouvellement, personne dans la chaîne industrielle n'a intérêt à découpler les deux.
 
-Ce modèle sert ici parce qu'il pose la bonne question : non pas « ma machine est-elle vieille ? » mais **« quelle douve est la plus courte, et qui la tient ? »**. Il montre aussi qu'allonger une douve qui n'est pas la plus courte ne change rien : changer la batterie d'un portable que son système abandonne le mois suivant ne le prolonge pas.
+Les dates de fin de support dessinent ce cliquet avec une précision d'horloger :
+- En décembre 2023, le cabinet **Canalys** estimait qu'environ **240 millions de PC** risquaient de finir en déchets électroniques à la fin du support standard de Windows 10 (14 octobre 2025), non pas parce qu'ils étaient en panne, mais parce qu'ils ne passaient pas le filtre matériel de Windows 11.
+- Sous pression publique et européenne, Microsoft a ouvert un sursis pour les particuliers (*Extended Security Updates*, ESU) et l'a prolongé jusqu'au **12 octobre 2027** (mise à jour documentaire du 25 juin 2026).
+- Mais la cadence ne ralentit pas pour autant : le **13 octobre 2026**, c'est déjà **Windows 11 version 24H2** (Home et Pro) qui est arrivé en fin de support, poussant la bascule vers les moutures suivantes.
 
-Il s'arrête à deux endroits. D'abord, contrairement à un champ, une machine a des douves remplaçables : un SSD ou un système se changent, ce qui déplace la limite. Ensuite, l'envie de changer n'est pas une douve : beaucoup de machines partent en état de marche, parce qu'une neuve fait plus envie. Le modèle décrit ce qui *oblige* à remplacer, pas ce qui y *pousse*.
+*Debemur morti nos nostraque* — « Nous sommes dus à la mort, nous et nos œuvres » (Horace, *Art poétique*, v. 63). Sauf qu'en informatique, la mort arrive rarement par le condensateur grillé : elle arrive par l'arrêt des correctifs de sécurité.
 
-## Le calcul : étaler 103 kg
+## L'autre cliquet silencieux : navigateurs, sandboxing et obésiciel
 
-La fabrication est un coût fixe. Tu le paies à l'achat, puis tu l'étales sur les années pendant lesquelles tu gardes la machine. La question n'est donc pas « combien émet mon ordinateur » mais **« sur combien d'années j'étale 103 kg »** :
+Le couplage entre sécurité et matériel ne s'arrête pas à la puce TPM 2.0 de Windows 11. Il agit tous les jours dans ton navigateur web — l'application dans laquelle tu passes 80 % de ton temps.
 
-| Tu gardes ta machine | Fabrication par an | Écart avec 5 ans |
-|---|---|---|
-| 3 ans | 34,3 kg | +13,7 |
-| 4 ans | 25,8 kg | +5,2 |
-| 5 ans | 20,6 kg | référence |
-| 6 ans | 17,2 kg | −3,4 |
-| 8 ans | 12,9 kg | −7,7 |
-| 10 ans | 10,3 kg | −10,3 |
+Un navigateur moderne n'est plus un simple afficheur de documents HTML : c'est un petit système d'exploitation sécurisé. Pour empêcher qu'un site malveillant ne lise l'onglet de ta banque, Chrome, Firefox ou Edge isolent chaque domaine dans un processus séparé (*site isolation* et *sandboxing*), vérifient des certificats cryptographiques lourds, déploient des protections mémoire contre les attaques par canal auxiliaire et préparent les échanges de clés post-quantiques. Ajoute par-dessus des pages web qui pèsent désormais plus de 2 Mo en médiane avec des centaines de kilo-octets de JavaScript, et un ordinateur portable de 2017 équipé de 8 Go de RAM se met à souffler dès que tu ouvres dix onglets.
 
-**Passer de cinq à huit ans retire près de 40 % du poids annuel de la fabrication ; passer à dix ans le divise par deux.** Sur quinze ans d'informatique, renouveler tous les trois ans fait fabriquer cinq machines (515 kg), tous les cinq ans trois (309 kg), tous les huit ans l'équivalent de deux (193 kg). Le service rendu est le même.
+L'utilisateur conclut naturellement : « Mon PC est vieux, il rame, il est mort. » En réalité, son processeur n'a pas perdu un seul mégahertz. C'est l'empilement de deux phénomènes — une **hausse légitime du coût sécuritaire du web** et une **inflation paresseuse du poids des sites** — qui a fait grimper le plancher matériel exigé pour un usage banal. Quand les deux s'additionnent à la fin des correctifs de l'OS, le remplacement matériel semble inévitable, alors qu'une grande partie du problème se règle en changeant de système, en installant un bloqueur de scripts et en ajoutant une barrette de RAM ou un SSD.
 
-Pour donner l'échelle : dans [l'article sur ce que consomme une IA locale](/journal/ce-que-consomme-vraiment-une-ia-locale/), cent requêtes par jour pendant un an pesaient **de 0,56 à 2 kg de CO2** en France, selon le modèle et la façon de mesurer. Garder sa machine huit ans au lieu de cinq économise 7,7 kg par an, soit **quatre à quatorze fois** ce budget. Une tour avec une grosse carte graphique pèse plus lourd à fabriquer qu'un portable de 2 kg, et l'écart grandit d'autant.
+## Le bilan carbone : ce que disent vraiment les chiffres ADEME
 
-## Ce qui décide de la date de mort
+Avant de juger si ce cliquet sécuritaire est acceptable, il faut regarder ce que coûte écologiquement un remplacement prématuré.
 
-Un portable de 2016 fonctionne encore. Son écran affiche, son clavier tape, son processeur fait tourner un navigateur. La douve qui cède, c'est le support.
+Deux références officielles de l'**ADEME** circulent en France et méritent d'être posées côte à côte pour éviter toute confusion :
+- Dans sa brochure de référence *La face cachée du numérique*, l'ADEME chiffre un ordinateur portable de 2 kg à **600 kg de matières premières** mobilisées, **103 kg de CO₂e** pour la fabrication seule et **156 kg de CO₂e** sur l'ensemble du cycle de vie.
+- Dans sa *Base Empreinte* / *Impact CO2* (chiffre que j'utilise dans mon tuto [Cinq ans de plus pour ton PC](/journal/cinq-ans-de-plus-pour-ton-pc/)), un portable standard 15 pouces monte autour de **183 kg de CO₂e** à la fabrication.
 
-Le **14 octobre 2025**, [Microsoft a arrêté le support de Windows 10](https://support.microsoft.com/fr-FR/Windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025). Windows 11 exige un module TPM 2.0 et un processeur récent, des conditions que des machines en parfait état ne remplissent pas. Le cabinet Canalys estimait, le 21 décembre 2023, que [240 millions de PC](https://www.clubic.com/actualite-585163-fin-de-windows-10-vers-une-explosion-des-dechets-electroniques.html), environ un cinquième du parc sous Windows 10, risquaient de finir à la décharge, soit 480 millions de kilos.
+L'écart tient au périmètre et à la taille de la machine (écran, carte graphique, batterie), mais la conclusion ne change pas d'un iota : **entre les deux tiers et plus de 80 % de l'empreinte carbone d'un ordinateur portable sont déjà dépensés à l'usine, avant le premier allumage.**
 
-Microsoft a ensuite ouvert un programme de [mises à jour de sécurité prolongées](https://www.microsoft.com/fr-fr/windows/extended-security-updates) pour les particuliers : gratuit dans l'Espace économique européen à condition de se connecter avec un compte Microsoft, payant ou contre des points de fidélité ailleurs, jusqu'au **12 octobre 2027**. C'est un sursis de deux ans. Et il fait voir ce que tu possèdes vraiment. Les juristes médiévaux du XIIe siècle, rappelle David Graeber dans *Dette : 5 000 ans d'histoire*, découpaient la propriété en trois droits : *usus, fructus, abusus*, « l'usage, les fruits, la disposition », jusqu'à celui de détruire la chose. Sur un ordinateur, tu as gardé l'*abusus* : tu peux le jeter. L'*usus* sûr, celui qui passe par les correctifs de sécurité, dépend d'un calendrier que tu ne tiens pas.
+Faisons le calcul complet pour la France en prenant le chiffre le plus prudent (**103 kg CO₂e** à la fabrication) et un portable consommant 35 W en usage actif, 4 heures par jour, 300 jours par an :
+- Consommation électrique annuelle : 0,035 kW × 1 200 h = **42 kWh/an**.
+- Intensité carbone de l'électricité en France : le **Bilan électrique 2025 de RTE** mesure **19,6 g de CO₂e/kWh** en émissions directes de production (environ **35 g/kWh** en cycle de vie complet ADEME).
+- Empreinte d'usage annuelle en France : 42 × 0,035 = **1,47 kg de CO₂e/an**.
 
-### Mécanisme, pas complot
+Regardons maintenant ce que donne l'amortissement de la fabrication selon la durée de vie :
 
-*Cui prodest ?*, « à qui cela profite-t-il ? ». La question vient vite : un éditeur qui vend aussi des licences et a des accords avec les fabricants gagne à ce que le parc se renouvelle. Guy Debord notait déjà, dans ses *Commentaires sur la société du spectacle* (1988), qu'il est difficile d'appliquer ce principe là où les intérêts sont bien cachés. Les auteurs des *Gardiens de la raison* (2020) placent le *cui prodest*, avec le finalisme, sur une « pente glissante » qui mène aux théories du complot.
+| Durée de vie du portable | Fabrication amortie (base 103 kg) | Fabrication amortie (base 183 kg) | Usage France (1,47 kg/an) | Total annuel (fourchette ADEME) |
+|---|---|---|---|---|
+| **3 ans** (renouvellement rapide) | 34,3 kg/an | 61,0 kg/an | 1,5 kg/an | **35,8 à 62,5 kg CO₂e/an** |
+| **5 ans** (moyenne actuelle) | 20,6 kg/an | 36,6 kg/an | 1,5 kg/an | **22,1 à 38,1 kg CO₂e/an** |
+| **8 ans** (prolongé par logiciel léger) | 12,9 kg/an | 22,9 kg/an | 1,5 kg/an | **14,4 à 24,4 kg CO₂e/an** |
+| **10 ans** | 10,3 kg/an | 18,3 kg/an | 1,5 kg/an | **11,8 à 19,8 kg CO₂e/an** |
 
-Je m'en tiens donc à ce qui est documenté. En France, l'obsolescence programmée est un **délit depuis juillet 2015** : elle suppose une intention, et il faut la prouver. Aucun document public ne prouve que la fin de Windows 10 vise à remplir les poubelles. Ce qui est établi, c'est un **mécanisme** : un seul acteur fixe la date de fin d'une douve pour des centaines de millions de machines, et ses intérêts commerciaux ne le poussent pas à la repousser. Frédéric Bordage, dans *Sobriété numérique* (2019), décrit le second mécanisme, celui des **obésiciels** : des logiciels toujours plus lourds pour faire le même acte. Selon ses mesures, passer de Windows 98 et Office 97 à Windows 8 et Office 2013 a demandé 114 fois plus de mémoire vive pour saisir un texte ou écrire un mail. La douve « logiciels utiles » raccourcit sans que personne ait besoin de le décider.
+Et faisons le calcul inverse, celui de la promesse commerciale classique : « le nouveau portable consomme 30 % d'électricité en moins ». Un gain de 30 % sur 1,47 kg CO₂e/an économise **0,44 kg de CO₂e par an**. Pour rembourser les 103 kg de fabrication d'un portable neuf (sans même parler des 183 kg de la Base Empreinte), il faudrait **234 ans** en France — et encore **23 ans** dans un pays à l'électricité dix fois plus carbonée (350 g/kWh). Remplacer un portable qui fonctionne au nom de son efficacité énergétique est une absurdité arithmétique.
 
-### Ce que disent les statistiques, et ce qu'elles ne disent pas
+## La matrice : qui fixe vraiment la date de mort de ton PC ?
 
-En juin 2026, Statcounter a mesuré la part de Windows sur les ordinateurs de bureau sous 60 % dans le monde (environ 56,6 %), et celle de Linux autour de 4,4 %. La presse y a vu le signe d'un rejet de Windows 11. Mais le mois suivant, le même outil donnait Windows à 71 % ; en août, à 62,7 %, avec Linux à 8,9 %. Une série qui saute de quinze points en un mois ne mesure pas un parc qui bascule.
+| Cause de remplacement | Réalité matérielle ou logicielle ? | Qui tient le calendrier ? | Peut-on découpler ? |
+|---|---|---|---|
+| **Fin des correctifs OS** (Windows 10 / TPM 2.0) | Sécurité logicielle couplée au matériel | L'éditeur (Microsoft, Apple) | Oui : Linux maintenu 5–10 ans |
+| **Alourdissement des navigateurs & web** | Sandboxing + obésiciel web | Éditeurs de navigateurs + sites | Partiellement : bloqueur, OS léger |
+| **Batterie dégradée / disque dur lent** | Usure physique réelle | Le fabricant (colle vs vis) | Oui si remplaçable (SSD + batterie) |
+| **Panne carte mère / écran** | Défaillance matérielle vraie | Hasard + qualité de conception | Rarement rentable après 7–8 ans |
 
-Statcounter compte **les visites sur les sites qui utilisent son traceur**, pas les machines installées. Ses chiffres disent qui navigue, avec quoi, ce mois-là. Ils suggèrent un mouvement vers Linux ; ils ne le mesurent pas.
+Sur les quatre lignes, seule la dernière est une vraie mort de vieillesse. Les deux premières sont des décisions logicielles, et la première — la fin des mises à jour de sécurité — est celle qui déclenche la casse de masse.
 
-## Trois échelles, trois façons de tenir la douve
+## L'objection solide : Charles Babbage et la vraie limite du maintien
 
-**Toi.** Le tableau d'amortissement est entre tes mains : chaque année gagnée sur une machine qui marche retire plusieurs kilos par an, sans rien changer à l'usage.
+Dans ma bibliothèque, l'objection la plus sérieuse à l'allongement indéfini du matériel vient de **Charles Babbage**, dans *On the Economy of Machinery and Manufactures* (1832, chap. 19). Babbage montre que dans une manufacture, garder une vieille machine plus lente ou plus énergivore peut coûter plus cher — en heures perdues, en énergie et en défauts — que de la remplacer par une génération supérieure.
 
-**L'Union européenne.** Depuis le 20 juin 2025, [un règlement européen](https://www.entreprises.gouv.fr/la-dge/actualites/duree-de-vie-des-smartphones-et-tablettes-les-nouvelles-regles-en-vigueur) (2023/1670) impose à tout smartphone ou tablette vendu dans l'Union :
+Transposée à l'informatique de 2026, l'objection de Babbage a deux vrais domaines de validité :
+1. **Les machines fixes énergivores allumées en continu** (un vieux serveur ou une tour de 2012 qui tire 150 W au repos sur un réseau carboné) ou les postes de calcul intensif (IA locale, rendu vidéo) où le temps gagné compte réellement.
+2. **La sécurité en entreprise critique** : un hôpital ou une administration ne peut pas laisser tourner des machines sans isolation matérielle moderne face à des attaquants professionnels sans augmenter son exposition.
 
-- **au moins cinq ans de mises à jour du système** après la fin de commercialisation du modèle ;
-- **sept ans de pièces détachées**, livrées en 5 ou 10 jours ouvrés selon l'âge de l'appareil ;
-- **une batterie qui garde 80 % de sa capacité après 800 cycles de charge**, et une option pour arrêter la charge à 80 % ;
-- **l'accès aux informations de réparation pour les réparateurs professionnels enregistrés**, gratuitement ou contre des frais raisonnables ;
-- une **étiquette** (règlement 2023/1669) qui affiche la classe énergétique, l'autonomie et l'endurance de la batterie, la résistance aux chutes, la réparabilité et la protection contre l'eau et la poussière.
+Mais pour l'usage majoritaire d'un ordinateur portable personnel en Europe (écrire, naviguer, gérer ses papiers, coder, regarder des vidéos), l'argument de Babbage tombe à plat : un portable de 2018 consomme déjà peu, l'électricité française est bas carbone, et un noyau Linux à jour offre les correctifs de sécurité sans exiger de puce TPM 2.0 propriétaire. La sécurité ne justifie pas de jeter la machine ; elle justifie seulement de ne plus faire tourner un système abandonné dessus.
 
-C'est la loi de Liebig appliquée par le législateur : il a jugé que **les douves les plus courtes étaient le support logiciel, les pièces et la batterie**, pas la robustesse de la coque, et il les a allongées par la loi. Les ordinateurs ne sont pas concernés.
+## Trois leviers pour casser le couplage
 
-**La France.** Les ordinateurs portables restent couverts par [l'indice de réparabilité](https://www.ecologie.gouv.fr/politiques-publiques/indice-reparabilite), une note sur 10 affichée à la vente, qui tient compte de la documentation, du démontage, de la disponibilité et du prix des pièces. L'[indice de durabilité](https://www.inc-conso.fr/content/lindice-de-durabilite-des-appareils-evalues-entre-reparabilite-fiabilite-et-amelioration), plus complet (il ajoute la fiabilité et l'évolutivité logicielle), s'applique aux téléviseurs depuis janvier 2025 et aux lave-linge depuis avril 2025. Les smartphones en ont été retirés après un avis défavorable de la Commission européenne, qui y voyait un doublon avec son propre règlement. **Pour un portable, regarde donc l'indice de réparabilité : il te renseigne sur les pièces, pas sur la durée du support.**
+Pour que la cybersécurité cesse d'être une machine à produire des déchets électroniques, il faut agir à trois niveaux :
 
-**Le monde.** Les 240 millions de PC de Canalys sont une échelle que ni toi ni Bruxelles ne tenez : une date fixée par un éditeur américain s'applique d'un coup à un cinquième du parc mondial. Personne ne vote sur la longueur de cette douve.
+1. **À l'échelle de ton bureau (immédiat) :** découpler le matériel de l'éditeur. Quand Windows arrête le suivi de sécurité d'une machine saine, installer une distribution Linux maintenue à long terme (Debian, Ubuntu LTS, Linux Mint) et remplacer un vieux disque mécanique par un SSD prolonge la machine de quatre à cinq ans en toute sécurité. Le pas-à-pas complet est dans [Cinq ans de plus pour ton PC](/journal/cinq-ans-de-plus-pour-ton-pc/).
+2. **À l'échelle de l'achat :** privilégier les machines réparables (RAM et SSD non soudés, batterie vissée, pilotes Linux propres — gamme professionnelle d'occasion ThinkPad/Latitude ou machines modulaires type Framework).
+3. **À l'échelle européenne (la loi) :** le règlement écoconception **(UE) 2023/1670**, entré en application en juin 2025, impose au moins cinq ans de mises à jour logicielles aux **smartphones et tablettes**, mais laisse toujours les **ordinateurs portables** hors de son champ contraignant. Tant que la loi n'impose pas dix ans de correctifs de sécurité — ou la libération des pilotes et du micrologiciel à la fin du support commercial —, le fabricant encaissera la vente de remplacement sans jamais payer le coût écologique du déchet (voir aussi [Climat : une chute si lente qu'on l'oublie](/journal/climat-une-chute-si-lente-qu-on-l-oublie/)).
 
-## Le levier logiciel : changer qui tient le calendrier
+Sénèque écrivait (*De brevitate vitae*, I, 3) : *« Non exiguum temporis habemus, sed multum perdidimus »* — « Nous n'avons pas peu de temps, mais nous en perdons beaucoup. » Nos ordinateurs n'ont pas une vie courte : nous acceptons que leur calendrier de sécurité leur en coupe la moitié.
 
-Quand la douve la plus courte est le système, on peut changer de système plutôt que de machine.
+## Ce que ce calcul ne dit pas (et à quoi ressemblerait la réussite)
 
-Une version LTS d'Ubuntu reçoit [cinq ans de maintenance standard](https://ubuntu.com/about/release-cycle). L'abonnement [Ubuntu Pro](https://ubuntu.com/pro) est **gratuit pour un usage personnel sur cinq machines** et porte le support de sécurité à **dix ans** ; une option payante, Legacy, ajoute cinq ans de plus. Pour Ubuntu 26.04, sortie en avril 2026, cela donne mai 2031 en standard, mai 2036 avec Pro, mai 2041 avec Legacy. Et rien n'empêche de passer à la LTS suivante sur le même matériel, tant qu'il la fait tourner.
+Deux nuances honnêtes sur les chiffres ci-dessus :
+- **La fourchette ADEME (103 à 183 kg CO₂e à la fabrication)** recouvre des machines très différentes : un ultrabook sobre de 13 pouces n'a pas la même empreinte qu'une station de travail de 16 pouces avec carte graphique dédiée. L'ordre de grandeur — l'écrasante majorité de la facture payée à l'usine — reste intact dans tous les cas.
+- **L'usage électrique compte davantage hors de France** : dans un pays où l'électricité est produite au charbon ou au gaz (350 à 500 g CO₂e/kWh), la part d'usage grimpe à 15–20 kg CO₂e/an, mais le remboursement carbone d'un portable neuf reste malgré tout supérieur à vingt ans.
 
-Cinq ans, c'est ce que le règlement européen impose désormais comme plancher aux téléphones. Les distributions Linux le font pour les ordinateurs sans y avoir été contraintes. C'est l'argument de [mon article sur Linux](/journal/pourquoi-preferer-linux-a-windows/), vu sous un autre angle : ici, il ne s'agit pas de publicité dans le menu Démarrer, mais du fait que **choisir un système, c'est choisir qui tient la date de fin de ta machine**.
-
-Quand la machine est vraiment finie, le reconditionné reste loin devant le neuf. L'[étude de l'ADEME sur les smartphones](https://labo.societenumerique.gouv.fr/fr/articles/impact-environnemental-des-smartphones-quels-b%C3%A9n%C3%A9fices-du-reconditionnement-par-rapport-au-neuf/) (2022, mise à jour en décembre 2023) chiffre le gain de **77 à 91 % selon l'indicateur, 87 % sur le climat** : par année d'usage, environ 23 kg de gaz à effet de serre et 82 kg de matières premières évités.
-
-## À quoi ressemblerait la réussite
-
-Dans le modèle de Liebig, la réussite a une forme précise : **que la douve la plus courte redevienne le matériel lui-même**. Concrètement :
-
-- le support de sécurité du système dure au moins aussi longtemps que la machine peut fonctionner, ce que les LTS de Linux offrent déjà et ce que le règlement européen impose aux téléphones ;
-- les pièces et la batterie se trouvent et se changent pendant cette durée, ce que l'indice de réparabilité commence à afficher ;
-- une machine achetée aujourd'hui est gardée huit à dix ans, ce qui ramène sa fabrication à 10 à 13 kg par an.
-
-On s'en approchera quand une obligation de durée minimale de support logiciel, comme celle des téléphones, s'appliquera aussi aux ordinateurs. Aucun texte en ce sens n'est en vigueur aujourd'hui.
-
-## Points faibles : ce que ce calcul ne dit pas
-
-**L'amortissement linéaire est une simplification.** Diviser 103 kg par le nombre d'années suppose que la machine rend le même service la dernière année que la première. Ce n'est pas vrai : elle ralentit, sa batterie s'use. Le calcul donne la direction et l'ordre de grandeur, pas une valeur exacte.
-
-**Le chiffre de l'ADEME est une moyenne.** Il vaut pour un ordinateur de 2 kg ; une tour, un écran séparé ou une grosse carte graphique pèsent davantage.
-
-**Les 240 millions de PC sont une projection.** Elle date de 2023 et supposait qu'une machine incompatible avec Windows 11 finirait jetée. Le sursis jusqu'en 2027 et le passage d'une partie du parc à Linux ont déjà affaibli l'hypothèse. Je la cite parce qu'elle donne l'échelle, pas parce qu'elle s'est vérifiée.
-
-**L'étude sur le reconditionné porte sur des smartphones.** L'étendre aux ordinateurs est raisonnable, mais reste une extrapolation. Et elle mesure un gain *par année d'usage* : un appareil reconditionné jeté au bout d'un an n'économise presque rien.
-
-**L'effet rebond existe.** Un matériel moins cher peut pousser à en acheter plus : un deuxième portable « pour le salon », un téléphone reconditionné en plus du neuf. C'est le mécanisme décrit dans [l'article sur le jour du dépassement](/journal/jour-du-depassement-mix-electrique/) : le gain par unité se fait manger par le nombre d'unités. Allonger la durée de vie ne réduit ton empreinte que si ton parc ne grossit pas en même temps.
-
-## Ce qu'il faut en retenir
-
-**La décision écologique la plus lourde que tu prennes en informatique, c'est la date à laquelle tu remplaces ta machine.** Devant une machine qui t'agace, cherche la douve la plus courte :
-
-1. **Si c'est le stockage ou la mémoire, change la pièce, pas la machine.** Un SSD et de la mémoire coûtent une fraction d'un portable neuf ; je détaille la marche à suivre dans [cinq ans de plus pour ton PC](/journal/cinq-ans-de-plus-pour-ton-pc/).
-2. **Si c'est le système, change de système.** C'est exactement le cas des machines laissées par Windows 10.
-3. **Si c'est vraiment le matériel, achète reconditionné et garde-le longtemps.** Les deux conditions comptent ; la seconde plus que la première.
+À quoi ressemblerait une vraie sortie de ce piège ? À un **découplage légal et technique entre sécurité et achat neuf** : dix ans de correctifs de sécurité obligatoires sur tout ordinateur vendu en Europe (ou libération du micrologiciel et des pilotes dès l'arrêt du support commercial), des composants d'usure (batterie, SSD, RAM) vissés et remplaçables sans colle, et une mention lisible de la durée de support logiciel directement sur l'étiquette de vente.
 
 ## Trois tests pour plus tard
 
-Je note trois prévisions, à relire fin 2027 :
+Je conserve mes trois prévisions, à relire fin 2027 :
 
-1. **Microsoft n'ouvre pas de nouvelle année gratuite de mises à jour de sécurité de Windows 10 pour les particuliers après le 12 octobre 2027 : 75 %.** Le programme a déjà été repoussé une fois, sous pression ; une deuxième fois est possible, mais Microsoft n'a rien annoncé au-delà.
-2. **La part de Linux sur les ordinateurs de bureau dans le monde, selon Statcounter, dépasse 5 % en décembre 2027 : 55 %.** Le mouvement existe, mais la série est trop instable pour en être sûr.
+1. **Microsoft n'ouvre pas de nouvelle année gratuite de mises à jour de sécurité de Windows 10 pour les particuliers après le 12 octobre 2027 : 75 %.** Le programme a déjà été repoussé une fois, sous pression ; une deuxième fois reste possible, mais Microsoft n'a rien annoncé au-delà.
+2. **La part de Linux sur les ordinateurs de bureau dans le monde, selon Statcounter, dépasse 5 % en décembre 2027 : 55 %.** Le mouvement existe, mais la série reste trop instable pour en être sûr.
 3. **Un texte européen ou français impose une durée minimale de mises à jour logicielles aux ordinateurs portables avant le 31 décembre 2027 : 15 %.** Rien n'est en cours d'adoption à ma connaissance.
 
----
+## Sources
 
-**Sources**
-
-- ADEME, *La face cachée du numérique. Les clés pour agir* (brochure, 2021).
-- Alfred Lotka, *Elements of Physical Biology* (1925), chapitre sur les facteurs limitants, citant Justus von Liebig, *Die Chemie in ihrer Anwendung auf Agricultur und Physiologie*.
-- Microsoft, fin du support de Windows 10 : [support.microsoft.com](https://support.microsoft.com/fr-FR/Windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025) ; mises à jour de sécurité prolongées : [microsoft.com](https://www.microsoft.com/fr-fr/windows/extended-security-updates)
-- Canalys, estimation du 21 décembre 2023, rapportée par [Clubic](https://www.clubic.com/actualite-585163-fin-de-windows-10-vers-une-explosion-des-dechets-electroniques.html)
-- Statcounter, parts des systèmes d'exploitation sur ordinateur de bureau, monde : [gs.statcounter.com](https://gs.statcounter.com/os-market-share/desktop/worldwide/) ; lecture de juin 2026 rapportée par [Developpez.com](https://windows.developpez.com/actu/384938/Windows-passe-sous-60-pourcent-de-parts-de-marche-mondiale-selon-Statcounter-qui-indique-que-Linux-a-atteint-4-39-pourcent-l-une-de-ses-meilleures-performances-dans-un-contexte-de-rejet-massif-de-Windows-11/)
-- Direction générale des entreprises, règlements (UE) 2023/1670 et 2023/1669, 23 juin 2025 : [entreprises.gouv.fr](https://www.entreprises.gouv.fr/la-dge/actualites/duree-de-vie-des-smartphones-et-tablettes-les-nouvelles-regles-en-vigueur)
-- Ministère de la Transition écologique, indice de réparabilité : [ecologie.gouv.fr](https://www.ecologie.gouv.fr/politiques-publiques/indice-reparabilite)
-- Institut national de la consommation, indice de durabilité : [inc-conso.fr](https://www.inc-conso.fr/content/lindice-de-durabilite-des-appareils-evalues-entre-reparabilite-fiabilite-et-amelioration)
-- Canonical, cycle de vie d'Ubuntu : [ubuntu.com/about/release-cycle](https://ubuntu.com/about/release-cycle) ; Ubuntu Pro : [ubuntu.com/pro](https://ubuntu.com/pro)
-- ADEME, étude sur le reconditionnement des smartphones, résumée par le [Labo Société Numérique](https://labo.societenumerique.gouv.fr/fr/articles/impact-environnemental-des-smartphones-quels-b%C3%A9n%C3%A9fices-du-reconditionnement-par-rapport-au-neuf/)
-- Frédéric Bordage, *Sobriété numérique* (Buchet-Chastel, 2019), sur les obésiciels et l'obsolescence programmée.
-- David Graeber, *Dette : 5 000 ans d'histoire* (Les liens qui libèrent, 2013), pour *usus, fructus, abusus*.
-- Guy Debord, *Commentaires sur la société du spectacle* (1988), pour *Cui prodest ?*
-- Stéphane Foucart, Stéphane Horel, Sylvain Laurens, *Les Gardiens de la raison* (La Découverte, 2020).
+- **Bibliothèque personnelle :** Charles Babbage, *On the Economy of Machinery and Manufactures* (1832), chap. 19.
+- **ADEME :** *La face cachée du numérique. Les clés pour agir* (103 kg CO₂e fabrication / 156 kg cycle de vie, 600 kg de matières premières pour un portable de 2 kg) ; *Base Empreinte* / *Impact CO2* (~183 kg CO₂e fabrication pour un portable 15 pouces).
+- **RTE :** *Bilan électrique 2025* (19,6 g CO₂e/kWh en émissions directes de production en France).
+- **Microsoft :** documentation officielle sur la fin du support de Windows 10, prolongation ESU particuliers jusqu'au 12 octobre 2027 (mise à jour du 25 juin 2026) et fin de support de Windows 11 24H2 Home/Pro au 13 octobre 2026 (`support.microsoft.com`).
+- **Canalys :** estimation du 21 décembre 2023 (240 millions de PC exposés à la fin de support Windows 10).
+- **Commission européenne :** règlement (UE) 2023/1670 sur l'écoconception des smartphones et tablettes (application juin 2025).
+- **Citations classiques :** Horace, *Art poétique*, v. 63 ; Sénèque, *De brevitate vitae*, I, 3.

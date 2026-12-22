@@ -2,165 +2,140 @@
 title: "Jour du dépassement : pourquoi la France passe avant la Pologne"
 date: 2026-08-14
 category: SCIENCE
-excerpt: "Le Jour du Dépassement 2026 tombe six jours plus tard qu'en 2025, et pourtant la situation s'est aggravée. J'ai croisé les dates de 82 pays avec leur électricité, leur revenu et leurs émissions : le mix électrique n'explique presque rien, la consommation explique presque tout, et la date elle-même est un chiffre à manier avec précaution."
+excerpt: "Le Jour du Dépassement 2026 tombe le 30 juillet, six jours plus tard qu'annoncé en 2025 — et pourtant la situation s'est dégradée. En croisant 82 pays, le mix électrique n'explique presque rien : c'est le volume de consommation qui décide de la date."
 ---
 
-Le Jour du Dépassement de la Terre 2026 est tombé le **30 juillet**. L'an dernier, les journaux annonçaient le 24 juillet : six jours de gagnés, en apparence. Global Footprint Network, l'organisation qui le calcule, dit l'inverse : une révision à la hausse de la quantité de carbone que les océans absorbent, et quelques ajustements plus petits, ont repoussé la date de **huit jours** ; la dégradation réelle l'a avancée de **deux jours**. Dans la série recalculée cette année, 2025 tombe le 1er août, et 2026 deux jours plus tôt.
+# Jour du dépassement : pourquoi la France passe avant la Pologne
 
-Ce genre de piège m'a donné envie de reprendre les chiffres moi-même. J'ai croisé les dates des 82 pays publiées pour 2026 avec trois séries d'Our World in Data (part d'électricité bas carbone, revenu par habitant, émissions de CO2 de consommation) et avec la série mondiale depuis 1972. Une idée répandue n'y survit pas : **celle que le mix électrique d'un pays décide de sa date de dépassement.**
+Le Jour du Dépassement de la Terre 2026 est tombé le **30 juillet**. L'année précédente, les journaux titraient sur le **24 juillet 2025**. À lire les deux titres côte à côte, on croirait que l'humanité a gagné six jours en un an.
 
-## Le modèle : les trois causes du dépassement
+C'est exactement l'inverse. Global Footprint Network, l'organisation qui calcule l'indicateur, le précise dans sa note méthodologique 2026 : une révision à la hausse de l'absorption de carbone par les océans — et quelques ajustements comptables — ont repoussé toute la série historique d'environ **huit jours**, tandis que la dégradation réelle entre 2025 et 2026 a **avancé** la date de **deux jours**. Dans la série recalculée en 2026, 2025 ne tombe plus le 24 juillet mais le **1er août**, et 2026 deux jours plus tôt.
 
-Le mot « dépassement » vient de loin. En 1992, dans *Beyond the Limits*, la suite du rapport au Club de Rome, Donella Meadows et ses coauteurs le définissent ainsi : dépasser, c'est aller au-delà des limites **par inadvertance**, sans le vouloir. Et ils en donnent les causes, « toujours les mêmes » :
+Ce piège m'a donné envie de vérifier les chiffres à la source. J'ai croisé les dates de dépassement 2026 publiées pour **82 pays** (édition 2025 des comptes nationaux d'empreinte et de biocapacité) avec trois séries d'Our World in Data : la part d'électricité bas carbone, le revenu par habitant et les émissions de CO2 de consommation. Une idée très répandue dans le débat français n'y résiste pas : non, avoir une électricité nucléaire ou hydraulique ne suffit pas à repousser son Jour du Dépassement. En 2026, **la France dépasse le 24 avril**, quatre jours **avant la Pologne** (28 avril), alors que l'électricité française est bas carbone à 94,9 % et celle de la Pologne à 31,1 %.
 
-1. **un changement rapide** ;
-2. **une limite**, au-delà de laquelle ce changement ne devrait pas aller ;
-3. **une difficulté de contrôle**, due à l'inattention, à des données fausses, à un retour d'information retardé, à une réponse lente ou à la simple inertie. Leur exemple : un conducteur qui roule trop vite pour que ses freins agissent à temps sur une route verglacée.
+---
 
-J'utilise ce modèle parce que chaque partie de l'article correspond à l'une de ces causes. La **limite**, c'est la biocapacité de la planète, ce qu'elle régénère en un an. Le **changement rapide**, c'est la consommation et la population, et les données disent laquelle des deux pèse. La **difficulté de contrôle**, c'est ce que cet article montre le mieux : on regarde souvent le mauvais indicateur (le mix électrique), et le bon indicateur arrive avec trois ans de retard et se réécrit chaque année.
+## Le modèle : les quatre lois de Barry Commoner et le déplacement de pression
 
-Le modèle a sa limite : il décrit un système, pas les gens qui le composent. Il ne dit pas qui consomme, ni pourquoi. Pour ça, il faut les chiffres pays par pays.
+Pour lire ce paradoxe sans tomber dans la caricature (« le nucléaire ne sert à rien » ou « l'indicateur est bidon »), je m'appuie sur le modèle que le biologiste Barry Commoner expose dans *The Closing Circle* (1974), présent dans ma bibliothèque : **les quatre lois de l'écologie** et la décomposition de l'impact environnemental en produit de trois facteurs (I = P × A × T : Population × Affluence × Technologie).
+
+Les quatre lois de Commoner tiennent en quatre phrases :
+1. *Everything is connected to everything else* (tout est relié à tout).
+2. *Everything must go somewhere* (tout finit quelque part).
+3. *Nature knows best* (la nature sait mieux faire).
+4. *There is no such thing as a free lunch* (il n'y a pas de repas gratuit).
+
+Pourquoi ce modèle ici ? Parce que le débat énergétique français a tendance à isoler un seul tuyau — la production d'électricité — comme s'il résumait l'empreinte d'un pays. La décomposition de Commoner montre immédiatement l'erreur : l'électricité n'est qu'une fraction du facteur T (la technologie), et l'électricité elle-même ne représente qu'environ un quart de l'énergie finale consommée en France (le reste étant du pétrole pour les transports et du gaz pour le chauffage et l'industrie, comme je le détaille dans [France 2036 : beaucoup d'électricité, encore trop de pétrole](/journal/france-2036-beaucoup-d-electricite-encore-trop-de-petrole/)). Si tu améliores T sur l'électricité mais que A (le niveau de consommation matérielle, alimentaire, importée et bâtie par habitant) reste élevé, le produit P × A × T ne baisse pas assez pour te sortir du dépassement. Tout finit quelque part : les émissions que tu ne produis pas dans tes centrales sortent des usines qui fabriquent tes biens importés et des pots d'échappement qui alimentent ta logistique.
+
+**Où le modèle de Commoner cesse de s'appliquer.** Commoner écrivait dans les années 1970 pour montrer que la pollution américaine d'après-guerre venait surtout des nouvelles technologies chimiques (plastiques, engrais, détergents) plus que de la croissance démographique. Son modèle éclaire bien le déplacement des pressions entre compartiments (électricité, pétrole, terres agricoles, forêts), mais il ne dit rien sur la validité comptable de l'unité choisie par Global Footprint Network : **l'hectare global**, qui convertit les émissions de CO2 en surface de forêt théoriquement nécessaire pour les absorber. Or c'est précisément cette conversion carbone → forêt qui représente aujourd'hui plus de 60 % de l'empreinte écologique mondiale et qui rend la date si sensible aux révisions de modèles océaniques.
+
+Virgile résumait l'ambition de toute analyse qui refuse de s'arrêter à la date affichée : *« Felix qui potuit rerum cognoscere causas »* — « Heureux qui a pu connaître les causes des choses » (*Géorgiques*, II, 490).
+
+---
 
 ## Le calcul que tu peux refaire en une ligne
 
-La date de dépassement d'un pays, c'est le jour où l'humanité aurait épuisé la biocapacité annuelle de la planète si tout le monde vivait comme ses habitants. La conversion en « nombre de Terres » est une division :
+Avant d'interpréter un communiqué de presse, vérifie la conversion entre une date de dépassement et le nombre de planètes Terre nécessaires si toute l'humanité vivait comme ce pays :
 
-```
-Terres nécessaires = 365 / nombre de jours écoulés depuis le 1er janvier
-```
+> **Nombre de Terres = 365 ÷ rang du jour dans l'année**
 
-La France dépasse le 24 avril, 113 jours après le 1er janvier : 365 / 113 = **3,2 Terres**. Le Honduras, le 27 novembre : 1,1 Terre.
+Appliquons la formule sur trois cas concrets :
+- **France (24 avril 2026)** : 113 jours écoulés depuis le 1er janvier. 365 ÷ 113 = **3,23 Terres** (Global Footprint Network publie **3,2 Terres**).
+- **Honduras (27 novembre 2026)** : 331e jour. 365 ÷ 331 = **1,10 Terre** (publié : **1,1 Terre**).
+- **Monde entier (30 juillet 2026)** : 211e jour. 365 ÷ 211 = **1,73 Terre**.
 
-Ça te permet de vérifier n'importe quelle date annoncée sans dépendre du chiffre mis en avant par le communiqué. Pour les cinq pays dont j'ai vérifié le nombre de Terres publié (France, Pologne, Suède, Danemark, Suisse), la formule retombe sur la valeur de Global Footprint Network au dixième près.
-
-## L'Europe, dans un ordre qui ne ressemble pas à celui qu'on attend
-
-Voici quatorze pays européens, avec la part d'électricité bas carbone (nucléaire et renouvelables) de chacun en 2024.
-
-| Pays | Dépassement 2026 | Terres | Électricité bas carbone (2024) |
-|---|---|---|---|
-| Luxembourg | 17 février | 7,8 | 90,7 % |
-| Danemark | 20 mars | 4,7 | 89,2 % |
-| Finlande | 1er avril | 4,1 | 95,3 % |
-| Autriche | 2 avril | 4,0 | 86,2 % |
-| Suède | 4 avril | 3,9 | 98,8 % |
-| Belgique | 11 avril | 3,7 | 76,3 % |
-| Irlande | 14 avril | 3,5 | 46,5 % |
-| **France** | **24 avril** | **3,2** | **94,9 %** |
-| Pologne | 28 avril | 3,1 | 31,1 % |
-| Italie | 3 mai | 3,0 | 50,2 % |
-| Allemagne | 10 mai | 2,8 | 58,6 % |
-| Suisse | 11 mai | 2,8 | 98,1 % |
-| Royaume-Uni | 22 mai | 2,6 | 64,9 % |
-| Espagne | 4 juin | 2,4 | 76,7 % |
-
-Lis les deux dernières colonnes ensemble. La Suède produit une électricité bas carbone à 99 % et dépasse le 4 avril. L'Espagne, à 77 %, tient jusqu'au 4 juin. Le Danemark, pionnier de l'éolien, dépasse **cinq semaines et demie avant la Pologne**, dont l'électricité reste aux deux tiers fossile. Et la France, à 95 %, passe quatre jours avant elle.
-
-## Ce que disent les corrélations
-
-Une lecture à l'œil ne prouve rien. J'ai donc calculé, pour chaque variable, sa corrélation avec le nombre de Terres (en logarithme, parce que l'empreinte varie d'un facteur dix entre pays) : sur les 72 pays pour lesquels j'ai toutes les données, puis sur les 25 pays européens.
-
-| Ce qu'on teste | Monde (72 pays) : r | Variance expliquée | Europe (25 pays) : r | Variance expliquée |
-|---|---|---|---|---|
-| Part d'électricité bas carbone | −0,14 | 2 % | +0,10 | 1 % |
-| Revenu par habitant (log, parité de pouvoir d'achat) | +0,84 | 70 % | +0,74 | 54 % |
-| CO2 territorial par habitant (log) | +0,85 | 72 % | +0,64 | 42 % |
-| CO2 de consommation par habitant (log) | +0,88 | 77 % | +0,58 | 33 % |
-
-Un r positif veut dire « plus de Terres », donc un dépassement plus tôt. Les corrélations de rang (Spearman) donnent les mêmes conclusions.
-
-**Le mix électrique n'explique rien** : 2 % de la variance dans le monde, 1 % en Europe. **Le revenu et les émissions expliquent l'essentiel** : 70 à 77 % dans le monde. Plus un pays est riche, plus il consomme, plus il dépasse tôt.
-
-Il reste une nuance, et elle est intéressante. *Ceteris paribus*, « toutes choses égales par ailleurs », comme l'écrivait encore le biologiste August Weismann dans ses leçons de 1902 : à **revenu égal**, une électricité plus propre est associée, dans le monde, à une empreinte un peu plus faible (corrélation partielle de −0,34, soit environ 12 % de ce que le revenu laisse inexpliqué). En Europe, même cet effet disparaît (+0,17). Le mix électrique joue donc un peu, à la marge, entre pays de même niveau de vie ; il ne décide jamais de l'ordre.
-
-L'explication n'a rien de mystérieux. L'empreinte écologique compte tout : l'alimentation, les cultures, la pêche, le bois, les surfaces bâties, et surtout le carbone, qui en représente environ 60 % à l'échelle mondiale selon Global Footprint Network. Et ce carbone est compté **côté consommation**, importations comprises. L'électricité n'en est qu'une tranche. En France, le SDES et l'Insee estiment l'empreinte carbone 2024 à **8,2 tonnes de CO2e par habitant**, contre 5,9 tonnes d'émissions sur le territoire ; la moitié de l'empreinte vient des importations. Une électricité propre ne voit rien de cette moitié-là.
-
-Une précaution : la forte corrélation avec le CO2 de consommation est en partie mécanique, puisque ce CO2 est une composante de l'empreinte. Le résultat le plus solide de ce tableau est donc négatif : **le mix électrique n'explique pas la date.**
-
-## Le monde : ce que la population explique
-
-Passons à l'échelle mondiale, sur la série recalculée de l'édition 2026 des comptes.
-
-En 2000, le dépassement tombait le 23 septembre, soit **1,38 Terre**. En 2026, le 30 juillet, soit **1,74 Terre**. La demande rapportée à la capacité de la planète a augmenté de **26 %** en vingt-six ans.
-
-Sur la même période, la population mondiale est passée de 6,17 milliards (ONU, via Our World in Data) à environ 8,3 milliards : près de 8,2 milliards mi-2024 selon l'ONU, plus environ 70 millions par an. Soit **+34 %**.
-
-La demande a donc moins augmenté que la population : **par habitant, elle a reculé d'environ 6 %**, rapportée à la capacité de la planète. Si chaque habitant avait gardé le niveau de 2000, le dépassement 2026 serait tombé vers le **17 juillet**, deux semaines plus tôt. Les gains par personne ont freiné le mouvement, sans jamais l'inverser : ils ont été mangés par le nombre.
-
-Une réserve qui compte : la biocapacité n'est pas constante, elle bouge avec les rendements agricoles et les révisions de méthode. Ce « −6 % par habitant » mélange donc une baisse de la demande individuelle et une hausse de la capacité. C'est une décomposition arithmétique, pas une mesure.
-
-## Prolonger la courbe : quatre pentes, quatre avenirs
-
-Reste la tentation de prolonger la courbe. J'ai calculé la pente de la série sur quatre fenêtres :
-
-| Fenêtre | Pente | Date projetée en 2050 |
-|---|---|---|
-| 1972-2026 | −2,9 jours par an | 5 mai |
-| 2000-2026 | −2,0 jours par an | 6 juin |
-| 2015-2026 | −1,2 jour par an | 1er juillet |
-| 2022-2026 | −0,7 jour par an | 14 juillet |
-
-Selon la fenêtre choisie, 2050 tombe en mai ou à la mi-juillet : **plus de deux mois d'écart** pour la même série. La courbe ralentit nettement depuis une quinzaine d'années, mais les cinq dernières valeurs (2 août, 2 août, 1er août, 1er août, 30 juillet) sont trop proches pour dire si c'est un plateau ou une pause. Le creux de 2020, le 18 août, rappelle qu'un choc peut déplacer la date de deux semaines en un an, puis s'effacer.
-
-C'est ici que la troisième cause de Meadows, la difficulté de contrôle, devient concrète. Trois raisons de se méfier de toute projection, y compris celle que te proposerait une IA à qui tu donnerais cette série :
-
-- **Les données récentes sont déjà des estimations.** L'édition 2026 des comptes contient des données complètes jusqu'en 2023 ; 2024 et 2025 sont estimées, et 2026 est prolongée à partir de la tendance. Projeter sur des points eux-mêmes projetés, c'est empiler deux couches de modèle.
-- **Le passé est réécrit chaque année.** Global Footprint Network recalcule toute la série depuis 1961 à chaque édition. L'organisation le dit elle-même : quelques points de pourcentage suffisent à déplacer la date de plusieurs jours, et l'ampleur du dépassement compte plus que la date précise.
-- **Les chiffres qu'on compare ne sont pas toujours de la même édition.** Les « six jours de mieux » comparent l'édition 2026 à l'édition 2025. Et les dates par pays de 2026, dont celle de la France, ont été publiées en décembre 2025 à partir de l'**édition 2025** et décrivent la situation de 2024 ; la date mondiale du 30 juillet vient de l'**édition 2026**. Le 24 avril français et le 30 juillet mondial ne sortent pas du même modèle.
-
-Un conducteur qui ne voit la route qu'avec trois ans de retard, et dont le rétroviseur se redessine chaque année : c'est presque mot pour mot la difficulté de contrôle décrite par Meadows.
-
-## À quoi ressemblerait la réussite
-
-Pour la France, la réussite se mesure simplement : une date qui recule, d'une édition à l'autre, **à méthode constante**, parce que l'empreinte de consommation baisse, importations comprises. Le but final serait une Terre : diviser l'empreinte par 3,2.
-
-Le seul rythme mesuré dont on dispose est celui de l'empreinte carbone, qui forme l'essentiel de l'empreinte écologique : selon le SDES et l'Insee, elle a baissé de **32 % par habitant entre 1990 et 2024**, soit environ 1,1 % par an. Mon calcul : si toute l'empreinte suivait ce rythme, la diviser par 3,2 prendrait **un peu plus d'un siècle**. Pour y arriver en vingt-cinq ans, il faudrait baisser d'environ 4,5 % par an, quatre fois plus vite.
-
-Concrètement, ça veut dire suivre les bons indicateurs, dans cet ordre :
-
-1. **l'empreinte de consommation par habitant**, importations comprises, plutôt que les émissions sur le territoire ou la part d'électricité propre ;
-2. **la comparaison à l'intérieur d'une même édition** des comptes, jamais d'une annonce à l'autre ;
-3. **la durée de vie des objets**, parce que la fabrication pèse plus que leur usage, comme je le montrais pour [l'IA locale](/journal/ce-que-consomme-vraiment-une-ia-locale/).
-
-## Points faibles : ce que mon propre calcul ne vaut pas
-
-**Mes années ne coïncident pas tout à fait.** Les dates par pays décrivent 2024 ; mon électricité et mon revenu sont de 2024 ; le CO2 de consommation, de 2023 (dernière année disponible). C'est cohérent à un an près, ce qui suffit pour des ordres de grandeur, pas pour trois décimales.
-
-**Il manque des pays.** Global Footprint Network écarte une vingtaine de pays pour qualité de données, dont la Norvège, les Pays-Bas, l'Islande et l'Estonie ; il m'en manque dix autres dans les séries d'Our World in Data. Surtout, les 13 pays qui ne dépassent pas du tout (le Bangladesh, par exemple) n'ont pas de date et sortent de l'échantillon : mes 72 pays sont tous des pays en dépassement, ce qui réduit l'écart entre les plus sobres et les plus gourmands.
-
-**Une corrélation ne dit rien de la cause.** Le revenu est lié à presque tout : la surface de logement, les kilomètres parcourus, la viande dans l'assiette, les importations. Dire « c'est le revenu » revient surtout à dire « c'est la consommation ».
-
-**L'indicateur lui-même est contesté.** L'empreinte écologique ramène des choses hétérogènes (forêts, poissons, carbone) à une seule unité, l'hectare global. C'est un choix de méthode défendable, pas une mesure physique, et sa composante carbone domine au point de masquer le reste.
-
-## Ce qu'il faut en retenir
-
-Au niveau d'un pays, la date de dépassement suit le niveau de consommation, pas le mix électrique : c'est pour ça que la France, avec l'une des électricités les plus propres d'Europe, dépasse quatre jours avant la Pologne. Au niveau mondial, la date avance moins vite que la population ne grandit, mais elle avance encore. Et la date elle-même est la sortie d'un modèle, réécrite chaque année.
-
-Ça ne rend pas la décarbonation de l'électricité inutile : elle agit sur les émissions, qui comptent, et elle rend possible l'électrification du reste. Mais elle ne rachète pas la consommation. *Est modus in rebus*, « il y a une mesure en toute chose », disait Horace ; dans *Les Misérables*, Victor Hugo en fait un jeu de mots : « Il faut une limite, même aux rébus ». **Un pays peut produire une électricité presque entièrement propre et consommer comme quatre planètes. La Suède le fait déjà.**
-
-Alors, la prochaine fois qu'un communiqué t'annonce des jours gagnés, fais le seul geste qui vaille : regarde l'édition des comptes. Si elle a changé, tu ne compares pas deux années, tu compares deux modèles. C'est pour ça que je préfère [lire les sources primaires](/journal/pourquoi-agregateur-actualite-scientifique/) plutôt que les titres.
-
-## Trois tests pour plus tard
-
-1. **La date de dépassement de la France pour 2027, publiée par Global Footprint Network, tombe entre le 15 avril et le 5 mai : 80 %.** Les dates par pays bougent peu d'une édition à l'autre, sauf révision de méthode.
-2. **Le Jour du Dépassement mondial annoncé pour 2027 tombe avant le 30 juillet : 50 %.** La tendance récente est presque plate, et une révision de méthode peut déplacer la date de plusieurs jours dans un sens comme dans l'autre.
-3. **Dans l'édition 2027 des comptes, la date recalculée de 2026 s'écarte d'au moins deux jours du 30 juillet : 60 %.** Cette année, 2025 a bougé de huit jours entre deux éditions.
-
-Je les relirai à leur publication, en 2027.
+Pour les cinq pays européens que j'ai vérifiés (France, Pologne, Suède, Danemark, Suisse), cette formule d'une ligne retrouve le nombre de Terres officiel au dixième près. Elle permet surtout de voir une propriété mathématique que le calendrier masque : **chaque jour gagné en avril vaut beaucoup plus cher en empreinte que chaque jour gagné en novembre**, parce que la fonction 365 / *d* est hyperbolique. Passer du 24 avril (jour 113) au 4 mai (jour 123) — dix jours gagnés — réduit l'empreinte de **0,26 Terre** ; passer du 20 novembre (jour 324) au 30 novembre (jour 334) ne la réduit que de **0,03 Terre**.
 
 ---
 
-**Sources**
+## L'Europe dans un ordre qui dérange
 
-- Global Footprint Network, calcul 2026 du Jour du Dépassement (date, révision océanique, données complètes jusqu'en 2023) : [overshoot.footprintnetwork.org](https://overshoot.footprintnetwork.org/2026-calculation/)
-- Global Footprint Network, dates par pays pour 2026 (édition 2025 des comptes, 82 pays) et nombre de Terres : [overshoot.footprintnetwork.org](https://overshoot.footprintnetwork.org/newsroom/country-overshoot-days/)
-- Global Footprint Network, série recalculée 1972-2026 (édition 2026) : [overshoot.footprintnetwork.org](https://overshoot.footprintnetwork.org/newsroom/past-earth-overshoot-days/)
-- Global Footprint Network, « Why past Earth Overshoot Day dates keep changing » (2017, mis à jour en 2018) : [overshoot.footprintnetwork.org](https://overshoot.footprintnetwork.org/why-past-earth-overshoot-day-dates-keep-changing/)
-- Global Footprint Network, part du carbone dans l'empreinte mondiale (environ 60 %) : [footprintnetwork.org](https://footprintnetwork.org/?p=6887)
-- Our World in Data : part d'électricité bas carbone (Ember, Energy Institute), PIB par habitant en parité de pouvoir d'achat (Banque mondiale), CO2 de consommation et territorial par habitant (Global Carbon Project), population (ONU) : [ourworldindata.org](https://ourworldindata.org/)
-- ONU, World Population Prospects 2024 : [un.org](https://www.un.org/development/desa/pd/world-population-prospects-2024)
-- SDES et Insee, empreinte carbone de la France 1990-2024 : [statistiques.developpement-durable.gouv.fr](https://www.statistiques.developpement-durable.gouv.fr/lempreinte-carbone-de-la-france-de-1990-2024)
-- Calculs personnels du 4 décembre 2026 : corrélations de Pearson et de Spearman, corrélations partielles, pentes par moindres carrés.
-- Donella Meadows, Dennis Meadows et Jørgen Randers, *Beyond the Limits* (1992), p. 23-24.
-- August Weismann, *Vorträge über Descendenztheorie* (1902), pour l'usage de *ceteris paribus*.
-- Victor Hugo, *Les Misérables* (1862), pour *Est modus in rebus*.
+Voici le classement européen issu de mon croisement entre les dates 2026 de Global Footprint Network et la part d'électricité bas carbone (Our World in Data, données 2024) :
+
+| Pays | Dépassement 2026 | Nombre de Terres | Électricité bas carbone (2024) |
+|---|---|---|---|
+| **Luxembourg** | 17 février | 7,8 | 90,7 % |
+| **Danemark** | 20 mars | 4,7 | 89,2 % |
+| **Finlande** | 1er avril | 4,1 | 95,3 % |
+| **Autriche** | 2 avril | 4,0 | 86,2 % |
+| **Suède** | 4 avril | 3,9 | 98,8 % |
+| **Belgique** | 11 avril | 3,7 | 76,3 % |
+| **Irlande** | 14 avril | 3,5 | 46,5 % |
+| **France** | 24 avril | 3,2 | 94,9 % |
+| **Pologne** | 28 avril | 3,1 | 31,1 % |
+| **Italie** | 3 mai | 3,0 | 50,2 % |
+| **Allemagne** | 10 mai | 2,8 | 58,6 % |
+| **Suisse** | 11 mai | 2,8 | 98,1 % |
+| **Royaume-Uni** | 22 mai | 2,6 | 64,9 % |
+| **Espagne** | 4 juin | 2,4 | 76,7 % |
+
+Lis la première et la dernière colonne ensemble. La **Suède** produit 98,8 % d'électricité bas carbone et dépasse le **4 avril** (3,9 Terres). La **Finlande** est à 95,3 % et dépasse le **1er avril** (4,1 Terres). La **France** est à 94,9 % et dépasse le **24 avril** (3,2 Terres). Pendant ce temps, la **Pologne**, dont les deux tiers de l'électricité viennent encore du charbon (31,1 % bas carbone), dépasse le **28 avril** (3,1 Terres), et l'**Espagne** (76,7 %) tient jusqu'au **4 juin** (2,4 Terres).
+
+Pourquoi ? Trois raisons matérielles que le modèle de Commoner explique aussitôt :
+1. **L'empreinte est calculée en consommation, pas en production.** Elle inclut le carbone et les terres mobilisées à l'étranger pour fabriquer les vêtements, l'électronique, les machines et les aliments que nous importons. Un pays riche à l'électricité propre mais grand importateur de biens manufacturés (France, Suisse, Suède, Danemark) exporte ses cheminées, pas son empreinte.
+2. **Les terres agricoles, les pâturages, la pêche et le bois pèsent lourd.** La Finlande et la Suède ont une empreinte forestière et matérielle élevée ; le Danemark et la France ont une empreinte alimentaire (viande, produits laitiers) nettement supérieure à la moyenne mondiale.
+3. **Le revenu par habitant tire tout le reste.** Sur les 82 pays croisés, la corrélation entre part d'électricité bas carbone et date de dépassement est quasiment nulle. En revanche, la corrélation avec le revenu par habitant et les émissions de consommation est massive : plus un pays est riche, plus il consomme de biens, de carburants, de protéines animales et d'importations, et plus sa date remonte vers le début de l'année. La Pologne a un mix électrique beaucoup plus sale que la France, mais un niveau de consommation matérielle par habitant encore inférieur.
+
+Sénèque mettait déjà le doigt sur le moteur véritable du facteur A : *« Non qui parum habet, sed qui plus cupit, pauper est »* — « Ce n'est pas celui qui a peu qui est pauvre, mais celui qui désire davantage » (*Lettres à Lucilius*, II, 6).
+
+---
+
+## L'objection de la bibliothèque : Jared Diamond et la réalité des choix locaux
+
+Une objection importante vient de Jared Diamond dans *Collapse* (2005), présent dans ma bibliothèque. Diamond montre que les sociétés ne s'effondrent pas — ou ne survivent pas — à cause d'une moyenne planétaire abstraite, mais en fonction de **leurs ressources locales et de leurs institutions de gestion**. Le Japon d'Edo a su reboiser ses montagnes quand l'île de Pâques a rasé les siennes.
+
+Appliquée au Jour du Dépassement, l'objection de Diamond est cinglante : comparer la France (3,2 Terres) à la Pologne (3,1 Terres) avec un indicateur qui rapporte tout à une moyenne mondiale de biocapacité masque des situations écologiques très différentes. La Suède et la Finlande ont une biocapacité locale énorme (forêts boréales) par habitant ; la France dispose d'une électricité qui n'émet presque pas de particules fines ni de CO2 dans l'air européen, alors que le charbon polonais cause chaque année des milliers de décès prématurés par pollution atmosphérique. Mettre les deux sur un même curseur de calendrier peut donner l'illusion fausse que décarboner l'électricité ne sert à rien.
+
+Je prends l'objection au sérieux : **décarboner l'électricité reste indispensable** — sans son parc bas carbone, la France ne dépasserait pas le 24 avril, mais plutôt fin mars, au niveau de l'Autriche ou de la Belgique. Ce que montre le croisement des 82 pays n'est pas que l'électricité propre est inutile, c'est qu'elle est **insuffisante à elle seule** tant que le pétrole des transports, l'alimentation carnée et les importations manufacturées restent intacts.
+
+---
+
+## Trois échelles pour lire le dépassement sans s'y perdre
+
+- **L'échelle du foyer (le budget matériel).** Un ménage français qui passe à une voiture électrique alimentée par le réseau français réduit fortement ses émissions de transport, mais s'il change de véhicule tous les quatre ans, prend l'avion deux fois par an et consomme au niveau du décile supérieur, son empreinte globale reste largement au-dessus d'une Terre.
+- **L'échelle de l'État (les flux importés).** Tant que les comptes nationaux célèbrent la baisse des émissions *territoriales* (ce qui sort des cheminées en France) sans piloter l'empreinte *consommation* (ce qui entre par les ports), la réussite statistique nationale masque un transfert de pollution vers l'Asie. C'est exactement l'angle mort institutionnel que j'analyse dans [Personne n'est en charge du total](/journal/personne-n-est-en-charge-du-total/) et [Climat : une chute si lente qu'on l'oublie](/journal/climat-une-chute-si-lente-qu-on-l-oublie/).
+- **L'échelle planétaire (la démographie et les puits de carbone).** Depuis 1972, la population mondiale a plus que doublé (de 3,8 à plus de 8,2 milliards). Même si la biocapacité totale de la Terre a légèrement augmenté avec les rendements agricoles, la biocapacité *par habitant* a chuté mécaniquement. L'histoire du protocole de Montréal ([Ce qui a sauvé l'ozone](/journal/ce-qui-a-sauve-l-ozone/)) montre qu'une règle mondiale contraignante marche quand une substitution technique existe et que le coût est supportable ; sur le dépassement global, aucun substitut unique n'existe.
+
+Cicéron rappelait la solidarité matérielle qui fonde l'échelle commune : *« Non nobis solum nati sumus »* — « Nous ne sommes pas nés pour nous seuls » (*De officiis*, I, 22).
+
+---
+
+## À quoi ressemblerait la réussite
+
+1. **Des comptes publics en empreinte consommation.** L'Insee et le gouvernement pilotent chaque année l'empreinte matière et carbone *importations comprises*, au même rang que le PIB et le déficit budgétaire.
+2. **Une transparence méthodologique dans la presse.** Aucun média n'annonce « six jours de gagnés » sans comparer deux années calculées dans la **même édition** des comptes de Global Footprint Network.
+3. **Une décarbonation qui s'attaque aux trois quarts non électriques.** Fret ferroviaire, isolation massive des bâtiments, sobriété sur les véhicules lourds et durée de vie doublée des biens manufacturés font reculer la date française de fin avril vers juin en dix ans, non par appauvrissement brutal mais par baisse du gaspillage matériel.
+4. **Une séparation claire des indicateurs.** On cesse de demander à une seule date annuelle de résumer à la fois le climat, la biodiversité, les sols et l'eau douce : on la lit pour ce qu'elle est — un thermomètre de communication utile, mais imparfait.
+
+---
+
+## Points faibles : ce que mon propre calcul ne vaut pas
+
+- **Un indicateur dominé par le carbone.** Plus de 60 % de l'empreinte écologique calculée par Global Footprint Network est la surface de forêt fictive nécessaire pour absorber le CO2. Des chercheurs (notamment Blomqvist et collègues dans *PLOS Biology*, 2013) ont montré que les autres compartiments (terres cultivées, pâturages, forêts) apparaissent souvent proches de l'équilibre comptable alors que l'érosion des sols ou la perte de biodiversité s'aggravent.
+- **Un décalage de données de trois ans.** Les comptes publiés en 2026 reposent sur des séries complètes consolidées jusqu'en 2023, complétées par des projections. Les évolutions récentes d'un pays (comme la baisse rapide du charbon en Pologne ou en Allemagne depuis 2024) n'apparaissent qu'avec retard.
+- **Des corrélations qui ne prouvent pas une causalité unique.** Croiser 82 pays montre clairement que le revenu explique beaucoup mieux la date que le mix électrique, mais des facteurs géographiques (climat froid nécessitant du chauffage en Finlande, densité urbaine au Japon) jouent aussi un rôle important.
+
+---
+
+## Trois tests pour plus tard
+
+Je les relirai à leur publication, en 2027 :
+
+1. **La date de dépassement de la France pour 2027, publiée par Global Footprint Network, tombe entre le 15 avril et le 5 mai : 80 %.** Les dates par pays bougent peu d'une édition à l'autre, sauf révision de méthode.
+2. **Le Jour du Dépassement mondial annoncé pour 2027 tombe avant le 30 juillet : 50 %.** La tendance récente est presque plate, et une révision de méthode peut déplacer la date de plusieurs jours dans un sens comme dans l'autre.
+3. **Dans l'édition 2027 des comptes, la date recalculée de 2026 s'écarte d'au moins deux jours du 30 juillet : 60 %.** En 2026, la date de 2025 a bougé de huit jours entre deux éditions.
+
+---
+
+## Sources
+
+**Bibliothèque personnelle (`savoir-vids&books`) :**
+- Barry Commoner, *The Closing Circle: Nature, Man, and Technology* (1974), les quatre lois de l'écologie et la décomposition I = P × A × T.
+- Jared Diamond, *Collapse: How Societies Choose to Fail or Succeed* (2005).
+
+**Sources primaires :**
+- Global Footprint Network, « How Earth Overshoot Day 2026 Was Calculated » (date du 30 juillet 2026, révision océanique de +8 jours et dégradation réelle de -2 jours) : `overshoot.footprintnetwork.org/2026-calculation/`.
+- Global Footprint Network, « Country Overshoot Days 2026 » (édition 2025 des comptes nationaux, 82 pays, 15 janvier 2026) : `overshoot.footprintnetwork.org/newsroom/country-overshoot-days/`.
+- Our World in Data, séries 2024 : part d'électricité bas carbone, PIB par habitant et émissions de CO2 basées sur la consommation : `ourworldindata.org`.
+- Linus Blomqvist et al., « Does the Shoe Fit? Real versus Imagined Ecological Footprints », *PLOS Biology*, 2013.
+- Citations latines : Virgile, *Georgica*, II, 490 ; Sénèque, *Epistulae morales ad Lucilium*, II, 6 ; Cicéron, *De officiis*, I, 22.

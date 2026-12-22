@@ -2,219 +2,155 @@
 title: "14 % des profs utilisent l'IA : le retard n'est pas l'outil"
 date: 2026-10-06
 category: "RÉFLEXION"
-excerpt: "La France a déjà un tuteur adaptatif gratuit en seconde et une IA d'État souveraine. Mais 9 % de ses profs ont été formés à l'IA, contre 38 % dans l'OCDE. Le débat qu'il faut ouvrir n'est pas « pour ou contre l'IA à l'école » : c'est qui apprend à s'en servir, et pour qui."
+excerpt: "La France a déjà MIA Seconde et une IA d'État souveraine, mais 9 % de ses profs ont été formés à l'IA contre 38 % dans l'OCDE. Relu avec la zone proximale de développement de Vygotsky et l'étude turque de Bastani et al. (PNAS, 2025), le vrai problème n'est pas d'équiper l'école : c'est d'éviter que la machine ne fasse l'effort à la place de l'élève."
 ---
 
-**14 %.** C'est la part des enseignants français qui disent avoir utilisé l'intelligence artificielle dans leur travail, selon l'enquête TALIS 2024 de l'OCDE. La moyenne des pays de l'OCDE est de 36 %, et l'éventail va de 75 % aux Émirats arabes unis et à Singapour à 14 % en France, tout en bas ([Café pédagogique](https://www.cafepedagogique.net/2025/10/07/talis-2024-une-formation-des-enseignants-defaillante/), [Internationale de l'Éducation](https://www.ei-ie.org/fr/item/31815:utilisation-de-lintelligence-artificielle-ce-quil-faut-retenir-de-lenquete-internationale-talis-2024)).
+14 %.
 
-On pourrait en conclure que l'école française refuse l'IA, ou que les outils n'existent pas. Ce serait faux sur les deux points. Les outils existent, certains sont gratuits et publics. Ce qui manque, c'est autre chose, et c'est ce qu'il faut mettre sur la table maintenant, avant que l'écart ne se creuse entre les élèves qui apprennent à se servir de l'IA chez eux et ceux qui ne l'apprendront nulle part.
+C'est la part des enseignants français qui déclarent avoir utilisé l'intelligence artificielle dans leur travail, selon l'enquête internationale TALIS 2024 de l'OCDE. La moyenne des pays de l'OCDE s'établit à **36 %**, et l'éventail va de **75 %** aux Émirats arabes unis et à Singapour jusqu'à **14 %** en France — tout en bas du classement (OCDE, *Results from TALIS 2024* ; *Café pédagogique* ; Internationale de l'Éducation).
 
-Ma thèse est simple : **le retard de l'école française face à l'IA n'est pas technique, il est humain et institutionnel.** Et le débat à ouvrir tient en trois questions précises, qu'on peut poser dès le mois qui vient.
+Le réflexe immédiat consiste à accuser les enseignants français de conservatisme, ou l'État français de manquer d'outils. Les deux diagnostics sont faux.
 
-## Les outils existent déjà
+Les outils existent déjà, certains sont publics et gratuits. La France dispose de **MIA Seconde** — un outil adaptatif gratuit en mathématiques et en français déployé pour tous les élèves de seconde — et d'un **Assistant IA souverain de l'État** construit autour du modèle Albert et de Mistral AI (Vie publique, *Acteurs publics*, documentation Albert).
 
-Il y a de bonnes chances que tu ne le saches pas. Depuis septembre 2024, tous les élèves de seconde ont accès gratuitement à **MIA Seconde**, un outil développé par une entreprise française, EvidenceB, pour le ministère. Son principe : un test de positionnement d'abord, puis un parcours personnalisé parmi jusqu'à 20 000 exercices conçus par des enseignants et des chercheurs, en mathématiques et en français. Selon son cofondateur Thierry de Vulpillières, l'outil crée un parcours « en mettant une difficulté plus forte que ce que maîtrise l'élève, mais pas trop pour ne pas le décourager et pas trop simple pour ne pas l'ennuyer » ([CIDJ](https://www.cidj.com/actualite/mia-l-outil-d-intelligence-artificielle-pour-booster-le-niveau-des-lyceens)).
+Ce qui manque n'est pas le logiciel. C'est le passage à l'échelle humaine : selon la même enquête TALIS 2024, seulement **9 %** des enseignants français ont reçu une formation à l'IA, contre **38 %** en moyenne dans l'OCDE. Un écart de un à quatre.
 
-Le 16 juin 2026, le gouvernement a annoncé la généralisation de **l'Assistant IA de l'État** à tous les agents de la fonction publique d'État, enseignants compris, après une expérimentation auprès de 10 000 agents. L'outil est développé par la direction interministérielle du numérique avec Mistral AI et hébergé en France sur une infrastructure certifiée SecNumCloud ([Vie publique](https://www.vie-publique.fr/en-bref/303715-quelle-intelligence-artificielle-ia-au-service-de-letat) ; [Acteurs publics](https://acteurspublics.fr/articles/letat-generalise-son-assistant-ia-a-tous-les-agents-dans-une-version-amelioree/)). Une IA souveraine spécialisée pour les enseignants, pour préparer les cours ou évaluer les élèves, doit être disponible pendant l'année scolaire 2026-2027 ([La Classe](https://www.laclasse.fr/actualites/ia-elisabeth-borne-annonce-un-outil-ia-dedie-aux-enseignants)).
+Le débat qu'il faut ouvrir maintenant n'est pas « pour ou contre l'IA à l'école ». Les élèves l'utilisent déjà chez eux, avec ou sans l'autorisation du ministère. La vraie question est : **qui apprend à s'en servir pour progresser, et qui s'en sert pour ne plus rien apprendre ?**
 
-Et le ministère a publié un cadre d'usage : au premier degré, « les élèves sont sensibilisés aux connaissances de base de l'IA, sans manipuler directement les IA génératives » ([La Classe](https://www.laclasse.fr/actualites/ia-elisabeth-borne-annonce-un-outil-ia-dedie-aux-enseignants)).
+## Ce que l'IA fait vraiment à l'apprentissage : +48 % pendant l'exercice, −17 % à l'examen
 
-Autrement dit, la France a déjà, sur le papier, ce que beaucoup réclament : un tuteur adaptatif public et une IA d'État. Deux choses frappent pourtant. D'abord, je n'ai trouvé **aucune évaluation publique des résultats de MIA Seconde**, deux ans après son déploiement : on ne sait pas si les élèves qui l'utilisent progressent. Ensuite, l'assistant souverain est réservé aux adultes. Pour les élèves, en dehors de MIA, il n'existe pas d'IA publique conçue pour apprendre ; il reste les outils grand public, conçus pour répondre.
+Avant de distribuer des abonnements ou d'interdire les devoirs, il faut regarder ce que mesurent les expériences contrôlées.
 
-## Saluer l'initiative, mesurer l'écart
+En 2025, Hamsa Bastani et ses collègues (Wharton / Université de Pennsylvanie) ont publié dans *PNAS* (*Proceedings of the National Academy of Sciences*, 2025) une expérience randomisée menée auprès de près de mille lycéens en mathématiques en Turquie. Les élèves étaient répartis en trois groupes : un groupe témoin sans IA, un groupe disposant d'un accès libre à GPT-4 (« GPT Base »), et un groupe disposant d'une version bridée en mode tuteur socratique qui donne des indices sans jamais livrer la réponse finale (« GPT Tutor »).
 
-Il faut d'abord saluer ce qui a été fait. Mettre gratuitement un outil d'entraînement personnalisé entre les mains de tous les élèves de seconde, construire une IA d'État hébergée en France, qui ne dépend pas d'un fournisseur étranger : peu de pays l'ont fait. Le choix de modèles que l'État peut faire tourner sur ses propres serveurs est un vrai choix de souveraineté, pas un détail.
+Les résultats sont sans appel :
+- Pendant les séances d'entraînement, les élèves avec **GPT Base** réussissent **+48 %** mieux les exercices que le groupe témoin ; ceux avec **GPT Tutor** réussissent **+127 %** mieux.
+- Mais le jour de **l'examen sans IA**, les élèves qui s'étaient entraînés avec **GPT Base** obtiennent des résultats inférieurs de **−17 %** au groupe témoin. Ils avaient utilisé l'outil comme une béquille, et dès qu'on leur a retiré la béquille, ils avaient *moins* appris que s'ils n'avaient eu aucun outil.
+- Les élèves du groupe **GPT Tutor**, eux, ne subissent pas cette chute : leurs résultats à l'examen sans IA restent au niveau du groupe témoin, sans dégradation.
 
-Mais il faut aussi le dire franchement : **ce qu'on met aujourd'hui entre les mains des élèves n'est pas à la hauteur de ce dont un élève a besoin, ni de ce qui existe ailleurs.**
+Autre donnée cruciale : la qualité du modèle change tout. Le *Pedagogy Benchmark* (arXiv 2506.18710, 2025), qui évalue la capacité pédagogique réelle de 97 modèles de langage face à des erreurs d'élèves, mesure des scores allant de **28 % à 89 %**. L'écart entre un modèle de pointe bien réglé en tuteur et un modèle moyen n'est pas un détail d'ingénieur : c'est la différence entre un outil qui repère *pourquoi* un élève se trompe sur une fraction et un perroquet qui récite le corrigé.
 
-**Ce que reçoivent les élèves.** MIA Seconde n'est pas une IA générative. C'est un moteur d'exercices adaptatifs, une technique plus ancienne qui choisit des exercices dans une banque selon les réponses de l'élève ; il ne dialogue pas, n'explique pas autrement, ne répond pas à une question imprévue. Cette approche a perdu de son attrait auprès des spécialistes de l'apprentissage numérique depuis 2017. Et peu après la généralisation, à l'automne 2024, la cofondatrice d'EvidenceB, Catherine de Vulpillières, précisait que l'outil n'était proposé qu'à « quelques dizaines de milliers d'élèves », sur les 800 000 élèves de seconde annoncés ([Ekole](https://www.ekole.fr/blog/mia-seconde-a-lheure-de-chatgpt-le-tuteur-sous-intelligence-artificielle-de-leducation-nationale-est-il-deja-obsolete)). Les élèves du primaire, eux, ne doivent pas manipuler d'IA générative. Il n'existe donc, pour un collégien ou un lycéen français, **aucune IA conversationnelle publique** conçue pour apprendre.
+J'ai décrit dans [« 1 069 mots »](/journal/1069-mots/) et dans [« Les adultes n'existent pas, et l'IA non plus »](/journal/les-adultes-n-existent-pas-et-l-ia-non-plus/) le même piège à l'âge adulte : dès qu'une machine rédige ou résout à ta place, tu confonds la fluidité du résultat avec ta propre maîtrise. Comme le rappelle la maxime médicale latine *« primum non nocere »* — « d'abord, ne pas nuire » (tradition hippocratique latine, reprise par Georges Canguilhem dans ses *Études d'histoire et de philosophie des sciences*) —, une IA grand public lâchée sans garde-fou dans un lycée fait reculer les élèves qu'elle devait aider.
 
-**Ce que reçoivent les adultes.** L'infrastructure publique Albert propose plusieurs modèles ouverts : gpt-oss-120b d'OpenAI, Gemma 4 de Google, des modèles de Mistral AI, DeepSeek V4 Flash ([documentation Albert](https://guides.ia.numerique.gouv.fr/albert-api/modeles/available-models)). Ce sont de bons modèles de taille moyenne. Mais dans les classements indépendants qui testent le raisonnement, les mathématiques, les connaissances et le code, comme l'indice d'[Artificial Analysis](https://artificialanalysis.ai/leaderboards/models), ils se situent loin derrière les modèles de pointe d'Anthropic, de Google ou d'OpenAI : le meilleur d'entre eux, DeepSeek, obtient autour de la moitié du score des premiers, les autres beaucoup moins.
+## Le modèle : la Zone Proximale de Développement chez Lev Vygotsky
 
-**Ce que la pédagogie demande.** Il existe aussi des tests propres à l'enseignement. Le *Pedagogy Benchmark*, construit à partir d'examens de formation professionnelle d'enseignants, a évalué 97 modèles : leurs scores vont de 28 % à 89 % ([arXiv, 2025](https://arxiv.org/abs/2506.18710)). L'écart entre un modèle de pointe et un modèle moyen n'est pas un détail technique : c'est la différence entre un tuteur qui comprend pourquoi l'élève se trompe et un outil qui répète la règle.
+Pour comprendre pourquoi « GPT Base » détruit l'apprentissage alors qu'un tuteur guidé peut le soutenir, je m'appuie sur le concept forgé par le psychologue russe Lev Vygotsky dans *Pensée et Langage* (*Thought and Language*, 1934).
 
-Le constat est donc double. **L'initiative est juste ; l'outil des élèves est en retard d'une génération.** Un élève qui veut un vrai tuteur conversationnel ira le chercher sur une application grand public, celle-là même qui, sans garde-fous, le fait reculer à l'examen. La question n'est pas de renoncer à la souveraineté, mais de lui donner les moyens d'être au niveau : des modèles plus puissants, une version réglée en mode tuteur, ouverte aux élèves, et évaluée.
+Vygotsky observe qu'évaluer un élève uniquement sur ce qu'il réussit seul manque l'essentiel du développement. Entre ce que l'élève sait déjà faire sans aide (où il s'ennuie et ne progresse pas) et ce qu'il ne peut pas faire même aidé (où il décroche), il existe une bande étroite qu'il appelle la **Zone Proximale de Développement (ZPD)** :
 
-## Le retard est dans la formation
+> « L'écart entre l'âge mental réel d'un enfant et le niveau qu'il atteint dans la résolution de problèmes avec assistance indique sa zone proximale de développement. »
+> — Lev Vygotsky, *Thought and Language* (1934, éd. 1972)
 
-Pourquoi alors si peu de professeurs s'en servent-ils ? Les chiffres de TALIS 2024 sont sans ambiguïté :
+Dans ce modèle, apprendre exige deux conditions simultanées :
+1. **Un médiateur compétent** qui ajuste l'aide au millimètre — assez pour que l'élève ne reste pas bloqué, pas assez pour faire le travail à sa place ;
+2. **Un retrait progressif de l'échafaudage** : ce que l'élève fait aujourd'hui avec aide, il doit pouvoir le faire seul demain, à mains nues.
 
-| Indicateur | France | Moyenne OCDE |
-|---|---|---|
-| Enseignants ayant utilisé l'IA dans leur travail | **14 %** | 36 % |
-| Enseignants dont la formation de l'année a porté sur l'IA | **9 %** | 38 % |
-| Enseignants disant ne pas avoir les connaissances pour intégrer l'IA | 79 % | 75 % |
-| Enseignants jugeant l'infrastructure technique de l'établissement inadéquate | 50 % | 37 % |
-| Nouveaux enseignants jugeant leur formation initiale de qualité | **53 %** | 75 % |
+Relis l'expérience turque de Bastani et al. avec la grille de Vygotsky : **GPT Base court-circuite la ZPD.** Il supprime la friction cognitive en donnant directement la solution, si bien que l'échafaudage ne se retire jamais et le muscle ne se construit pas. À l'inverse, un tuteur bien réglé, encadré par un professeur formé qui sait concevoir des épreuves sans écran, peut élargir la ZPD d'une classe entière de 34 élèves où le professeur n'a physiquement pas le temps de passer cinq minutes à côté de chaque table.
 
-Sources : [Café pédagogique](https://www.cafepedagogique.net/2025/10/07/talis-2024-une-formation-des-enseignants-defaillante/), [Internationale de l'Éducation](https://www.ei-ie.org/fr/item/31815:utilisation-de-lintelligence-artificielle-ce-quil-faut-retenir-de-lenquete-internationale-talis-2024).
-
-Le chiffre qui compte est le deuxième. À Singapour, près de 76 % des enseignants ont été formés à l'IA dans l'année ; en France, 9 %. Et l'OCDE relève « un lien étroit » entre formation et usage. On ne peut pas reprocher à quelqu'un de ne pas utiliser un outil qu'on ne lui a jamais appris à utiliser.
-
-J'avais tendance, au départ, à voir des profs sans imagination, pliés au programme, qui manquent d'anticipation. Le manque d'anticipation est réel, mais il est d'abord celui de l'institution. Un professeur recruté avec un master n'est pas incapable d'imaginer un cours avec l'IA. Il n'a simplement reçu ni le temps, ni la formation, ni souvent le matériel pour le faire.
-
-Et l'institution a d'autres urgences. À la session 2026, **446 postes du CAPES externe sont restés vacants**, dont **240 en mathématiques, soit 17 %** des postes de la discipline, alors même que la réforme permet désormais de s'inscrire dès la troisième année de licence ([SNES-FSU](https://www.snes.edu/article/concours-2026-la-penurie-malgre-la-reforme/)). Un système qui peine à recruter assez de professeurs a du mal à former ceux qu'il a. C'est une explication, pas une excuse : c'est précisément parce que les professeurs manquent qu'il faudrait leur donner des outils qui démultiplient leur temps.
-
-*Festina lente*, « hâte-toi lentement ». La maxime est attribuée à l'empereur Auguste, et l'historien Daniel Boorstin rappelle qu'elle servait de devise, avec une ancre et un dauphin, à Alde Manuce, l'imprimeur vénitien qui a fondé la première maison d'édition moderne (*Les Découvreurs*). La comparaison vaut d'être prise au sérieux : l'imprimerie n'a pas fait des lecteurs toute seule ; il a fallu des écoles, des maîtres, des éditions soignées. L'IA à l'école demande la même double vitesse : aller vite sur la formation des adultes, lentement et avec mesure sur ce qu'on met dans les mains des enfants.
-
-## Le modèle : le problème des deux sigmas
-
-Pour savoir ce qu'on attend d'une IA à l'école, il faut un modèle de ce qui fait apprendre. Le plus utile ici date de 1984. Le psychologue de l'éducation Benjamin Bloom compare trois situations : la classe ordinaire, la classe où l'on vérifie régulièrement les acquis et où l'on reprend ce qui n'est pas su (la « pédagogie de maîtrise »), et le **tutorat individuel** combiné à cette maîtrise. Dans ses expériences, l'élève moyen en tutorat dépasse environ 98 % des élèves de la classe ordinaire : un écart de **deux écarts-types**, d'où le nom de « problème des deux sigmas ». Le problème, pour Bloom, est que le tutorat individuel coûte trop cher pour être généralisé : il faut trouver des méthodes de groupe qui s'en approchent.
-
-**Pourquoi ce modèle.** Parce qu'il dit précisément ce qu'une IA éducative promet : un tuteur pour chaque élève, au prix d'un logiciel. Et parce qu'il dit aussi ce qui fait l'efficacité du tuteur : non pas qu'il donne les réponses, mais qu'il diagnostique, fait travailler l'élève juste au-dessus de son niveau, et vérifie avant de passer à la suite. Un outil qui donne les réponses n'est pas un tuteur au sens de Bloom ; c'est le contraire.
+Le poète Virgile avait déjà formulé la loi de cet effort irréductible dans les *Géorgiques* (I, 145-146) : *« labor omnia vincit improbus »* — « un travail opiniâtre vient à bout de tout ». Si l'outil efface le *labor*, il efface l'apprentissage.
 
 ### Où le modèle s'arrête
 
-- **Le chiffre est trop beau.** Les reprises ultérieures trouvent des effets du tutorat bien réels mais plus modestes : une méta-analyse de Nickow, Oreopoulos et Quan (2020), sur des dizaines d'essais contrôlés, trouve un effet moyen d'environ 0,37 écart-type. C'est beaucoup, mais ce n'est pas deux.
-- **Bloom parlait de tuteurs humains**, qui voient le visage de l'élève, sa fatigue, son découragement. Une machine n'en voit qu'une partie.
-- **Le modèle ne dit rien de la tentation.** Un tuteur humain ne fait pas le devoir à la place de l'élève ; une IA grand public le fait dès qu'on le lui demande. C'est précisément ce que montrent les deux études qui suivent.
+Le cadre de Vygotsky éclaire la mécanique cognitive de l'élève, mais il a deux limites majeures face à l'école française de 2026.
 
-## Ce que l'IA fait vraiment à l'apprentissage
+Première limite : Vygotsky suppose un médiateur disponible et formé. Or l'Éducation nationale peine déjà à mettre un professeur devant chaque classe : à la session **2026 du CAPES externe**, **446 postes** sont restés vacants, dont **240 en mathématiques** — soit **17 %** des postes ouverts dans la discipline — malgré la réforme permettant de passer le concours dès la licence 3 (SNES-FSU, statistiques officielles 2026). On ne règle pas une pénurie humaine de professeurs de maths en les remplaçant par un chatbot.
 
-Avant de demander « plus d'IA à l'école », il faut savoir ce qu'elle fait réellement aux élèves. Deux études récentes, faites dans des conditions réelles, donnent une réponse nette.
+Deuxième limite : Vygotsky ne dit rien de l'économie politique des outils numériques. Les éditeurs privés ont intérêt à vendre des assistants qui flattent l'utilisateur par des réponses immédiates, pas des tuteurs exigeants qui obligent l'élève à transpirer.
 
-**En Turquie**, des chercheurs de l'université de Pennsylvanie ont suivi près de 1 000 lycéens en mathématiques. Un groupe avait accès à ChatGPT tel quel ; un autre à une version « tuteur », conçue avec des enseignants pour donner des indices plutôt que des réponses. Pendant les exercices, le premier groupe a fait **48 % mieux** que le groupe sans IA, le second **127 % mieux**. Mais à l'examen, sans IA, le groupe ChatGPT a fait **17 % moins bien** que celui qui n'avait jamais eu d'IA. Le groupe tuteur, lui, n'a pas perdu de terrain ([Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/) ; étude publiée dans les [PNAS](https://www.pnas.org/doi/10.1073/pnas.2422633122)). Une IA qui donne les réponses fait croire à l'élève qu'il a appris ; il n'a rien appris.
+## L'objection de la bibliothèque : Cathy O'Neil et Evgeny Morozov
 
-*Primum non nocere*, « d'abord ne pas nuire » : la vieille règle des médecins, que l'historien des sciences Georges Canguilhem compte parmi les devoirs médicaux traditionnels (*Études d'histoire et de philosophie des sciences*), vaut pour l'école. Avant de se demander si un outil fait progresser, il faut se demander s'il fait reculer. L'étude turque répond : oui, s'il est laissé tel quel.
+Deux livres de ma bibliothèque mettent en garde contre l'enthousiasme technocratique autour de « l'IA à l'école ».
 
-**Au Nigeria**, un programme de la Banque mondiale a proposé à des élèves de neuf lycées publics de l'État d'Edo douze séances de 90 minutes, deux par semaine, de tutorat par IA en anglais, en salle informatique, **avec un professeur qui introduisait le sujet et guidait les échanges**. En six semaines, le gain d'apprentissage a atteint environ **0,3 écart-type**, l'équivalent de près d'un an et demi d'apprentissage habituel selon les auteurs ([VoxDev](https://voxdev.org/topic/education/how-ai-tutors-improved-learning-nigeria)). C'est presque exactement l'ordre de grandeur que les méta-analyses trouvent pour le tutorat humain : le modèle de Bloom, ramené à sa taille réelle.
+La première objection vient de Cathy O'Neil dans *Weapons of Math Destruction* (2016). O'Neil analyse les algorithmes déployés à grande échelle dans l'éducation américaine — notamment les modèles de notation automatique des enseignants — et montre qu'ils réunissent trois traits destructeurs : **« opacité, échelle et nocivité »**. Quand un ministère déploie un outil algorithmique national sans évaluation indépendante, sans transparence sur ses biais et sans contrôle des enseignants, il aggrave les inégalités qu'il prétend corriger. Et c'est précisément le point noir actuel de **MIA Seconde** en France : l'outil est généralisé, mais aucune évaluation publique avec groupe de comparaison n'a encore démontré son effet réel sur le niveau des élèves.
 
-Les deux études disent la même chose : **l'IA fait progresser quand elle est conçue pour apprendre et encadrée par un professeur ; elle fait régresser quand elle est utilisée comme une machine à réponses.** Ce n'est pas un argument contre l'IA à l'école. C'est un argument pour une IA scolaire distincte des outils grand public, et pour des professeurs formés à l'utiliser.
+La seconde objection vient d'Evgeny Morozov dans *To Save Everything, Click Here* (2013). Morozov nomme **« solutionnisme technologique »** la manie de répondre à des crises institutionnelles profondes (classes surchargées, métiers mal payés, formation continue indigente) par une application brillante qui évite de payer le coût politique et budgétaire des vraies réformes.
 
-*Labor omnia vincit improbus*, « un travail acharné vient à bout de tout » : le vers de Virgile (*Géorgiques*, I), Rousseau le cite dans les *Confessions*, au souvenir d'une rigole creusée enfant, qui s'éboulait et se bouchait sans cesse : « Rien ne nous rebuta ». Le vers dit ce que l'étude turque mesure : l'apprentissage est dans l'effort, et l'outil qui supprime l'effort supprime l'apprentissage avec lui.
+Les deux objections touchent juste. Elles ne disent pas qu'il faut bannir l'IA de l'école — les élèves des familles favorisées, eux, s'en servent déjà avec des tuteurs privés ou des parents qui savent prompter. Elles disent qu'un déploiement **sans formation des professeurs et sans évaluation indépendante** sera soit inutile, soit nuisible. *« Festina lente »* — « hâte-toi lentement » (devise attribuée à Auguste par Suétone, *Vie d'Auguste*, 25, 4).
+
+## Matrice : quatre usages de l'IA face à la ZPD
+
+Toutes les utilisations de l'IA à l'école ne se valent pas. Voici ce que donne leur passage au crible de la Zone Proximale de Développement :
+
+| Usage de l'IA | Ce qui arrive à la ZPD | Effet mesuré sur l'apprentissage | Effet sur l'écart social | Condition pour que ça marche |
+| --- | --- | --- | --- | --- |
+| **1. Réponse directe (ChatGPT libre à la maison)** | **Court-circuitée** : la machine fait l'effort à la place de l'élève. | +48 % en exercice, **−17 % à l'examen** (Bastani et al., *PNAS* 2025). | **Aggrave l'écart** : seuls les élèves encadrés chez eux apprennent à vérifier et résister. | Aucune en libre accès non guidé : c'est le pire scénario. |
+| **2. Tuteur socratique bridé (indices sans réponse)** | **Soutenue** : l'élève reste obligé de formuler chaque étape. | Maintien du niveau à l'examen sans chute ; gains forts si couplé au prof (études tutorat NBER 2020, VoxDev Nigeria). | **Réduit l'écart** si l'outil est public, gratuit et utilisé en classe accompagnée. | Modèle de haut niveau pédagogique (haut du *Pedagogy Benchmark*) + évaluation publique. |
+| **3. Préparation et différenciation par le prof** | **Élargie** : le prof adapte un exercice à trois niveaux en dix minutes. | Gain de temps de préparation et retours plus fréquents aux élèves. | **Positif** si le temps gagné sert au suivi individuel des élèves en difficulté. | **Formation réelle des professeurs** (passer de 9 % à une majorité). |
+| **4. Suppression des devoirs par peur de la triche** | **Réduite** : moins de pratique autonome, moins de mémorisation. | Baisse de l'entraînement écrit ; 49 % des profs estoniens ont déjà modifié leurs devoirs (étude juil. 2024). | **Très négatif** : les familles aisées compensent avec des cours privés. | Ne pas supprimer : basculer vers l'**examen à mains nues** en classe. |
+
+Notons aussi le piège des « détails séduisants » documenté par la psychologie cognitive (Daniel Willingham ; méta-analyse de 58 études sur plus de 7 500 élèves) : rendre un cours ludique ou spectaculaire avec des images générées ne fait pas mieux apprendre si le décor distrait du cœur du concept. C'est la même leçon d'attention que j'ai développée dans [« Le nom de l'oiseau n'aveugle pas l'enfant : c'est l'écran »](/journal/le-nom-de-l-oiseau/). Et sur le terrain professionnel, la veille *l0g* (mise en ligne le 30 octobre 2026, *IA et apprentissage des juniors*) observe exactement la même fracture dans les entreprises : les juniors qui délèguent tout à l'IA plafonnent plus vite parce qu'ils sautent les marches qui construisaient leur jugement.
+
+## Calcul personnel : combien coûterait vraiment la formation des enseignants ?
+
+On entend souvent que former tous les professeurs français à l'IA coûterait trop cher ou prendrait dix ans. Faisons le calcul de coin de table avec les ordres de grandeur publics.
+
+La France compte environ **850 000 enseignants** (premier et second degrés, public et privé sous contrat). Supposons qu'on offre à chacun une formation sérieuse, pratique, disciplinaire — **12 heures** (deux journées complètes, prises hors temps de cours ou remplacées, et **rémunérées** à hauteur d'environ **50 € brut chargé de l'heure**, soit 600 € par enseignant, encadrement et plateforme compris) :
+
+- **850 000 enseignants × 600 € = 510 millions d'euros** (environ **0,51 milliard d'euros** en coût total unique, étalé sur deux ans, soit **255 millions d'euros par an**).
+
+Rapporte ce chiffre aux masses financières existantes :
+- Le budget annuel du ministère de l'Éducation nationale avoisine **64 milliards d'euros** : 255 millions par an représentent **0,4 %** du budget du ministère.
+- La dépense intérieure d'éducation (DIE, DEPP) atteint **197,1 milliards d'euros** : la formation nationale de tous les enseignants pèse **0,13 %** de l'effort éducatif annuel.
+
+Même si l'on doublait le volume à **24 heures** par enseignant (un milliard sur deux ans), cela resterait inférieur à **0,8 %** du budget annuel du ministère. Le blocage n'est pas financier. Il est organisationnel : il faut décider si ces heures sont prises sur le temps de classe (impopulaire auprès des parents) ou ajoutées et payées (refusé par Bercy). Tant que personne ne tranche cet arbitrage, on reste à **9 %** de profs formés.
 
 ## Une méthode : l'examen à mains nues
 
-De ce modèle et de ces deux études, je tire une méthode simple, qui vaut pour un professeur, un parent ou un élève qui s'organise seul. Je l'appelle **l'examen à mains nues**.
+Pour ne pas supprimer les devoirs à la maison sans tomber dans la mascarade des dissertations générées par ChatGPT, une méthode simple suffit au collège et au lycée :
 
-1. **Chaque travail fait avec une IA se termine par une vérification sans IA.** Un exercice, une explication orale, une question à l'improviste : peu importe la forme, pourvu que l'outil soit fermé.
-2. **On compare les deux scores.** Avec l'IA, sans l'IA. Si l'écart est grand, l'outil a travaillé à la place de l'élève. S'il est petit, il l'a fait travailler.
-3. **On règle l'outil en fonction de l'écart.** Un écart grand impose le mode tuteur : des indices, jamais la réponse. Un écart petit autorise plus de liberté.
+1. **Le travail à la maison reste ouvert** — l'élève peut chercher, s'entraîner avec un tuteur IA ou des livres —, mais il compte peu dans la note finale.
+2. **La validation se fait en classe, à mains nues** : feuille blanche, stylo, ou oral de trois minutes où l'élève explique *pourquoi* il a choisi telle étape dans son devoir.
+3. **Le cours se réorganise en trois temps** : diagnostic rapide (10 minutes) pour repérer ce que les élèves ne comprennent pas, explication humaine incarnée (raconter un problème plutôt que réciter un polycopié), puis pratique accompagnée.
 
-L'étude turque est exactement cet examen, conduit à l'échelle de 1 000 élèves : +48 % avec l'IA, −17 % sans. La méthode ne demande ni logiciel ni budget. Elle demande seulement de ne jamais prendre la performance avec l'outil pour une preuve d'apprentissage.
-
-## À quoi pourrait ressembler un cours
-
-Pour sortir des généralités, voici un exemple de séquence. C'est une proposition, pas un dispositif existant, mais chaque étape repose sur des outils qui existent déjà.
-
-**1. Le diagnostic (10 minutes).** En début de séquence, chaque élève passe un court test sur la notion à venir. L'IA le génère à partir du programme ; le professeur le relit et l'ajuste.
-
-**2. Le profil (fait par l'IA, validé par le prof).** L'IA ne donne pas une note : elle décrit, pour chaque élève, ce qui est acquis, ce qui ne l'est pas, et l'erreur typique. Le professeur voit sa classe en trois ou quatre groupes réels, au lieu d'une moyenne.
-
-**3. Le récit.** Le cours commence par l'histoire de la méthode. Pour le théorème de Thalès, par exemple : selon la tradition rapportée par les auteurs antiques, Thalès aurait mesuré la hauteur d'une pyramide d'Égypte à partir de son ombre, en la comparant à l'ombre d'un bâton. Puis l'usage concret : mesurer la hauteur du lycée avec l'ombre d'un camarade et un téléphone. La notion n'est plus une formule à retenir ; c'est la solution à un problème que quelqu'un s'est vraiment posé.
-
-**4. L'entraînement en mode tuteur.** Chaque groupe s'entraîne avec une IA réglée pour donner des indices, jamais la réponse, à son niveau. Le professeur circule et reprend en direct les blocages que le profil avait annoncés.
-
-**5. L'examen à mains nues.** La séquence se termine par une évaluation en classe, sans outil, exactement ce que l'étude turque montre comme indispensable pour savoir si l'élève a appris ou s'il a seulement été aidé.
-
-Cette séquence ne remplace pas le professeur. Elle lui rend du temps, celui de la correction et de la préparation des exercices différenciés, pour le consacrer à ce qu'aucune machine ne fait aussi bien : raconter, expliquer autrement, repérer l'élève qui décroche.
-
-## Raconter plutôt que réciter
-
-Je suis convaincu qu'un professeur qui raconte l'origine d'une méthode et ce qu'elle a permis de faire donne plus envie d'apprendre qu'un professeur qui déroule le programme. La recherche me donne en partie raison, avec une condition importante.
-
-Le psychologue cognitif Daniel Willingham, dans *Why Don't Students Like School?*, explique que notre mémoire traite les récits de façon privilégiée : une histoire, avec ses causes, son conflit et sa résolution, se retient mieux qu'une liste d'informations. Mais une méta-analyse de 58 études portant sur plus de 7 500 élèves montre aussi l'inverse : les « détails séduisants », intéressants mais sans lien avec ce qu'il faut apprendre, font baisser les résultats ([ScienceDaily](https://www.sciencedaily.com/releases/2020/03/200319103223.htm)).
-
-La différence est essentielle. L'histoire de Thalès et de la pyramide n'est pas une décoration : elle **est** le théorème, posé comme un problème réel. L'anecdote amusante sur la vie privée d'un mathématicien, elle, distrait. Le bon conteur n'est pas celui qui divertit ; c'est celui dont le récit porte la notion. Et c'est là que l'IA peut aider le professeur : retrouver l'origine d'une méthode, ses usages concrets, des exemples adaptés à une classe, à condition que le professeur vérifie, parce qu'une IA invente aussi des anecdotes.
-
-## Supprimer les devoirs n'est pas une solution
-
-Il y a une réaction que je trouve révélatrice : renoncer aux devoirs à la maison parce que les élèves les font faire par une IA. Je n'ai pas trouvé d'enquête française chiffrée sur ce point ; on dispose de témoignages d'enseignants, qui décrivent « un avant et un après » l'arrivée de l'IA ([Slate](https://www.slate.fr/tech-internet/recours-intelligence-artificielle-lycee-enseignants-adaptation-education-france-chatgpt-ia-generative-devoirs-apprentissage)). La seule donnée chiffrée, citée par le même article, vient d'une étude estonienne de juillet 2024 : 49 % des professeurs y avaient modifié leurs pratiques avec l'arrivée de l'IA, principalement en réduisant les devoirs.
-
-Le problème est réel. Mais supprimer les devoirs, c'est constater qu'un outil existe et choisir de ne pas s'en occuper. D'autres formes sont possibles :
-
-- **Le devoir avec IA tuteur et trace** : l'élève travaille avec une IA scolaire réglée pour ne pas donner les réponses, et le professeur voit le chemin, pas seulement le résultat.
-- **Le devoir « explique ton erreur »** : l'élève reçoit une copie fausse, éventuellement produite par une IA, et doit trouver et expliquer les fautes. Une IA qui fait le travail à sa place ne l'aide pas ; il faut comprendre.
-- **Le devoir qui se termine en classe** : on prépare chez soi, on rédige ou on explique à l'oral en classe. C'est l'examen à mains nues, appliqué au travail du soir.
-
-Aucune de ces formes n'est miraculeuse. Mais toutes partent du principe inverse de la suppression : puisque l'IA est là, autant apprendre à l'élève à s'en servir pour apprendre.
-
-## Une IA publique pour les élèves : une question d'égalité
-
-C'est le point qui me tient le plus à cœur. Si l'école ne met pas une IA éducative de qualité dans les mains de tous les élèves, ce sont les familles qui le feront : celles qui peuvent payer un abonnement, celles qui savent guider leur enfant pour qu'il s'en serve comme d'un tuteur et non comme d'une machine à recopier. Laisser l'IA éducative au seul marché, à une époque où elle pourrait justement réduire l'écart entre élèves favorisés et défavorisés, ce serait passer à côté de ce que cette époque permet. Je n'aime pas l'idée que la chance d'apprendre dépende encore de ce que les parents peuvent acheter.
-
-Il faut être honnête sur deux choses. D'abord, l'outil gratuit ne suffit pas : MIA Seconde est gratuit, mais un élève qui n'a personne pour l'encourager à s'en servir le soir en profitera moins qu'un autre. L'égalité d'accès n'est pas l'égalité d'usage ; c'est un mécanisme plausible, que je n'ai pas pu chiffrer. Ensuite, public ne veut pas dire fabriqué par l'État : MIA a été conçu par une entreprise privée pour le ministère, et l'Assistant de l'État avec Mistral AI. La question n'est pas « public ou privé », mais « qui fixe les règles pédagogiques, et qui y a accès ».
-
-J'ai décrit dans [« Lycées bloqués : ce n'est pas la jeunesse qui a lâché la première »](/journal/lycees-bloques-qui-a-lache-en-premier/) une école qui perd près d'une heure de cours sur dix, et des métiers de bureau parmi les plus exposés à l'IA. Les deux sujets se rejoignent : le risque de l'IA pour cette génération n'est pas une fatalité, c'est une école qui ne l'arme pas pour s'en servir.
+L'élève comprend immédiatement l'intérêt de la ZPD : si l'IA fait ton devoir à ta place le mardi soir, tu te plantes devant la feuille blanche le jeudi matin. L'outil redevient ce qu'il doit être : un entraîneur, pas un prête-nom.
 
 ## Trois échelles
 
-**L'élève.** À son échelle, la règle tient en une phrase : ce que je sais faire sans l'outil, je le sais ; le reste, l'outil le sait. L'examen à mains nues est à sa portée dès ce soir, sans permission de personne.
+**1. L'élève et le professeur.** L'élève doit savoir que l'IA libre le fait reculer à l'examen (−17 %) et utiliser des consignes qui demandent des indices, pas des réponses. Le professeur n'a pas besoin de devenir ingénieur : maîtriser trois usages concrets (préparer des variantes d'exercices, tester les failles d'un sujet, pratiquer l'évaluation à mains nues) suffit pour reprendre l'initiative.
 
-**Le professeur et sa classe.** C'est là que se joue la différence entre l'étude turque et l'étude nigériane : le même type d'outil, mais un professeur qui introduit, guide et vérifie. Sans formation, le professeur ne peut pas jouer ce rôle ; avec 9 % de formés, la plupart des classes françaises ressemblent pour l'instant au groupe turc laissé seul face à ChatGPT.
+**2. L'établissement.** Ouvrir le débat dans chaque conseil pédagogique dès cette année sur trois questions claires : quels usages de l'IA sont autorisés à la maison, comment évaluer en classe sans écran, et comment accompagner les élèves qui n'ont ni ordinateur ni aide familiale le soir.
 
-**Le pays.** C'est là que se décident l'accès des élèves à une IA publique en mode tuteur, l'évaluation de MIA Seconde et le temps de formation des enseignants. Aucune de ces trois décisions ne peut être prise dans une classe.
+**3. Le ministère.** Trois décisions nettes : publier une évaluation scientifique indépendante de **MIA Seconde** avec groupe témoin ; financer un vrai plan de formation rémunérée pour passer de 9 % à une majorité d'enseignants formés ; ouvrir à titre expérimental une IA générative publique réglée en mode tuteur socratique (sur base souveraine type Albert/Mistral, à condition qu'elle atteigne le haut du *Pedagogy Benchmark*), pour ne pas laisser les meilleurs tuteurs aux seules familles qui paient 20 € par mois.
 
 ## À quoi ressemblerait la réussite
 
-Pas à « l'IA partout ». À quatre faits vérifiables.
-
-- Une part d'enseignants formés à l'IA qui rejoint la moyenne de l'OCDE, autour de 38 %, dans la prochaine enquête TALIS.
-- Une évaluation indépendante et publique de MIA Seconde, avec un groupe de comparaison, comme celles conduites en Turquie et au Nigeria.
-- Une IA publique en mode tuteur ouverte aux collégiens et aux lycéens, réglée pour donner des indices et non des réponses.
-- Des devoirs repensés plutôt que supprimés, avec une vérification sans outil en classe.
-
-## Le débat à ouvrir
-
-Ce débat ne devrait pas porter sur « pour ou contre l'IA à l'école » : elle y est déjà, par les téléphones des élèves. Il devrait porter sur trois questions précises, qu'on peut poser dès le mois qui vient, dans les conseils pédagogiques, les associations de parents, les syndicats, les consultations du ministère :
-
-1. **Faut-il ouvrir aux élèves du secondaire une IA publique en mode tuteur**, sur le modèle de l'assistant des agents, avec des garde-fous pédagogiques et une évaluation indépendante de ses effets ?
-2. **Comment passer de 9 % à une majorité d'enseignants formés**, et sur quel temps : pris sur les heures de cours, ou ajouté et rémunéré ?
-3. **Que deviennent les devoirs** : les supprime-t-on, ou les repense-t-on autour d'une IA qui aide à apprendre au lieu de faire à la place ?
-
-Ces trois questions ont une réponse mesurable. C'est ce qui les rend utiles. Si tu es élève, parent ou professeur, ce sont elles qu'il faut poser, à voix haute, là où tu as une voix.
-
-## Points forts
-
-- **Le diagnostic repose sur des chiffres internationaux comparables.** TALIS 2024 place la France en bas de l'OCDE pour l'usage de l'IA par les enseignants, et très loin pour la formation.
-- **Les preuves sur l'apprentissage sont expérimentales.** Les études turque et nigériane comparent des groupes d'élèves tirés au sort, dans des conditions réelles.
-- **Le modèle relie les deux études.** Le problème des deux sigmas explique pourquoi le même outil fait progresser ou régresser selon qu'il se conduit en tuteur ou en machine à réponses.
-- **Je ne réclame pas ce qui existe déjà.** Je pars des outils en place, MIA Seconde et l'Assistant de l'État, et je pointe ce qui manque : l'évaluation, l'accès des élèves, la formation.
-- **Les propositions sont concrètes et vérifiables.** Une méthode, une séquence en cinq étapes, trois formes de devoirs, trois questions de débat.
-
-## Points faibles
-
-**1. TALIS mesure surtout le collège.** L'enquête porte principalement sur les enseignants du premier cycle du secondaire. Les lycées, avec MIA Seconde, peuvent être un peu en avance sur ces chiffres.
-
-**2. Les deux études ne sont pas la France.** La Turquie et le Nigeria ont des systèmes scolaires différents ; l'étude turque ne porte que sur les mathématiques, l'étude nigériane sur l'anglais et sur six semaines. Rien ne garantit les mêmes effets dans une classe française.
-
-**3. MIA Seconde n'a pas d'évaluation publique.** Je m'appuie sur son principe, pas sur ses résultats. S'il s'avérait inefficace, l'argument « les outils existent » perdrait une partie de sa force. Et le chiffre d'usage que je cite date de l'automne 2024 ; l'usage a pu progresser depuis, sans chiffre public récent que j'aie pu trouver.
-
-**4. La séquence de cours est une proposition.** Elle n'a été testée nulle part sous cette forme. Elle suppose un temps de préparation, un équipement et une IA en mode tuteur accessible aux élèves : trois choses qui manquent aujourd'hui.
-
-**5. L'IA pose des questions que je ne traite pas ici.** La protection des données des mineurs, que la CNIL encadre, la consommation d'énergie, la dépendance à un fournisseur, et le risque d'anecdotes inventées dans les récits générés.
-
-**6. Le récit a ses limites.** Toutes les notions ne se prêtent pas à une histoire, et un professeur qui raconte mal fait perdre du temps. La recherche sur les « détails séduisants » montre que l'effet peut s'inverser.
-
-**7. Mon rejet du marché est une opinion.** L'idée qu'une IA éducative doive être publique pour être juste est une conviction personnelle. On peut défendre qu'une concurrence encadrée produirait de meilleurs outils, plus vite ; MIA en est d'ailleurs un exemple hybride.
-
-**8. Les classements mesurent l'intelligence générale, pas la qualité d'un tuteur.** L'indice d'Artificial Analysis, établi par une entreprise privée, teste le raisonnement et les connaissances, pas la capacité à faire apprendre un élève, et ses scores bougent à chaque nouvelle version. Un modèle plus petit, bien réglé pour la pédagogie, peut être un meilleur tuteur qu'un modèle géant utilisé tel quel. Je compare l'éventail des modèles disponibles dans Albert, pas l'outil exact qui fait tourner l'Assistant.
+- Une part d'enseignants formés à l'IA en France qui dépasse **50 %** en trois ans, sur temps dédié et rémunéré, au lieu de stagner à 9 %.
+- Des évaluations publiques et indépendantes pour chaque outil numérique déployé par le ministère (MIA Seconde en tête), avec arrêt immédiat de ce qui ne fait pas progresser les élèves.
+- Des classes où l'IA publique en mode tuteur réduit l'écart entre les élèves aidés chez eux et ceux qui ne le sont pas, vérifié par des examens à mains nues.
+- Un recrutement enseignant redressé (fin des 17 % de postes vacants au CAPES de mathématiques), parce qu'aucun algorithme ne remplace un professeur présent devant trente élèves.
 
 ## Le vrai arbitrage
 
-La France n'a pas d'abord un problème d'outils, même si ceux des élèves ont une génération de retard. Elle a un tuteur adaptatif gratuit en seconde, une IA d'État souveraine, un cadre d'usage : une initiative à saluer. Elle a un problème de **passage à l'échelle humaine** : 9 % de professeurs formés, des postes non pourvus, aucune évaluation publique de ce qui a été déployé, et des élèves laissés face à des outils grand public qui les font reculer à l'examen.
+L'arbitrage n'oppose pas les « modernes » qui veulent mettre de l'IA partout aux « anciens » qui veulent tout interdire.
 
-L'arbitrage réel n'est pas entre l'IA et le professeur. Il est entre deux dépenses. La première est la dépense en outils : rapide, visible, facile à annoncer. La seconde est la dépense en temps humain, pour former les professeurs et évaluer ce qu'on déploie : lente, invisible, difficile à annoncer. La première sans la seconde produit le groupe turc : +48 % pendant l'exercice, −17 % à l'examen. Les deux ensemble produisent le groupe nigérian : un an et demi gagné en six semaines. La première creuse l'écart entre ceux qui ont quelqu'un pour les guider et les autres. La seconde peut le réduire.
+Il oppose deux chemins : équiper les élèves d'outils grand public sans former les professeurs — ce qui produit le groupe turc (+48 % en exercice, −17 % à l'examen) et creuse les inégalités sociales —, ou investir 0,4 % du budget de l'Éducation nationale pour former les humains qui tiennent la classe, évaluer les outils existants et rendre l'examen à mains nues incontournable.
 
-C'est la suite logique de ce que je décrivais dans [« Les adultes n'existent pas. L'IA non plus. »](/journal/les-adultes-n-existent-pas-et-l-ia-non-plus/) : un outil ne vaut que par les adultes qui apprennent aux plus jeunes à s'en servir. Et j'en ai fait l'expérience moi-même, comme je le racontais dans [« 1 069 mots »](/journal/1069-mots/) : ce n'est pas l'outil qui change tout, c'est la posture de celui qui s'en sert.
+Le retard français n'est pas l'outil. Le retard français, c'est de croire qu'un logiciel suffit à faire une école.
 
 ## Trois tests, à relire fin 2027
 
-1. **Le ministère publie avant fin 2027 une évaluation des effets de MIA Seconde sur les résultats des élèves, avec un groupe de comparaison.** Probabilité : 25 %. Sans elle, on continuera à déployer sans savoir.
-2. **Une IA générative publique, réglée en mode tuteur, est ouverte aux élèves du secondaire, au moins à titre expérimental dans une académie, avant fin 2027.** Probabilité : 35 %.
-3. **Le ministère publie un chiffre du nombre d'enseignants formés à l'IA, et ce chiffre dépasse un tiers des enseignants.** Probabilité : 20 %. S'il ne publie aucun chiffre, le test est raté aussi.
+Je conserve mes trois tests datés et falsifiables :
+
+1. **Évaluation de MIA Seconde.** Le ministère publie avant fin 2027 une évaluation des effets de MIA Seconde sur les résultats des élèves, avec un groupe de comparaison. **Probabilité : 25 %.** Sans elle, on continuera à déployer sans savoir.
+2. **Tuteur public expérimental.** Une IA générative publique, réglée en mode tuteur, est ouverte aux élèves du secondaire, au moins à titre expérimental dans une académie, avant fin 2027. **Probabilité : 35 %.**
+3. **Formation des enseignants.** Le ministère publie un chiffre du nombre d'enseignants formés à l'IA, et ce chiffre dépasse un tiers des enseignants. **Probabilité : 20 %.** S'il ne publie aucun chiffre, le test est raté aussi.
 
 ## Sources
 
-- TALIS 2024 : [Café pédagogique](https://www.cafepedagogique.net/2025/10/07/talis-2024-une-formation-des-enseignants-defaillante/) ; [Internationale de l'Éducation](https://www.ei-ie.org/fr/item/31815:utilisation-de-lintelligence-artificielle-ce-quil-faut-retenir-de-lenquete-internationale-talis-2024).
-- MIA Seconde : [CIDJ](https://www.cidj.com/actualite/mia-l-outil-d-intelligence-artificielle-pour-booster-le-niveau-des-lyceens) ; [Ekole](https://www.ekole.fr/blog/mia-seconde-a-lheure-de-chatgpt-le-tuteur-sous-intelligence-artificielle-de-leducation-nationale-est-il-deja-obsolete).
-- Assistant IA de l'État : [Vie publique](https://www.vie-publique.fr/en-bref/303715-quelle-intelligence-artificielle-ia-au-service-de-letat) ; [Acteurs publics](https://acteurspublics.fr/articles/letat-generalise-son-assistant-ia-a-tous-les-agents-dans-une-version-amelioree/) ; [La Classe](https://www.laclasse.fr/actualites/ia-elisabeth-borne-annonce-un-outil-ia-dedie-aux-enseignants) ; [documentation Albert](https://guides.ia.numerique.gouv.fr/albert-api/modeles/available-models).
-- Classements : [Artificial Analysis](https://artificialanalysis.ai/leaderboards/models) ; [Pedagogy Benchmark, arXiv 2506.18710](https://arxiv.org/abs/2506.18710).
-- [SNES-FSU, concours 2026](https://www.snes.edu/article/concours-2026-la-penurie-malgre-la-reforme/).
-- Benjamin S. Bloom, « The 2 Sigma Problem », *Educational Researcher*, 1984 ; Andre Nickow, Philip Oreopoulos et Vincent Quan, « The Impressive Effects of Tutoring on PreK-12 Learning », NBER, 2020.
-- Étude turque : Bastani et al., [PNAS, 2025](https://www.pnas.org/doi/10.1073/pnas.2422633122) ; [Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/).
-- Étude nigériane : [VoxDev](https://voxdev.org/topic/education/how-ai-tutors-improved-learning-nigeria).
-- Daniel Willingham, *Why Don't Students Like School?* ; méta-analyse sur les détails séduisants : [ScienceDaily](https://www.sciencedaily.com/releases/2020/03/200319103223.htm).
-- [Slate, l'IA dans les lycées](https://www.slate.fr/tech-internet/recours-intelligence-artificielle-lycee-enseignants-adaptation-education-france-chatgpt-ia-generative-devoirs-apprentissage).
-- Daniel Boorstin, *Les Découvreurs* (*festina lente*, Alde Manuce) ; Georges Canguilhem, *Études d'histoire et de philosophie des sciences* (*primum non nocere*) ; Jean-Jacques Rousseau, *Les Confessions*, livre I (Virgile, *labor omnia vincit improbus*).
-- Recherche personnelle du 4 décembre 2026 dans ma bibliothèque (environ 1 900 livres en texte).
+**Bibliothèque personnelle (*savoir-vids&books*)**
+- Lev Vygotsky, *Thought and Language* (*Myshlenie i rech'*, 1934, éd. commentée par Jerry Fodor, 1972) — Zone Proximale de Développement (ZPD) et rôle de l'instruction.
+- Cathy O'Neil, *Weapons of Math Destruction* (2016) — opacité, échelle et nocivité des modèles algorithmiques dans l'éducation.
+- Evgeny Morozov, *To Save Everything, Click Here* (2013) — critique du solutionnisme technologique.
+
+**Entretiens et veille**
+- Veille *l0g*, « IA et apprentissage des juniors », mise en ligne le 30 octobre 2026.
+
+**Sources primaires et études**
+- OCDE, *Results from TALIS 2024* (14 % d'enseignants français utilisant l'IA vs 36 % OCDE et 75 % Émirats/Singapour ; 9 % formés en France vs 38 % OCDE ; repris par *Café pédagogique* et Internationale de l'Éducation).
+- Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı et Rei Mariman, « Generative AI without guardrails can harm learning: Evidence from high school mathematics », *PNAS*, 2025 (DOI : 10.1073/pnas.2422633122 — +48 % en exercice, −17 % à l'examen pour GPT Base).
+- *Pedagogy Benchmark*, arXiv 2506.18710 (2025) — évaluation de 97 modèles de langage (scores de 28 % à 89 %).
+- Andre Nickow, Philip Oreopoulos et Vincent Quan, « The Impressive Effects of Tutoring on PreK-12 Learning », NBER, 2020 ; étude nigériane sur le tutorat IA, *VoxDev*.
+- MIA Seconde (CIDJ, Ekole) ; Assistant IA de l'État / Albert (Vie publique, *Acteurs publics*, documentation Albert).
+- SNES-FSU et devenirenseignant.gouv.fr, données statistiques du CAPES externe session 2026 (446 postes vacants, dont 240 en mathématiques, soit 17 %).
+- Daniel Willingham, *Why Don't Students Like School?* ; méta-analyse sur les détails séduisants (58 études, >7 500 élèves, *ScienceDaily*) ; *Slate* et étude estonienne de juillet 2024 (49 % des professeurs ayant modifié leurs devoirs).
+- Citations latines : tradition hippocratique latine reprise par Georges Canguilhem (*primum non nocere*) ; Virgile, *Géorgiques*, I, 145-146 (*labor omnia vincit improbus*) ; Suétone, *Vie d'Auguste*, 25, 4 (*festina lente*).

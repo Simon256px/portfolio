@@ -2,204 +2,107 @@
 title: "Ce qui a sauvé l'ozone n'était pas la science, c'était un chèque"
 date: 2026-09-12
 category: RÉFLEXION
-excerpt: "Le rassemblement de scientifiques de chaque nation existe depuis 1988, et son résumé aux décideurs est relu ligne par ligne par les États qu'il vise. Le seul traité environnemental qui ait marché n'a rien gagné par la science : il avait une date, un fonds et une sanction. Depuis juillet 2025, le climat a une obligation déclarée et une sanction régionale. Il lui manque toujours la date."
+excerpt: "On ne sauve pas l'atmosphère quand la science est d'accord, mais quand l'industriel dominant peut vendre le remplaçant. Pourquoi DuPont a transformé le protocole de Montréal en avantage concurrentiel — et pourquoi le pétrole bloque sur l'exact opposé."
 ---
 
-**Ligne par ligne.** C'est [la procédure](https://www.ipcc.ch/site/assets/uploads/2018/04/FS_ipcc_approve_fr.pdf) par laquelle le résumé à l'intention des décideurs du GIEC est approuvé : les représentants des pays membres l'examinent phrase par phrase, en séance, avec les auteurs scientifiques.
+On ressort toujours le protocole de Montréal (1987) dans les débats climatiques comme la preuve rassurante que l'humanité sait se ressaisir quand le danger est avéré. Les scientifiques alertent sur le trou dans la couche d'ozone, les États signent un traité, les chlorofluorocarbures (CFC) disparaissent, et l'évaluation quadriennale **OMM / PNUE / NOAA / NASA** (*Scientific Assessment of Ozone Depletion: 2022*) confirme que la couche d'ozone est en voie de reconstitution d'ici le milieu du siècle.
 
-Pas section par section, pas en bloc : phrase par phrase.
+Puis on regarde le climat : le GIEC existe depuis **1988**, les rapports s'empilent, les preuves physiques sont écrasantes, et les émissions mondiales continuent de plafonner à des niveaux records (voir [Climat : une chute si lente qu'on l'oublie](/journal/climat-une-chute-si-lente-qu-on-l-oublie/)).
 
-Le rapport complet, celui de plusieurs milliers de pages, est seulement « accepté ». La fiche officielle précise que cette acceptation *« n'implique pas que le texte ait fait l'objet d'un examen ligne par ligne »*. **Le document que presque personne n'ouvre échappe à la négociation. Celui que tout le monde cite a été relu mot à mot par les États qu'il est censé contraindre.**
+On en conclut généralement que nos dirigeants manquent de courage moral ou que le public n'a pas encore assez peur. C'est passer à côté du mécanisme réel. **On ne sauve pas l'atmosphère quand la science est d'accord : on la sauve quand l'industriel dominant a déjà le remplaçant dans ses tiroirs et peut le vendre plus cher.**
 
-Ce n'est pas une dérive, c'est le plan d'origine. Jean-Baptiste Fressoz a retrouvé, dans *Sans transition* (2024), la lettre du département d'État américain du 27 janvier 1988 sur la création du futur groupe : il devait *« inviter des gouvernements et non des individus »*. Le groupe consultatif scientifique qui existait déjà devait disparaître, et les États-Unis ont pris la présidence du groupe de travail chargé des réponses à apporter. Le GIEC est né intergouvernemental parce qu'un gouvernement l'a voulu ainsi.
+## L'économie politique du substitut rentable : le coup de maître de DuPont
 
-## Le rassemblement de savants existe depuis 1988
+Pour comprendre pourquoi Montréal a réussi là où trente COP piétinent, il faut quitter la diplomatie des discours et regarder les brevets de la chimie industrielle des années 1980.
 
-L'idée revient souvent, et elle part d'un bon sentiment : réunir des scientifiques de chaque nation pour fixer maintenant la direction à tenir, puisque les sociétés n'arrivent pas à décider seules d'un avenir qui leur échappe.
+Au moment où la menace sur l'ozone stratosphérique devient incontestable (trou d'ozone antarctique mesuré en 1985), le marché mondial des CFC est concentré dans les mains d'une poignée de géants chimiques, **DuPont** en tête (environ un quart de la production mondiale). Pendant des années, DuPont conteste la réglementation. Puis, en 1986–1988, l'entreprise opère un revirement spectaculaire et soutient l'interdiction mondiale des CFC.
 
-[Cette institution](https://www.universalis.fr/encyclopedie/giec/) a été créée en **1988** par le Programme des Nations unies pour l'environnement et l'Organisation météorologique mondiale. Elle compte **195 États membres**, et environ **2 500 scientifiques** ont travaillé à son quatrième rapport, selon l'*Encyclopædia Universalis*.
+Pourquoi ce soudain zèle écologique ? Deux faits de bilan comptable suffisent à l'expliquer :
+1. **Les brevets sur les CFC étaient tombés dans le domaine public.** Les CFC étaient devenus une commodité chimique à faible marge, copiée à bas coût par des concurrents dans les pays émergents.
+2. **DuPont avait déjà développé et breveté les substituts** (les HCFC, puis les HFC) dans ses laboratoires. Mais sans interdiction légale des CFC bon marché, personne n'allait acheter des gaz de remplacement trois à cinq fois plus chers.
 
-Elle a trente-huit ans. Elle n'est pas à créer, elle est à comprendre.
+Le protocole de Montréal a donc accompli un miracle d'économie politique : **la régulation environnementale a servi de douve concurrentielle à l'industriel dominant.** Interdire les CFC a détruit le marché générique des concurrents et garanti à DuPont et à ses pairs un marché mondial captif pour leurs molécules brevetées à forte marge. Les États-Unis ont poussé le traité, les sanctions commerciales ont empêché les passagers clandestins d'exporter des réfrigérateurs aux CFC vers les marchés riches, et un chèque de transfert — le **Fonds multilatéral** — a payé la reconversion des usines dans les pays en développement.
 
-Et d'abord ceci : **ses scientifiques ne décident pas.** Ils décrivent, et le texte de leur description est arbitré par les gouvernements. Depuis 1990, ils publient un grand rapport tous les cinq à neuf ans. Le consensus sur le diagnostic est acquis depuis longtemps, et il n'a pas suffi.
+*Do ut des* — « Je donne pour que tu donnes » (*Digeste*, XIX, 5, 5). Montréal n'a pas triomphé par vertu morale ; il a triomphé parce que les intérêts du traité, des brevets dominants et des douanes pointaient dans la même direction.
 
-## Le seul traité qui ait marché
+Ce détail change complètement la lecture historique du traité. Entre 1986 et 1990, la diplomatie de Montréal n'a pas « vaincu » l'industrie chimique américaine contre sa volonté : elle a arbitré une guerre industrielle entre ceux qui avaient les brevets de demain (DuPont, ICI) et ceux qui vendaient encore la molécule d'hier. Une fois le protocole signé et renforcé à Londres (1990), les pays signataires ont interdit non seulement la production de CFC, mais aussi l'**importation de produits fabriqués avec ou contenant des CFC** en provenance de pays non signataires.
 
-Il existe un précédent de réussite en matière d'environnement mondial : le protocole de Montréal, signé en 1987.
+Autrement dit, trois ressorts matériels ont verrouillé la réussite de Montréal :
+1. **Un leader industriel qui gagnait de l'argent en changeant de molécule** (brevets HCFC/HFC prêts en laboratoire).
+2. **Une sanction commerciale automatique à la frontière**, qui rendait la triche plus coûteuse que l'adhésion au traité.
+3. **Un transfert financier ciblé (le Fonds multilatéral)**, assez modeste pour être politiquement indolore dans les pays riches, mais suffisant pour convertir les usines de réfrigération en Inde, en Chine ou au Brésil sans bloquer leur développement.
 
-[**198 parties**](https://en.wikipedia.org/wiki/Montreal_Protocol) l'ont ratifié, soit 197 États plus l'Union européenne. Avec la convention de Vienne qui l'encadre, c'est **le premier traité universellement ratifié de l'histoire des Nations unies** (2009). Et il produit un résultat mesuré : l'[évaluation scientifique de 2018](https://www.unep.org/fr/actualites-et-recits/communique-de-presse/levaluation-du-protocole-de-montreal-confirme-le) relevait une reconstitution de l'ozone de **1 à 3 % par décennie** dans certaines parties de la stratosphère depuis 2000. Celle de [2022](https://csl.noaa.gov/assessments/ozone/2022/executivesummary/) attend un retour aux valeurs de 1980 vers **2040** en moyenne quasi mondiale, vers **2045** en Arctique et vers **2066** en Antarctique, si les règles continuent d'être respectées.
+Dès qu'on oublie le premier ressort — le substitut breveté et rentable — pour ne retenir que la « prise de conscience scientifique », on se condamne à ne rien comprendre aux trente années d'échec climatique qui ont suivi.
 
-Le protocole repose sur trois objets, et le consensus scientifique n'en fait pas partie : il y en avait un pour le climat aussi.
+## Pourquoi le carbone est l'exact inverse de l'ozone
 
-**Un calendrier daté, substance par substance.** Les CFC ont été éliminés en 1996 dans les pays développés et en 2010 dans les autres ; les halons en 1994 et en 2010. Pour les HCFC, [le calendrier](https://ozone.unep.org/node/736) fixe la sortie à 2020 dans les pays développés, avec une queue de 0,5 % réservée à l'entretien des appareils jusqu'en 2030, et à 2030 dans les pays en développement, avec une moyenne de 2,5 % autorisée jusqu'en 2040. Pour les HFC, l'[amendement de Kigali](https://en.wikipedia.org/wiki/Kigali_Amendment) (2016) impose aux pays développés une baisse de 85 % d'ici 2036, et aux pays en développement une baisse de 80 % d'ici 2045 ou de 85 % d'ici 2047, selon leur groupe. Ce ne sont pas des objectifs, ce sont des années avec des molécules en face.
+Applique maintenant cette même grille au pétrole, au gaz et au charbon, et le blocage climatique cesse d'être un mystère.
 
-**Un chèque, qui tourne toujours.** Le Fonds multilatéral, créé en 1991, paie la conversion des usines, la formation et les bureaux nationaux des pays en développement. Son [tableau des budgets](https://multilateralfund.org/about) commence à **160 millions de dollars** pour 1991-1993 et atteint **965 millions** pour 2024-2026, le plus haut de son histoire. Ce dernier chiffre inclut des reliquats de la période précédente : les [contributions nouvelles](https://ozone.unep.org/node/14927) s'élèvent à 175,2 millions par an, soit 525,6 millions sur trois ans. Additionnés, les budgets adoptés de 1991 à 2026 font environ **6,2 milliards de dollars**.
+1. **Il n'existe aucun substitut « drop-in » breveté qui rapporte plus que le baril.** Pour remplacer les CFC dans un réfrigérateur, on changeait un gaz dans un circuit fermé sans bouleverser l'économie d'un pays. Pour remplacer les hydrocarbures, il faut refaire l'électricité, l'acier, le ciment, les engrais, le transport maritime, l'aviation et le chauffage (voir [France 2036 : beaucoup d'électricité, encore trop de pétrole](/journal/france-2036-beaucoup-d-electricite-encore-trop-de-petrole/)). Une major pétrolière qui soutiendrait l'interdiction mondiale du pétrole ne sécurise pas une nouvelle rente brevetée : elle signe la dépréciation de milliers de milliards de dollars de réserves enfouies.
+2. **Les acteurs ne sont plus cinq chimistes, mais des États entiers.** L'Arabie saoudite, la Russie, les États-Unis, les pays producteurs de charbon et les industries lourdes dépendent fiscalement et géopolitiquement de la rente fossile.
+3. **Les énergies s'empilent plus qu'elles ne se remplacent.** Comme le démontre l'historien **Jean-Baptiste Fressoz** dans *Sans transition* (2024) — et déjà avec Christophe Bonneuil dans *L'Événement Anthropocène* (2013) —, l'histoire industrielle n'est pas faite de transitions propres où une énergie chasse l'autre, mais d'additions : nous brûlons aujourd'hui plus de bois et plus de charbon qu'au XIXe siècle, *en plus* du pétrole, du gaz et du nucléaire.
 
-**Une contrainte commerciale.** Le protocole restreint le commerce des substances réglementées avec les États qui ne l'ont pas ratifié. Rester dehors coûte donc des débouchés.
-
-Les Romains avaient une formule pour ce genre d'échange. Marcel Mauss la range, dans l'*Essai sur le don* (repris dans *Sociologie et anthropologie*, 1950), parmi les *« formules solennelles du contrat »* : ***do ut des***, « je donne pour que tu donnes ». Montréal n'a pas demandé aux pays pauvres de renoncer aux CFC par conviction. Il leur a payé la conversion.
-
-## Le modèle : le paradoxe de Barrett
-
-Pour comprendre pourquoi un traité tient et un autre non, le bon outil n'est ni l'histoire des sciences ni la psychologie des dirigeants. C'est la théorie des accords qui doivent tenir sans gendarme.
-
-En 1994, l'économiste Scott Barrett publie [« Self-enforcing international environmental agreements »](https://ideas.repec.org/a/oup/oxecpp/v46y1994i0p878-94.html) dans les *Oxford Economic Papers*. Il part d'un fait : entre États, il n'y a pas de tribunal qui fasse exécuter un traité. Un accord ne tient que si chaque signataire a intérêt à rester dedans, sachant ce que font les autres. Son résultat, devenu le « paradoxe de Barrett » : **quand les pays concernés sont nombreux et que le gain d'une coopération complète serait grand, un accord qui tient tout seul n'améliore presque rien.** Soit il réunit beaucoup de pays qui s'engagent à peu, soit il réunit peu de pays.
-
-Je retiens ce modèle pour deux raisons. Il pose exactement la question de l'article, à savoir pourquoi deux traités appuyés sur le même type de consensus scientifique ont eu des sorts opposés. Et il dit ce qui permet d'échapper au paradoxe : changer les gains de chacun. Un fonds rend l'adhésion rentable pour ceux qu'elle coûtait. Une restriction commerciale rend l'abstention coûteuse pour ceux qu'elle arrangeait. Montréal a fait les deux.
-
-William Nordhaus a prolongé le raisonnement en 2015, dans [« Climate Clubs »](https://ideas.repec.org/a/aea/aecrev/v105y2015i4p1339-70.html) (*American Economic Review*). Ses simulations ne trouvent aucune coalition stable sans sanction contre les non-membres, sauf celles qui réduisent à peine leurs émissions. Avec une pénalité douanière uniforme, même faible, sur toutes les importations venues des pays restés dehors, la participation devient forte tant que le prix du carbone visé ne dépasse pas environ 50 dollars la tonne.
-
-### Où le modèle s'arrête
-
-Le modèle traite les États comme des joueurs qui comparent des gains. Il ne voit pas ce qui fait changer les gains eux-mêmes : un substitut industriel qui apparaît, une opinion qui bascule, une découverte qui rend le danger visible. Le trou d'ozone, mesuré au-dessus de l'Antarctique en 1985, a pesé sur Montréal d'une façon qu'aucune matrice de gains ne décrit.
-
-Il est aussi statique. Nordhaus le reconnaît dans un [document de travail de 2021](https://cowles.yale.edu/sites/default/files/2022-08/d2286_0.pdf) : avec la structure économique de 2011, des prix du carbone au-dessus de 50 dollars la tonne seraient difficiles à soutenir dans un club. Or le prix européen est au-dessus de ce seuil depuis plusieurs années. Enfin, la pénalité qu'il propose heurte le droit de l'Organisation mondiale du commerce, comme le relève une [analyse publiée en 2025](https://link.springer.com/article/10.1007/s10784-025-09701-0). Le modèle dit quel levier manque, pas comment le poser.
-
-## La comparaison qui règle le sujet
-
-| | Montréal (1987) | Paris (2015) |
+| Critère d'économie politique | Protocole de Montréal (CFC) | Accords climatiques (CO₂ / fossiles) |
 |---|---|---|
-| Objet | Une famille de molécules | L'économie entière |
-| Engagement | **Calendrier daté par substance** | Contribution déterminée au niveau national |
-| Qui fixe le niveau | Le traité | Chaque État pour lui-même |
-| Financement de la transition | **Fonds dédié depuis 1991, 965 M$ pour 2024-2026** | Objectif de 300 Md$ par an d'ici 2035, fixé à Bakou en 2024 |
-| Coût de ne pas signer | Restrictions commerciales | Aucun, en 2015 |
-| Ratification | **198 parties, universelle** | Large, avec deux retraits américains |
+| **Poids dans l'économie mondiale** | Un gaz de niche (réfrigération, aérosols) | Le socle énergétique de tout le PIB |
+| **Substitut prêt et plus rentable pour le leader ?** | **Oui** (HCFC/HFC brevetés par DuPont) | **Non** (détruit la rente fossile existante) |
+| **Effet de la régulation sur l'industriel dominant** | Crée une rente et élimine les génériques | Déprécie des actifs échoués massifs |
+| **Sanctions commerciales intégrées ?** | **Oui** (embargo sur produits contenant des CFC) | **Non** dans l'accord de Paris (apparaissent seulement aux frontières en 2026–2027) |
+| **Taille du chèque de transfert** | ~150 M$/an (erreur d'arrondi) | ~3 500–4 000 Md$/an d'investissements |
 
-**Le consensus scientifique est le même dans les deux colonnes. Tout le reste change.** Et ce qui change n'a rien de scientifique : une date, un montant, une sanction. Dans les termes de Barrett, Montréal a modifié les gains de chaque pays ; Paris les a laissés tels quels et a demandé à chacun de dire ce qu'il comptait faire.
+## Calcul personnel : pourquoi le chèque du carbone pèse 25 000 fois celui de l'ozone
 
-C'est le même constat que dans [l'argent public que personne ne vole et que personne ne contrôle](/journal/argent-public-personne-ne-controle/) : le dispositif de savoir fonctionne, et il n'a aucune prise sur la décision.
+Pour sortir des slogans, posons l'ordre de grandeur côte à côte :
 
-## Ce que ça fait à l'idée d'un conseil des savants
+- Le **Fonds multilatéral du protocole de Montréal** dépense environ **150 millions de dollars par an** (reconstitutions triennales de l'ordre de 450 à 965 M$ selon les cycles, dont 2024–2026) pour aider les pays en développement à abandonner les gaz incriminés. Rapporté au PIB mondial (~105 000 milliards de dollars), **150 millions de dollars pèsent 0,00014 % du PIB mondial**. C'est moins que le budget marketing trimestriel d'une seule multinationale.
+- Décarboner l'énergie, l'industrie lourde, les transports et l'agriculture à l'échelle mondiale exige, selon les ordres de grandeur convergents (AIE, actualisations du rapport Stern), **3 500 à 4 000 milliards de dollars d'investissements par an** — soit environ **3,5 % du PIB mondial**.
 
-Demander un rassemblement de scientifiques pour décider de la direction du monde, c'est demander le mauvais objet. Non parce que l'idée est mauvaise, mais parce qu'elle est déjà satisfaite et que ça n'a pas suffi.
+Le rapport entre les deux factures est d'environ **25 000 pour 1**. Ce simple ratio balaie l'illusion du « il suffit d'un Montréal du climat ». On a acheté la sortie des CFC avec la petite monnaie de l'économie mondiale ; la sortie des fossiles exige une réallocation industrielle comparable à une économie de guerre permanente, sans qu'un DuPont du carbone puisse en capter seul la marge.
 
-Les juristes ont un adage pour la force d'une parole donnée : ***pacta sunt servanda***, « les conventions doivent être observées ». Alain Supiot y consacre un chapitre de *Homo juridicus* (2005), « La force obligatoire de la parole », et il pose la question gênante : d'où vient que nous soyons liés par nos paroles ? Sa réponse place l'État au centre : dans un contrat, c'est un tiers garant qui rend la parole exigible. Entre États, ce tiers n'existe pas. Le GIEC produit une parole très solide, mais personne n'est là pour la faire tenir.
+Ovide résumait parfaitement cette lucidité impuissante (*Métamorphoses*, VII, 20–21) : *« Video meliora proboque, deteriora sequor »* — « Je vois le meilleur et je l'approuve, et je suis le pire. » Nous ne suivons pas le pire par ignorance scientifique ; nous le suivons parce que le système de prix et de rentes paie encore le pire.
 
-Ce qui manque n'est donc pas un avis supplémentaire. Ce sont les trois objets de Montréal, et aucun n'est une question scientifique. Une date est un arbitrage politique. Un fonds est une ligne budgétaire. Une sanction est un instrument commercial. Un rassemblement de savants n'a aucune compétence là-dessus. **Réunir ceux qui savent est la façon la plus respectable de ne pas convoquer ceux qui décident.**
+## Ce qui change enfin en 2025–2027 : la frontière et le juge
 
-Ça ressemble à [la Chine qui fondait au coke en 1078](/journal/la-chine-fondait-au-coke-en-1078/) : le procédé existait six siècles avant que Darby n'en fasse le départ de la métallurgie anglaise. Ce qui manquait n'était pas la découverte.
+Si l'on accepte que la morale et la science ne suffisent pas sans intérêt matériel ou contrainte tarifaire, deux faits récents méritent d'être suivis de près parce qu'ils importent enfin la **mécanique de Montréal** (la sanction commerciale et l'obligation opposable) dans le dossier carbone :
 
-## Juillet 2025, janvier 2026 : deux objets apparaissent
+1. **Le levier douanier entre en phase payante.** L'Union européenne met en vente les certificats de son **MACF** (Mécanisme d'ajustement carbone aux frontières) à partir de **février 2027** (acier, aluminium, ciment, engrais, électricité, hydrogène). Plus révélateur encore : au lieu de se contenter de dénoncer un protectionnisme européen, le **Royaume-Uni** a confirmé le **23 novembre 2026** l'entrée en vigueur de son propre **UK CBAM au 1er janvier 2027**. C'est exactement ce que Montréal avait compris : dès qu'un grand marché taxe le carbone importé à sa frontière, les exportateurs étrangers ont soudain un intérêt financier direct à décarboner — ou à instaurer leur propre taxe carbone domestique pour garder les recettes chez eux plutôt que de les verser à Bruxelles ou Londres.
+2. **Le levier juridique ouvre une brèche.** Le **23 juillet 2025**, la **Cour internationale de justice (CIJ)** à La Haye a rendu un avis consultatif historique précisant que les États ont des obligations juridiques contraignantes en matière de protection du climat, dont la violation peut engager leur responsabilité internationale. Un avis consultatif ne fait pas fermer une centrale à charbon demain matin, mais il donne une base de droit aux tribunaux nationaux et aux contentieux futurs.
 
-En cinq mois, le climat a reçu deux des trois objets de Montréal, sous une forme plus faible.
+*Pacta sunt servanda* (*Digeste*, II, 14, 7, 7) — « Les pactes doivent être respectés. » Jusqu'ici, les pactes climatiques étaient des promesses sans huissier. Les taxes carbone aux frontières introduisent le premier huissier crédible : le tarif douanier.
 
-**23 juillet 2025, l'obligation.** La Cour internationale de justice rend, à l'unanimité, son avis consultatif sur les obligations des États en matière de changement climatique. L'[analyse publiée par l'UCLouvain](https://www.uclouvain.be/en/node/39669) en résume les points durs. Prévenir les dommages significatifs au système climatique et coopérer sont des obligations du droit coutumier. Ces obligations sont ***erga omnes***, c'est-à-dire dues à la communauté internationale dans son ensemble (§ 440). Celles qui découlent de la convention-cadre et de l'accord de Paris sont *erga omnes partes*, dues à toutes les parties. La Cour précise aussi, selon [Human Rights Watch](https://www.hrw.org/fr/news/2025/07/24/la-cij-qualifie-la-lutte-contre-la-crise-climatique-dobligation-juridique), que produire ou utiliser des combustibles fossiles, ou octroyer des permis d'exploration et des subventions, peut constituer un fait internationalement illicite.
+L'intérêt stratégique d'un club carbone aux frontières (UE + Royaume-Uni dès 2027) est qu'il reproduit la seule partie de Montréal qui ne dépend pas de la bonne volonté morale. Prenons un exportateur d'acier turc, indien ou chinois qui vend sur le marché européen : tant que le carbone n'est pas taxé à la douane, son avantage concurrentiel consiste précisément à brûler du charbon bon marché pendant que l'aciériste européen paie ses quotas ETS. Le jour où la douane européenne et la douane britannique prélèvent l'écart à l'entrée du port, l'incitation s'inverse mécaniquement : soit l'exportateur paie la taxe à Bruxelles et Londres, soit son propre État met en place une tarification carbone nationale pour encaisser lui-même la recette et financer sa décarbonation industrielle.
 
-La portée a ses limites, et la Cour les écrit elle-même. Un État lésé peut demander réparation. Un État non lésé peut agir contre un manquement à une obligation collective, mais il ne peut demander que la cessation et des garanties de non-répétition, pas une réparation pour lui-même (§ 443). Et un avis consultatif ne condamne personne : pour qu'un procès ait lieu, il faut encore que la Cour soit compétente entre les deux États.
+C'est exactement l'effet domino qu'avait déclenché l'article 4 du protocole de Montréal sur le commerce avec les pays non signataires. Ce n'est ni romantique ni consensuel, mais c'est le seul mécanisme connu qui transforme un coût écologique diffus en avantage comptable immédiat pour celui qui décarbone le premier.
 
-Kant cite dans *Vers la paix perpétuelle* (1795) un proverbe qu'il trouve un peu fanfaron mais vrai : ***fiat iustitia, pereat mundus***. Il le traduit lui-même par « que la justice règne, dussent tous les fripons du monde en périr ». La Cour a fait la première moitié du programme : elle a dit le droit. La seconde dépend de ce que les États en feront.
+## L'objection solide : Thomas Hobbes et la limite du club commercial
 
-**1er janvier 2026, la sanction.** Le mécanisme d'ajustement carbone aux frontières de l'Union est entré dans sa [phase définitive](https://www.ecologie.gouv.fr/politiques-publiques/mecanisme-dajustement-carbone-aux-frontieres-macf). Il couvre l'acier, le ciment, l'aluminium, les engrais azotés, l'hydrogène et l'électricité importée, soit **environ la moitié des émissions industrielles de l'Union**. Le prix des certificats suit celui du quota carbone européen. Les certificats pour les importations de 2026 seront achetés à partir de février 2027. Dès 2027, chaque importateur devra détenir à chaque fin de trimestre de quoi couvrir au moins 50 % des émissions importées depuis le début de l'année.
+Dans ma bibliothèque, deux objections viennent immédiatement tempérer l'optimisme autour des frontières carbone.
 
-C'est la logique de l'article commercial de Montréal : importer sans payer le carbone devient plus cher. Mais ce n'est pas le club de Nordhaus. Le mécanisme taxe le carbone contenu dans six familles de produits, pas l'ensemble des importations d'un pays resté dehors. Pour un grand exportateur dont l'acier n'est qu'une petite part des ventes à l'Europe, la facture ne suffit pas à rendre l'adhésion à un prix du carbone plus avantageuse que l'abstention.
+La première est celle de **Thomas Hobbes** dans le *Léviathan* (1651) : « Les conventions sans le glaive ne sont que des mots. » Un mécanisme douanier comme le MACF fonctionne tant que le marché européen reste indispensable aux exportateurs mondiaux. Mais le poids de l'Union européenne dans le PIB mondial recule, et une guerre commerciale de représailles (droits de douane américains ou chinois en retour) peut vite pousser les gouvernements européens à diluer, exempter ou reporter leur propre taxe pour protéger leurs industriels.
 
-L'état des lieux se lit donc comme ça :
+La seconde objection vient de **Christophe Bonneuil et Jean-Baptiste Fressoz** (*L'Événement Anthropocène*, 2013) et de l'analyse énergétique de **Jean-Marc Jancovici** : même quand un substitut existe sur le papier (solaire, batteries, pompes à chaleur), la vitesse de déploiement se heurte aux limites physiques — cuivre, réseaux électriques, foncier, temps de construction — et à l'effet rebond. Et même pour l'ozone, la mécanique du substitut breveté a joué une deuxième fois : les HFC promus par DuPont pour remplacer les CFC se sont révélés être de puissants gaz à effet de serre (jusqu'à plusieurs milliers de fois plus réchauffants que le CO₂). Quand les brevets des HFC ont à leur tour expiré et que les chimistes occidentaux (dont Chemours, issue de DuPont, et Honeywell) ont eu une troisième génération de molécules brevetées prête dans leurs tiroirs (les HFO), ils ont soutenu l'**amendement de Kigali (2016)** pour interdire progressivement les HFC. La leçon est implacable : un substitut rentable résout une molécule ciblée dès qu'il protège une marge et un portefeuille de brevets, mais il ne remet jamais en cause la dynamique globale de consommation énergétique ni le volume de croissance matérielle qui l'alimente.
 
-| Les objets de Montréal | Pour le climat, en septembre 2026 |
-|---|---|
-| Une obligation opposable | **Déclarée** par la CIJ le 23 juillet 2025, sans juge pour l'exécuter |
-| Un coût à ne pas jouer le jeu | **Partiel** : le MACF, sur six secteurs et un seul marché |
-| Un fonds pour payer la transition | Un objectif chiffré pour 2035, renégocié à chaque conférence |
-| **Un calendrier daté, secteur par secteur** | **Absent** |
+## À quoi ressemblerait une vraie bascule ?
 
-## Une méthode : la grille de Montréal
+Pour que le climat rejoigne enfin la mécanique d'efficacité de Montréal, il ne faut pas une nouvelle déclaration d'intention à la COP suivante. Il faut trois conditions froides et matérielles :
 
-Une promesse climatique se lit vite si on lui demande de remplir les cases qui ont fait tomber les CFC. La grille a six cases :
-
-1. **Quoi** : quelle substance, quel secteur, quel produit ?
-2. **Combien** : quelle quantité, par rapport à quelle base ?
-3. **Quand** : quelle année, avec quelles étapes ?
-4. **Qui paie** : qui finance la conversion de ceux qui n'en ont pas les moyens ?
-5. **Que coûte la défection** : que perd celui qui ne fait pas ?
-6. **À quel taux** : quel taux d'actualisation a servi à juger que l'effort valait son coût ?
-
-Une case vide ne prouve pas que la promesse sera trahie. Elle dit seulement qu'à cet endroit, on est devant une intention et pas devant un calendrier.
-
-Appliquée à quatre textes :
-
-| | Quoi | Combien | Quand | Qui paie | Défection | Taux affiché |
-|---|---|---|---|---|---|---|
-| HCFC (Montréal) | Oui | Oui | Oui | Fonds multilatéral | Restrictions commerciales | Non |
-| HFC (Kigali, 2016) | Oui | Oui | Oui | Fonds multilatéral | Restrictions commerciales | Non |
-| Accord de Paris | Toute l'économie | Fixé par chaque État | Fixé par chaque État | Objectif collectif pour 2035 | Rien | Non |
-| MACF | Six secteurs | Selon le contenu en carbone | Oui | L'importateur | Le certificat | Non |
-
-La dernière colonne est vide partout, et c'est la case qui pèse le plus sur un engagement à cinquante ans. Un dommage d'un milliard d'euros évité dans cent ans vaut aujourd'hui environ 138 millions à 2 % par an, 52 millions à 3 %, et 7,6 millions à 5 %. Le choix du taux décide donc du résultat plus que la plupart des données. Le rapport Stern de 2006 avait pris un taux proche de zéro, au motif qu'escompter le bien-être des générations futures n'est pas défendable, alors que beaucoup d'économistes appliquaient 3 % ou plus, comme le rappellent Katherine Richardson, Will Steffen et leurs coauteurs dans *Climate Change* (2011). Deux calculs honnêtes sur les mêmes données peuvent ainsi conclure l'un qu'il faut agir tout de suite, l'autre qu'on peut attendre.
-
-C'est là qu'une machine sert, et pas à décider. Tenir une trajectoire datée sur cinquante ans, secteur par secteur, et refaire tout le calcul quand on change le taux : c'est un travail de calcul, avec les valeurs qu'on lui donne. Le choix du taux, lui, reste une décision morale. La méthode exige seulement qu'il soit écrit dans la grille au lieu d'être caché dans le modèle. C'est ce que j'avais fait en reprenant les données du [Jour du dépassement pour savoir si le mix électrique décidait de la date](/journal/jour-du-depassement-mix-electrique/) : la question n'était pas de trancher, elle était de calculer.
-
-## Trois échelles
-
-**Toi.** Devant un engagement de neutralité, d'une entreprise ou d'une ville, la grille prend deux minutes. Cherche la colonne des années et la case « qui paie ». Si l'une des deux est vide, tu lis une déclaration d'intention, quelle que soit la qualité du diagnostic qui l'accompagne.
-
-**Le pays.** La France a inscrit la neutralité carbone pour 2050 dans la loi énergie-climat de 2019, et sa stratégie nationale bas-carbone découpe des budgets carbone par période, avec une répartition par secteur qui reste indicative. Les cases « quand » et « combien » sont remplies au total. La case « défection » ne l'est pas : rien ne se passe pour un secteur qui dépasse sa part.
-
-**Le monde.** C'est l'échelle où le paradoxe de Barrett mord. Aucun pays n'a seul intérêt à se lier, et il n'y a pas de tiers garant. La seule sortie connue est celle de Montréal : payer ceux pour qui l'adhésion coûte, faire payer ceux pour qui l'abstention rapporte.
-
-## À quoi ressemblerait la réussite
-
-Un tableau, secteur par secteur, où chaque ligne porte une industrie, une quantité et une année, adossé à un fonds qui paie la conversion des pays qui ne peuvent pas la financer, et à un coût réel pour qui reste dehors. Ce serait le format des HCFC appliqué à l'acier, au ciment, à l'électricité.
-
-On verrait la réussite à trois signes : des contentieux entre États qui s'appuient sur l'avis de 2025, un mécanisme frontière que d'autres marchés copient au lieu de le combattre, et des annexes datées dans les contributions nationales, au lieu d'une seule année de neutralité en fin de texte.
-
-## Points forts
-
-**Un. La procédure ligne par ligne n'est pas une interprétation.** Elle est décrite dans une fiche officielle du GIEC, en français, sur son propre site. Son origine intergouvernementale est documentée par la lettre de 1988.
-
-**Deux. Montréal n'est pas un cas contesté.** Ratification universelle, retour de l'ozone mesuré et daté, fonds toujours alimenté trente-cinq ans après sa création.
-
-**Trois. La différence entre les deux traités est énumérable.** Une date, un fonds, une sanction : on peut vérifier leur présence ou leur absence sans être d'accord sur la nature du capitalisme.
-
-## Points faibles
-
-**Un. Montréal était un problème facile.** Une famille de molécules, un petit nombre de producteurs, des substituts disponibles. Le climat touche l'énergie de huit milliards de personnes. Je compare un succès sur un problème simple à un échec sur un problème dur, et la leçon doit peut-être plus au problème qu'à l'institution. Barrett lui-même prédit que plus le gain de coopération est grand, plus l'accord est difficile.
-
-**Deux. « Ligne par ligne » n'est pas forcément une capture.** C'est aussi ce qui rend le texte difficile à renier : un État qui a approuvé chaque phrase ne peut plus prétendre l'ignorer. On peut lire la procédure comme le prix de l'engagement. Les deux lectures se défendent, et je mets l'accent sur la première.
-
-**Trois. Un avis consultatif n'est pas un jugement.** La CIJ a dit le droit, elle n'a condamné personne, et un procès entre États suppose encore que la Cour soit compétente. Une analyse universitaire de l'avis parle d'une justice climatique « en demi-teinte ».
-
-**Quatre. Le MACF est une sanction régionale.** Il couvre six secteurs d'un seul marché, il est attaqué comme une barrière commerciale, et il n'a pas la forme du club qui, selon Nordhaus, ferait basculer les adhésions.
-
-**Cinq. La grille mesure une présence, pas une cause.** Qu'un traité réussi ait rempli les cases ne prouve pas que remplir les cases suffise. Un calendrier daté sans substitut technique peut être signé puis renié : le Canada a quitté le protocole de Kyoto en 2011.
-
-## Le vrai arbitrage
-
-Le savoir n'a jamais été le maillon faible. Il est en place depuis 1988, approuvé phrase par phrase par 195 États.
-
-Ce qui manquait tenait en trois objets, et Montréal les avait tous : une date par substance, un fonds pour payer, un coût à ne pas signer. Pendant trente ans, le climat n'en avait aucun. Depuis juillet 2025, il a une obligation déclarée sans juge pour l'exécuter, et depuis janvier 2026, une sanction partielle sur un seul marché. C'est le premier changement de structure depuis longtemps, et il reste faible.
-
-L'arbitrage n'est pas entre la science et la politique. Il est entre deux façons de faire tenir un accord sans gendarme. On peut demander à chacun ce qu'il promet, ce qui est la voie de Paris. On peut aussi changer ce que chacun gagne à tenir sa promesse, ce qui est la voie de Montréal. La première respecte la souveraineté et produit des intentions. La seconde coûte cher, heurte le droit du commerce, et produit des années avec des molécules en face.
-
-**Personne n'a encore écrit la date en face du secteur.** C'est le document le plus simple à rédiger. C'est aussi celui que personne n'a intérêt à signer seul, et c'est exactement ce que le paradoxe de Barrett prédit.
+1. **Un club carbone qui grossit par imitation** (UE + Royaume-Uni + autres grands importateurs), où rester dehors coûte plus cher en droits de douane que de décarboner chez soi.
+2. **Des substituts industriels compétitifs sans subvention perpétuelle** dans les secteurs lourds (acier bas carbone, stockage électrique, chaleur industrielle), pour que l'industriel dominant ait enfin un intérêt économique à basculer.
+3. **Un transfert financier ciblé sur les infrastructures réelles** (réseaux électriques et sortie anticipée du charbon dans les pays émergents), conditionné à des fermetures vérifiées et non à des promesses comptables.
 
 ## Trois tests, à relire fin 2027
 
-1. **Les certificats MACF sont mis en vente à partir de février 2027, comme prévu, sans nouveau report.** Probabilité : 75 %.
-2. **Avant fin 2027, un État saisit la CIJ d'une affaire contentieuse contre un autre État en s'appuyant sur les obligations climatiques déclarées en juillet 2025.** Probabilité : 15 %.
-3. **Le Royaume-Uni applique son propre mécanisme d'ajustement carbone aux frontières au 1er janvier 2027**, signe qu'un second marché copie la sanction au lieu de la combattre. Probabilité : 80 %.
+Je conserve mes trois prévisions datées, à relire fin 2027 :
 
-Si le premier et le troisième se réalisent sans le deuxième, la sanction avance plus vite que le droit, ce que la lecture par Barrett laisse attendre. Si aucun ne se réalise, les deux objets de 2025 et 2026 étaient plus fragiles que je ne le pense.
+1. **Les certificats MACF sont mis en vente à partir de février 2027, comme prévu, sans nouveau report. Probabilité : 75 %.**
+2. **Avant fin 2027, un État saisit la CIJ d'une affaire contentieuse contre un autre État en s'appuyant sur les obligations climatiques déclarées en juillet 2025. Probabilité : 15 %.**
+3. **Le Royaume-Uni applique son propre mécanisme d'ajustement carbone aux frontières au 1er janvier 2027, signe qu'un second marché copie la sanction au lieu de la combattre. Probabilité : 80 %.**
+
+Si le premier et le troisième se réalisent sans le deuxième, la sanction commerciale aura avancé plus vite que le droit international — exactement ce que l'économie politique du précédent de Montréal laisse attendre (voir aussi [Jour du dépassement et mix électrique](/journal/jour-du-depassement-mix-electrique/)).
 
 ## Sources
 
-- GIEC, [« Que signifie l'approbation, l'adoption et l'acceptation d'un rapport ? »](https://www.ipcc.ch/site/assets/uploads/2018/04/FS_ipcc_approve_fr.pdf), fiche d'information.
-- Jean-Baptiste Fressoz, *Sans transition. Une nouvelle histoire de l'énergie*, Seuil, 2024 (lettre du département d'État du 27 janvier 1988).
-- [« GIEC »](https://www.universalis.fr/encyclopedie/giec/), *Encyclopædia Universalis*.
-- PNUE, [communiqué sur l'évaluation scientifique de 2018](https://www.unep.org/fr/actualites-et-recits/communique-de-presse/levaluation-du-protocole-de-montreal-confirme-le), 5 novembre 2018.
-- OMM / PNUE / NOAA / NASA / Commission européenne, [*Scientific Assessment of Ozone Depletion: 2022*, résumé exécutif](https://csl.noaa.gov/assessments/ozone/2022/executivesummary/).
-- [« Montreal Protocol »](https://en.wikipedia.org/wiki/Montreal_Protocol) et [« Kigali Amendment »](https://en.wikipedia.org/wiki/Kigali_Amendment), Wikipédia.
-- Secrétariat de l'ozone, [ajustements HCFC de 2007](https://ozone.unep.org/node/736) et [décision sur la reconstitution 2024-2026](https://ozone.unep.org/node/14927).
-- Fonds multilatéral, [« About » et tableau des budgets par triennat](https://multilateralfund.org/about).
-- Marcel Mauss, « Essai sur le don », dans *Sociologie et anthropologie*, PUF, 1950.
-- Scott Barrett, [« Self-enforcing international environmental agreements »](https://ideas.repec.org/a/oup/oxecpp/v46y1994i0p878-94.html), *Oxford Economic Papers*, vol. 46, 1994, p. 878-894.
-- William Nordhaus, [« Climate Clubs: Overcoming Free-riding in International Climate Policy »](https://ideas.repec.org/a/aea/aecrev/v105y2015i4p1339-70.html), *American Economic Review*, vol. 105, n° 4, 2015, p. 1339-1370 ; [document de travail Cowles n° 2286](https://cowles.yale.edu/sites/default/files/2022-08/d2286_0.pdf), 2021.
-- [Article sur la compatibilité des clubs climatiques avec le droit de l'OMC](https://link.springer.com/article/10.1007/s10784-025-09701-0), *International Environmental Agreements*, 2025.
-- Alain Supiot, *Homo juridicus. Essai sur la fonction anthropologique du droit*, Seuil, 2005, chap. 3.
-- UCLouvain, [« Justice climatique en demi-teinte à La Haye »](https://www.uclouvain.be/en/node/39669), analyse de l'avis consultatif du 23 juillet 2025.
-- Human Rights Watch, [« La CIJ qualifie la lutte contre la crise climatique d'obligation juridique internationale »](https://www.hrw.org/fr/news/2025/07/24/la-cij-qualifie-la-lutte-contre-la-crise-climatique-dobligation-juridique), 24 juillet 2025.
-- Emmanuel Kant, *Zum ewigen Frieden* (*Vers la paix perpétuelle*), 1795, appendice I.
-- Ministère de la Transition écologique, [« Mécanisme d'ajustement carbone aux frontières (MACF) »](https://www.ecologie.gouv.fr/politiques-publiques/mecanisme-dajustement-carbone-aux-frontieres-macf).
-- Katherine Richardson, Will Steffen, Diana Liverman et al., *Climate Change: Global Risks, Challenges and Decisions*, Cambridge University Press, 2011 (sur le taux d'actualisation du rapport Stern).
-
-Recherche personnelle du 4 décembre 2026 dans ma bibliothèque (environ 1 900 livres en texte).
+- **Bibliothèque personnelle :** Thomas Hobbes, *Léviathan* (1651) ; Christophe Bonneuil et Jean-Baptiste Fressoz, *L'Événement Anthropocène* (2013).
+- **Citations classiques :** *Digeste*, II, 14, 7, 7 (*Pacta sunt servanda*) ; *Digeste*, XIX, 5, 5 (*Do ut des*) ; Ovide, *Métamorphoses*, VII, 20-21 (*Video meliora proboque...*).
+- **Ozone & climat :** OMM / PNUE / NOAA / NASA, *Scientific Assessment of Ozone Depletion: 2022* ; Fonds multilatéral du protocole de Montréal (budgets triennaux 2024–2026) ; Jean-Baptiste Fressoz, *Sans transition*, Seuil, 2024 ; entretien de Jean-Marc Jancovici (Élucid).
+- **Droit & frontières carbone :** Cour internationale de justice, avis consultatif du 23 juillet 2025 ; Ministère de la Transition écologique (MACF, vente de certificats février 2027) ; GOV.UK, confirmation du UK CBAM au 1er janvier 2027 (23 novembre 2026).

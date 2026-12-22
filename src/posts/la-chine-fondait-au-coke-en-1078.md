@@ -2,170 +2,161 @@
 title: "La Chine fondait au coke en 1078 : pourquoi ça n'a rien donné"
 date: 2026-08-26
 category: SCIENCE
-excerpt: "Au XIe siècle, les hauts fourneaux du nord de la Chine passent du charbon de bois au charbon minéral, et sans doute déjà au coke : le geste d'Abraham Darby, six siècles avant lui. Ce qui manquait n'était pas l'invention, c'était le prix. Et le rattrapage d'aujourd'hui passe précisément par là où la Chine était déjà forte."
+excerpt: "Au XIe siècle, les hauts fourneaux du nord de la Chine passent du charbon de bois au coke, six siècles avant Abraham Darby. Ce qui manquait n'était pas l'invention, c'était le désencastrement de la terre, du travail et de l'énergie. Et le rattrapage industriel chinois de 2026 passe par une tout autre architecture."
 ---
 
-Au XIe siècle, les hauts fourneaux du nord de la Chine abandonnent le charbon de bois pour le **charbon minéral**, et sans doute déjà pour le **coke**. C'est le geste qu'Abraham Darby fera à Coalbrookdale en 1709, et qu'on présente comme l'acte de naissance de la métallurgie industrielle.
+# La Chine fondait au coke en 1078 : pourquoi ça n'a rien donné
 
-Six siècles d'avance. Et il ne s'est rien passé.
+En 1078, sous la dynastie Song du Nord, les hauts fourneaux du nord de la Chine produisent autour de 125 000 tonnes anglaises de fer par an — soit environ 115 000 tonnes métriques. Les forges du Hebei et du Henan ont déjà abandonné le charbon de bois pour le charbon minéral, et probablement pour le coke. C'est le geste qu'Abraham Darby réussira à Coalbrookdale en 1709, et que nos manuels scolaires présentent comme l'étincelle de la révolution industrielle.
 
-La question est ancienne : pourquoi la Chine n'a-t-elle pas fait la révolution industrielle vers 1100 ? Les données déplacent le problème. **Il n'a jamais manqué d'invention à la Chine.** Il lui manquait autre chose, et ce quelque chose éclaire aussi son rattrapage actuel.
+Six siècles d'avance. Et pourtant, la révolution industrielle a eu lieu dans les Midlands britanniques, pas dans la plaine du fleuve Jaune.
 
-## Le modèle : l'innovation suit les prix
+Le récit scolaire répond d'habitude par un trait culturel — un empire prétendument immobile, un confucianisme hostile aux marchands, une peur de la technique. Ce récit ne tient pas cinq minutes face aux archives. La Chine des Song avait la boussole, la poudre, l'imprimerie à caractères mobiles, la première monnaie de papier d'État au Sichuan dès 1024, près de six milliards de pièces de cuivre frappées par an dans les années 1070, et une production sidérurgique par habitant que l'Europe n'égalera qu'au XVIIIe siècle.
 
-L'outil que j'utilise vient de l'économiste John Hicks, dans *The Theory of Wages* (1932) : quand le prix relatif d'un facteur de production augmente, on cherche à l'économiser, et l'innovation se dirige vers lui. C'est ce qu'on appelle l'**innovation induite**.
+Il n'a jamais manqué d'invention à la Chine. Ce qui lui a manqué, c'est un basculement institutionnel et écologique très précis — et comprendre lequel éclaire ce qui se passe en 2026 dans le solaire, les batteries et les brevets.
 
-L'historien Robert Allen l'a appliqué à la révolution industrielle dans *The British Industrial Revolution in Global Perspective* (2009). Sa thèse tient en une phrase : l'Angleterre du XVIIIe siècle avait **des salaires élevés et un charbon bon marché**, une combinaison unique au monde. Remplacer du travail cher par de l'énergie bon marché y rapportait. Les mêmes machines, en France ou en Inde, ne remboursaient pas leur coût.
+## Le modèle : l'encastrement de Karl Polanyi
 
-J'ai choisi ce modèle parce qu'il est le plus économe : il n'a besoin ni d'un génie national, ni d'une culture supérieure, seulement de deux prix et d'un rapport entre eux.
+Pour sortir du faux débat entre « génie occidental » et « retard culturel », j'emprunte le cadre de **Karl Polanyi** dans *La Grande Transformation* (*The Great Transformation*, 1944).
 
-**Où il s'arrête.** Il explique pourquoi une technique est **adoptée**, pas pourquoi elle est **inventée**. L'historien Joel Mokyr lui oppose une objection sérieuse : sans un stock de savoirs utiles et des gens pour les faire circuler, ce qu'il appelle les Lumières industrielles, les prix ne suffisent pas à faire naître une machine à vapeur. Et les séries de salaires d'Allen sont elles-mêmes discutées. Je le tiens pour le meilleur point de départ, pas pour une explication complète.
+La thèse de Polanyi tient en une distinction : dans presque toutes les sociétés humaines avant le XIXe siècle, l'économie est **encastrée** (*embedded*) dans les rapports sociaux, politiques et religieux. On trouve des marchés partout, des marchands partout, des techniques avancées partout. Ce qu'on ne trouve pas, c'est un marché autorégulateur qui soumette la **terre**, le **travail** et la **monnaie** au seul mécanisme des prix. Polanyi appelle ces trois éléments des **marchandises fictives** : aucun des trois n'est produit pour être vendu, et les traiter comme des marchandises ordinaires suppose de briser délibérément les cadres qui protégeaient les communautés paysannes et les communaux.
 
-## Ce que les Song avaient déjà
+En Angleterre, ce désencastrement ne tombe pas du ciel. Il est fabriqué par la loi et par la force : mouvement des *enclosures* (clôture des champs ouverts et des communaux dès la période Tudor, puis accélérée par actes du Parlement au XVIIIe siècle), expulsion d'une paysannerie privée de subsistance directe vers les villes industrielles, libéralisation du marché foncier et mise en réseau de capitaux marchands.
 
-Prenons la mesure de la Chine des Song, entre 960 et 1279.
+> *« Non sibi, sed toti genitum se credere mundo. »*
+> — Lucain, *Pharsale*, II, 383 (« Croire qu'on n'est pas né pour soi seul, mais pour le monde entier » — devise stoïcienne qui résume l'ordre moral dans lequel l'économie pré-moderne reste encastrée, avant que le marché ne s'autonomise).
 
-| Ce qui existe | Ordre de grandeur |
-|---|---|
-| Population | plus de 100 millions d'habitants vers 1100 |
-| Production de fer, 1078 | environ 125 000 tonnes anglaises par an, soit environ 115 000 tonnes métriques (estimation de Robert Hartwell) |
-| Croissance | six fois la production de l'an 800 ; environ 1,2 kg de fer par habitant et par an |
-| Monnaie de cuivre | près de 6 milliards de pièces par an dans les années 1070 |
-| Première monnaie de papier d'État | Sichuan, 1024 |
+Appliqué à 1078, le modèle de Polanyi change la question. On cesse de demander « pourquoi les Chinois n'ont-ils pas eu l'idée ? » — ils l'avaient. On demande : **pourquoi une percée technique réelle (la fonte au coke) reste-t-elle contenue dans un ordre agraire et impérial en Chine, alors qu'elle déclenche une réaction en chaîne en Angleterre ?**
 
-Ajoute la charrue à soc de fer, les roues hydrauliques, l'écluse à sas, inventée en 984 par Qiao Weiyue et répandue sur les canaux dans les décennies suivantes, et le passage au charbon minéral dans les fourneaux. La poudre, l'imprimerie et la boussole sont du même monde.
+### Où le modèle s'arrête
 
-**Le chiffre de 125 000 tonnes a une histoire qu'il faut connaître.** Hartwell l'a calculé dans les années 1960 à partir des données fiscales. Donald Wagner, le grand spécialiste de la sidérurgie chinoise, a montré que le calcul lui-même ne tient pas, parce que les sources ne permettent aucun calcul fiable ; il a pourtant jugé ensuite que l'estimation était « du bon ordre de grandeur ». D'autres historiens donnent des chiffres plus bas, autour de 75 000 tonnes. Retiens l'ordre de grandeur, pas la décimale.
+Le cadre de Polanyi a deux limites franches qu'il faut poser avant d'aller plus loin.
 
-**Et pour le coke, la prudence s'impose aussi.** Wagner écrit que le charbon et le coke ont commencé à remplacer le charbon de bois dans le nord de la Chine ; il s'appuie sur des textes, dont un poème dont l'auteur a manifestement vu un fourneau chauffé au charbon ou au coke, et sur des fouilles. Le charbon minéral est établi ; la date exacte du coke ne l'est pas.
+Première limite : la géologie. Polanyi pense d'abord en institutions, en droit et en rapports de classe. Or le charbon anglais n'est pas seulement « désencastré » par le marché : il affleure à quelques kilomètres de la mer et des rivières navigables, et ses galeries profondes se remplissent d'eau, ce qui rend la pompe à vapeur de Newcomen (1712) immédiatement rentable sur place, là où le combustible ne coûte presque rien. Les gisements du nord de la Chine, eux, sont à des centaines de kilomètres du delta du Yangtsé, et leurs mines sèches du Shanxi n'avaient aucun besoin de pompes à vapeur.
 
-Frapper six milliards de pièces par an, multiplier le fer par habitant, inventer le papier-monnaie et passer au charbon fossile : ce n'est pas le portrait d'une société qui manque d'idées.
+Seconde limite : la Chine du XXIe siècle. Le modèle polanyien oppose schématiquement sociétés encastrées (pré-industrielles) et marché autorégulateur (industriel). Or la Chine de 2026 est un hybride que Polanyi n'avait pas modélisé : un État-parti qui maintient la terre, le crédit et les grandes orientations stratégiques **politiquement encastrés**, tout en laissant une concurrence féroce entre entreprises privées et provinciales détruire les marges jusqu'à la faillite.
 
-## Le complexe du nord, et sa fin
+## Ce que les Song avaient déjà — et ce qui l'a brisé
 
-Un détail change tout, et il confirme le modèle. Au XIe siècle, le charbon chinois **était** proche de la consommation. Les mines et les fourneaux du Hebei et du Henan alimentaient Kaifeng, la capitale des Song du Nord, une des plus grandes villes du monde. En 1078, la Chine avait ce que l'Angleterre aura en 1750 : du combustible fossile à côté d'un grand marché.
+Les chiffres établis par l'historien Robert Hartwell dès 1962 et affinés par Donald B. Wagner en 2003 donnent la mesure exacte du complexe sidérurgique des Song du Nord (960–1127).
 
-Ce complexe n'a pas survécu. Hartwell attribuait son déclin aux invasions (les Jurchen prennent Kaifeng en 1127, les Mongols suivent), aux crues catastrophiques du fleuve Jaune et au déplacement de la population et de l'activité vers le sud, loin du charbon. La géographie économique a glissé, et le couple charbon-marché s'est défait.
+| Indicateur | Chine des Song du Nord (vers 1078–1100) | Angleterre et pays de Galles (vers 1700) |
+|---|---|---|
+| Population | > 100 millions d'habitants | ~5,5 millions d'habitants |
+| Production de fonte | ~115 000 tonnes métriques/an (125 000 tonnes anglaises) | ~25 000 à 30 000 tonnes métriques/an |
+| Combustible sidérurgique | Charbon minéral / coke (nord : Hebei, Henan) | Charbon de bois (passage au coke en 1709 à Coalbrookdale) |
+| Monnaie et crédit | Monnaie de papier d'État (Sichuan, 1024) ; ~6 Md pièces de cuivre/an | Banque d'Angleterre fondée en 1694 |
 
-C'est là que commence l'explication de la suite.
+Le complexe métallurgique des Song n'est pas une curiosité de laboratoire. Il fournit des socs de charrue, des armes, des câbles de ponts suspendus, des chaudières pour l'évaporation du sel. Et il naît déjà d'une tension écologique : autour de Kaifeng, la capitale impériale, la déforestation rend le charbon de bois trop cher. Les maîtres de forges basculent sur le charbon minéral.
 
-## La thèse la plus solide est géologique
+Faisons un calcul personnel simple pour mesurer ce que représente ce geste en surface vivante. Dans la sidérurgie pré-industrielle au charbon de bois, produire une tonne de fonte demande environ 4 à 5 tonnes de charbon de bois, qui exigent elles-mêmes autour de 25 à 30 tonnes de bois sec. Une forêt tempérée exploitée en taillis durable produit environ 4 à 5 tonnes de bois sec par hectare et par an. Produire une tonne de fonte au charbon de bois mobilise donc en régime permanent environ **6 hectares de forêt**.
 
-L'explication de référence est celle de Kenneth Pomeranz dans *Une grande divergence* (2000, traduit en 2010), et elle a le mérite d'être matérielle plutôt que culturelle.
+Pour les **115 000 tonnes métriques** de fonte produites par la Chine des Song en 1078 :
+$$115,000 	imes 6 = 690,000 	ext{ hectares de forêt}$$
+Soit **6 900 km²** — presque l'équivalent d'un département français entier consacré uniquement à alimenter les hauts fourneaux, sans compter le chauffage domestique d'une capitale d'un million d'habitants. Passer au charbon minéral en 1078, c'était déjà sortir de la contrainte photosynthétique locale.
 
-Son point de départ dérange les récits de supériorité européenne : vers 1750, **le delta du Yangzi et l'Angleterre présentent des niveaux de développement comparables**, et font face à des pressions analogues sur la terre et le bois. La divergence n'est pas un long processus qui remonterait au Moyen Âge. C'est un décrochage tardif et rapide.
+Alors pourquoi ça s'arrête ? Deux mécanismes se cumulent.
 
-Les naturalistes de l'âge classique, rappelle Daniel Boorstin dans *Les Découvreurs*, tenaient au vieil axiome *natura non facit saltus*, « la nature ne procède pas par bonds ». L'histoire économique, elle, en fait : deux régions à égalité en 1750, et un siècle plus tard un écart que le monde n'avait jamais connu.
+D'abord, un choc militaire et géographique brutal. En **1126–1127**, les Jurchens de la dynastie Jin envahissent le nord de la Chine, prennent Kaifeng et coupent l'empire en deux. La cour Song se replie au sud, à Hangzhou, dans le delta du Yangtsé. Le centre économique, commercial et démographique de la Chine bascule au sud — loin des bassins houillers du nord. Un siècle plus tard, les conquêtes mongoles ravagent à nouveau les provinces sidérurgiques du nord.
 
-Christophe Bonneuil et Jean-Baptiste Fressoz résument les deux « contingences » de Pomeranz dans *L'Événement anthropocène* :
+Ensuite, la structure même de l'encastrement impérial. Dans la Chine des Song puis des Ming et des Qing, la paysannerie reste majoritairement tenancière de petites parcelles familiales, le travail n'est pas massivement exproprié par des *enclosures*, et le surplus agricole est orienté vers la stabilité démographique et fiscale de l'empire, pas vers la substitution capital-travail. La main-d'œuvre reste abondante et bon marché ; le charbon du nord est loin des ateliers du sud.
 
-- **le charbon et sa position.** Les mines anglaises sont faciles à exploiter et proches des centres de consommation ; les grands gisements chinois sont à plus de 1 500 km de Shanghai ;
-- **les « hectares fantômes ».** L'empire fournit à l'Angleterre ce que son sol ne peut pas lui donner.
+## Table d'équivalence : encastrement et hectares fantômes
 
-### Une méthode : tout convertir en hectares
+C'est ici que la méthode change l'éclairage. Dans *L'Événement Anthropocène* (2016), Christophe Bonneuil et Jean-Baptiste Fressoz reprennent les calculs de Kenneth Pomeranz (*Une grande divergence*, 2000) et la notion d'« hectares fantômes » introduite par le biologiste suédois Georg Borgström dans les années 1960 : la surface bioproductive étrangère ou souterraine qu'un pays capture sans la cultiver sur son propre sol.
 
-Voici la méthode que j'ajoute dans cet article, celle de Pomeranz lui-même : **convertir les flux de matière et d'énergie en surface de terre qu'il aurait fallu pour les produire.** Les chiffres viennent de Bonneuil et Fressoz.
+En croisant **encastrement polanyien** et **hectares fantômes**, on voit pourquoi trois époques produisent trois trajectoires opposées.
 
-| Ce que l'Angleterre consomme | Équivalent en terre |
-|---|---|
-| Charbon, 1820 | plus de 8 millions d'hectares de forêt bien gérée, soit plus de dix fois la forêt britannique |
-| Sucre antillais, 1830 | 600 000 hectares de bonnes terres à céréales |
-| Coton américain, 1830 | 9,3 millions d'hectares de pâturages à moutons |
-| Bois d'Amérique et de la Baltique, 1830 | plus de 400 000 hectares de forêt |
+| Régime | Chine des Song (1078) | Grande-Bretagne (1750–1830) | Chine contemporaine (2025–2026) |
+|---|---|---|---|
+| **Rapport à la terre et au travail** | Encastré : petite paysannerie familiale, pas d'*enclosures* | Désencastré : *enclosures*, prolétariat urbain, marché du travail | Hybride : foncier et crédit pilotés par l'État, concurrence privée féroce |
+| **Source d'hectares fantômes** | Charbon local du Nord (coupé en 1127 par l'invasion Jin) | Charbon britannique + coton/sucre/bois des colonies américaines (~10 à 12 M ha vers 1830) | Chaînes d'approvisionnement mondiales + électrification massive + charbon domestique |
+| **Goulot qui force l'innovation** | Déforestation autour de Kaifeng (résolue localement, puis brisée) | Salaires urbains élevés + mines inondées → machine à vapeur + mécanisation | Sécurité énergétique, montée en gamme industrielle, économies d'échelle |
+| **Résultat systémique** | Percée technique sans bascule industrielle durable | Révolution industrielle auto-entretenue | Domination manufacturière mondiale (solaire, batteries, VE, brevets) |
 
-Sucre, coton et bois font **plus de 10 millions d'hectares fantômes**, soit les deux tiers de la surface agricole de l'Angleterre et du pays de Galles réunis. Le calcul inverse donne cette surface agricole : environ 15 millions d'hectares. Ajoute les 8 millions d'hectares de forêt que remplace le charbon, et tu obtiens **plus de 18 millions d'hectares, davantage que toutes les terres cultivées du pays.**
+> *« Mater artium necessitas. »*
+> — Proverbe latin (attesté sous forme proche chez Perse, *Satires*, Prologue, 10 : *Magister artis ingenique largitor venter*, « le ventre est maître de l'art et dispensateur du génie »).
 
-Autrement dit, vers 1830, l'économie anglaise tourne sur plus de terre qu'elle n'en possède. La Chine n'a ni colonies comparables, ni charbon près du Yangzi : elle doit tout tirer de son propre sol, en y mettant plus de travail.
+Mais la nécessité ne suffit pas à expliquer la direction prise. Comme le rappelle le proverbe, le ventre pousse à inventer ; encore faut-il que les institutions permettent à l'invention de reconfigurer toute la société.
 
-## Et pourquoi cette thèse est contestée
+## L'objection solide : Paul Mantoux et le signal des prix
 
-Les objections sont sérieuses. Stephen Broadberry et Bishnupriya Gupta, à partir de séries de salaires et de prix, concluent que l'écart entre l'Europe du Nord-Ouest et l'Asie est **plus ancien et plus large** que ne le dit Pomeranz : dès le XVIIe siècle, les salaires réels anglais seraient nettement au-dessus de ceux du Yangzi. La comparaison entre économies aux institutions très différentes pose des problèmes de méthode que personne n'a réglés.
+Une objection sérieuse vient directement de l'histoire économique classique — celle que **Paul Mantoux** documente déjà en 1906 dans *La révolution industrielle au XVIIIe siècle*, et que John Hicks (*The Theory of Wages*, 1932) puis Robert Allen (*The British Industrial Revolution in Global Perspective*, 2009) formalisent autour des prix relatifs.
 
-Autrement dit : la thèse géologique explique bien le moment, moins bien la nature du basculement. C'est le genre de dossier où [aller lire les sources plutôt que les synthèses](/journal/pourquoi-agregateur-actualite-scientifique/) change tout : selon l'auteur qu'on ouvre, la divergence commence en 1750 ou deux siècles plus tôt.
+Mantoux montre de façon très concrète comment la sidérurgie anglaise du XVIIe siècle étouffe littéralement faute de bois : les hauts fourneaux doivent s'isoler dans les zones boisées du sud de l'Angleterre, puis fermer les uns après les autres à mesure que les forêts reculent et que le Parlement interdit de couper le chêne réservé à la Royal Navy. Quand Abraham Darby — quaker, fils de fermier, ancien constructeur de moulins, mort en 1717 — met au point la fonte au coke à Coalbrookdale, il ne répond pas à un grand dessein institutionnel : il répond à un prix relatif devenu insupportable.
 
-## L'hypothèse la plus économe : il manquait une pénurie
+Dans la formalisation d'Allen, l'Angleterre du XVIIIe siècle combine deux prix extrêmes : des **salaires élevés** (les plus hauts d'Eurasie) et une **énergie bon marché** (le charbon près des villes). Une machine à vapeur primitive, affreusement gourmande en charbon, n'est rentable nulle part ailleurs qu'à l'entrée d'une mine anglaise. En Chine ou en Inde, où la main-d'œuvre est peu coûteuse et le charbon loin des centres textiles, la même machine fait perdre de l'argent.
 
-On cherche ce que la Chine n'avait pas : une science, une bourgeoisie, un État concurrentiel, un capitalisme. Mais les Song avaient le charbon, peut-être le coke, la sidérurgie de masse, le crédit, le papier-monnaie et un marché intérieur de cent millions de personnes. **La liste des ingrédients manquants se vide à mesure qu'on la vérifie.**
+Cette objection mord sur Polanyi. Elle a raison sur un point décisif : on ne peut pas expliquer la machine à vapeur par les seules *enclosures* sans regarder les prix relatifs du travail et du charbon. Mais elle ne suffit pas à elle seule. Car d'où viennent ces prix relatifs ? Les salaires anglais élevés et le marché urbain dépendent du commerce atlantique, des compagnies à charte, de la puissance navale et du désencastrement progressif des campagnes. Les prix ne flottent pas dans le vide : ils sont le symptôme chiffré d'une architecture institutionnelle et géopolitique.
 
-Ce qui manquait est de l'autre côté : **une contrainte de prix.** Une révolution industrielle n'est pas une accumulation d'inventions, c'est une substitution : on remplace du travail humain par de l'énergie fossile, parce que le travail est devenu cher et l'énergie bon marché.
+## Le rattrapage de 2026 : par où la Chine passe vraiment
 
-Virgile l'avait dit dans les *Géorgiques* (I, 145-146) : *labor omnia vicit / improbus et duris urgens in rebus egestas*, « tous les obstacles furent vaincus par un travail acharné et par le besoin pressant en de dures circonstances », dans la traduction que donne Jérémie Pinguet. C'est le besoin, *egestas*, qui pousse ; sans lui, le travail suffit.
+Si l'on regarde la Chine de fin 2026 avec ces deux lentilles réunies — encastrement politique et économies d'échelle —, on comprend immédiatement pourquoi les discours occidentaux qui réduisent encore l'industrie chinoise à « la copie bon marché » ont vingt ans de retard.
 
-La Chine de la fin de l'empire réunit l'inverse du couple anglais : une main-d'œuvre nombreuse, donc peu chère, et une énergie fossile éloignée, donc chère. **La machine à vapeur y est un mauvais investissement, non parce qu'on est incapable de la concevoir, mais parce qu'elle ne rembourse pas.** La rationalité locale conduit à intensifier le travail plutôt qu'à le remplacer. Mark Elvin, dans *The Pattern of the Chinese Past* (1973), a appelé cela le **piège de l'équilibre de haut niveau** : un système très performant, très optimisé, et sans aucune raison de changer.
+Les chiffres primaires publiés à l'automne 2026 sont sans ambiguïté.
 
-C'est le même type de raisonnement que pour [le jour du dépassement](/journal/jour-du-depassement-mix-electrique/) : le facteur qu'on cherche dans les intentions se trouve presque toujours dans la géographie et les prix relatifs.
+1. **Les brevets (OMPI, novembre 2026).** Dans son rapport *World Intellectual Property Indicators 2026* publié le 18 novembre 2026, l'Organisation mondiale de la propriété intellectuelle recense un record de **3,9 millions** de demandes de brevets déposées dans le monde en 2025 (+6 % sur un an). À eux seuls, les résidents chinois en ont déposé **1,9 million** — contre 489 766 pour les États-Unis, 466 301 pour le Japon, 319 210 pour la Corée du Sud et 132 714 pour l'Allemagne. Faisons le ratio exact :
+$$rac{1{,}9}{3{,}9} approx 48{,}7,%$$
+Près d'une demande de brevet sur deux dans le monde provient de Chine. Certes, un brevet chinois domestique n'a pas toujours la même valeur commerciale moyenne qu'un brevet triadique, et les subventions locales gonflent le volume ; mais même sur les demandes internationales PCT — coûteuses et filtrées —, Huawei domine le classement mondial sans interruption depuis près d'une décennie.
 
-## Le rattrapage, et par où il est réellement passé
+2. **Le solaire photovoltaïque (AIE, novembre 2026).** Le rapport *Renewables 2026* de l'Agence internationale de l'énergie, relayé en novembre 2026, montre un paradoxe qui illustre parfaitement l'hybride polanyien chinois : **plus de 90 % des grands fabricants chinois de panneaux solaires affichent des pertes nettes** (pertes cumulées passées d'environ 4,4 milliards de dollars en 2024 à près de 5,5 milliards en 2025, avec plus de 70 faillites ou liquidations depuis 2024), et pourtant l'AIE conclut que les chaînes d'approvisionnement solaires — en particulier le polysilicium et les *wafers* — resteront massivement concentrées en Chine au moins jusqu'en **2031**.
 
-Voici où en est la Chine, en chiffres vérifiables.
+C'est exactement l'inverse d'un marché autorégulateur classique. Un marché pur selon les manuels aurait stoppé l'investissement dès la chute des marges. Le système chinois, lui, encastre la stratégie industrielle dans le crédit public et la concurrence entre provinces : on sur-investit, on tolère une purge brutale de dizaines d'acteurs, on écrase les coûts mondiaux de 80 %, et quand la poussière retombe, les survivants tiennent l'infrastructure énergétique de la planète.
 
-**Les brevets.** Selon l'Organisation mondiale de la propriété intellectuelle, le monde a déposé un record de **3,7 millions de demandes de brevet en 2024**. L'office chinois en a reçu **1,8 million**, plus de trois fois celui des États-Unis, soit près de la moitié du total mondial. Les déposants américains en comptent 501 831.
+C'est aussi ce que rappelaient déjà, chacun sur leur terrain, les entretiens d'énergie et de réindustrialisation sur [la transition électrique française](/journal/france-2036-beaucoup-d-electricite-encore-trop-de-petrole/) ou sur [la coordination globale des chaînes de valeur](/journal/personne-n-est-en-charge-du-total/) : la bataille industrielle ne se joue plus sur l'invention isolée, mais sur la capacité à industrialiser vite, à grande échelle et sans rupture de financement.
 
-**L'industrie de l'énergie.** D'après les données de l'Agence internationale de l'énergie pour 2024, reprises par REN21, la Chine assure environ **80 % de la fabrication mondiale de modules solaires** (et 95 % des plaquettes de silicium), **80 % des batteries**, **64 % des éoliennes**, **62 % des électrolyseurs** et **52 % des pompes à chaleur**.
+## Trois échelles, une seule leçon
 
-Mets ça en perspective avec le monopole énergétique le plus commenté de l'histoire récente. En 2025, l'OPEP produisait environ **35 à 37 % du pétrole brut mondial** selon les sources, et elle ne compte plus que onze membres depuis le départ des Émirats arabes unis le 1er mai 2026. **Sur le solaire et les batteries, la part d'un seul pays est plus de deux fois celle de tout le cartel pétrolier.**
+Regardons le même mécanisme à trois étages.
 
-## Trois échelles, une seule compétence
+- **Échelle de l'atelier et du métier.** En 1078 dans le Hebei comme en 1709 à Coalbrookdale, l'innovation technique existe dès que le coût d'un intrant physique (le bois) devient bloquant. L'ingéniosité locale est presque uniformément répartie dans l'histoire humaine.
+- **Échelle nationale et institutionnelle.** Ce qui décide si une percée locale transforme l'économie entière, c'est le couplage entre énergie, travail, crédit et État. La Chine des Song a été coupée de son bassin houiller par une frontière militaire ; la Chine de 2026 compense sa dépendance aux hydrocarbures importés en verrouillant l'électrification (solaire, batteries, réseaux) par la planification du crédit.
+- **Échelle géopolitique et planétaire.** Une transition énergétique ne se décrète pas par des objectifs d'affichage : elle se gagne par la maîtrise des usines de transformation et des matériaux. Tant que l'Europe raisonne uniquement en normes d'importation sans reconstruire sa base productive — comme on le voit aussi sur [les délais longs de la recherche et de l'industrie](/journal/20-a-30-ans/) —, elle achète ses outils de décarbonation à celui qui a accepté de perdre cinq milliards par an pour tenir le monopole de la chaîne.
 
-Pose les trois échelles côte à côte.
-
-- **Un fourneau.** Dans le Hebei du XIe siècle, des fourneaux bâtis à flanc de colline, dont l'un tient encore debout près de Handan, passent au combustible fossile.
-- **Un empire.** Les Song frappent six milliards de pièces par an et produisent du fer en quantités comparables, selon Hartwell, à celles de l'Angleterre de la fin du XVIIIe siècle.
-- **Le monde.** La Chine de 2024 fabrique quatre panneaux solaires sur cinq.
-
-On raconte le rattrapage chinois comme une histoire d'innovation. Les données racontent d'abord **une domination de la fabrication.** Le photovoltaïque, la batterie lithium-ion, l'éolienne et l'électrolyseur n'ont pas été inventés en Chine. Ils y sont produits, à une échelle et à un coût que personne d'autre n'atteint.
-
-C'est la compétence des Song : produire en masse, standardiser, faire baisser les coûts unitaires. **L'avantage historique de la Chine est le passage à l'échelle, et c'est précisément celui qu'elle exerce aujourd'hui.**
-
-La différence avec le XIe siècle tient en une ligne, et c'est celle de la contrainte. Après 1978, le pays choisit de s'insérer dans une économie mondiale où le travail chinois était bon marché **par rapport aux autres**. La comparaison ne se fait plus entre le travail et la machine à l'intérieur d'un empire fermé, mais entre le travail chinois et le travail étranger. Investir dans l'usine redevient rentable, et le mécanisme se remet en marche là où il s'était arrêté.
+> *« Felix qui potuit rerum cognoscere causas. »*
+> — Virgile, *Géorgiques*, II, 490 (« Heureux celui qui a pu connaître les causes des choses »).
 
 ## À quoi ressemblerait la réussite
 
-Le modèle ne sert pas qu'à expliquer le passé : il dit à quoi ressemblerait le déploiement d'une technologie disponible qui ne se déploie pas. Prends la pompe à chaleur en Europe. Elle existe, elle est efficace, et son adoption dépend moins de la conviction des ménages que du **rapport entre le prix de l'électricité et celui du gaz**.
+Si l'Europe voulait tirer une leçon utile de 1078 et de 2026, au lieu de balancer entre mépris culturel et panique protectionniste, la réussite ressemblerait à quatre décisions vérifiables :
 
-La réussite, au sens du modèle, ne serait pas une campagne de sensibilisation. Ce serait un rapport de prix qui rende le remplacement rentable sans subvention : le jour où changer de chaudière rembourse son coût aussi vite qu'une machine de Newcomen dans une mine de charbon anglaise, le reste suit. Les Song montrent l'autre face : toutes les techniques disponibles, et aucune raison de les généraliser.
+1. **Cesser de confondre recherche amont et capacité industrielle.** Financer un brevet sans financer l'usine pilote et la première série commerciale, c'est fabriquer le coke de 1078 sans le réseau qui le diffuse.
+2. **Sécuriser des contrats d'achat longs (offtake) sur les filières stratégiques** (cellules, batteries, électronique de puissance, aciers bas carbone), pour que le signal de prix couvre l'horizon d'amortissement réel d'une usine (10 à 15 ans), au lieu de laisser la volatilité trimestrielle tuer les projets européens.
+3. **Intégrer l'empreinte foncière et carbone dans le coût d'accès au marché européen**, via un mécanisme aux frontières étendu aux produits manufacturés finis, afin que le désencastrement social ou écologique ailleurs ne serve pas de subvention déguisée.
+4. **Accepter une sélectivité assumée :** ne pas prétendre tout relocaliser, mais tenir trois ou quatre maillons critiques où la perte de compétence serait irréversible.
 
-## Points faibles : quatre réserves
+## Ce qui peut faire dérailler l'analyse
 
-**Le titre promet plus que les sources.** Le charbon minéral dans les fourneaux du XIe siècle est établi ; le coke est probable, pas démontré, et l'année 1078 est celle du chiffre de Hartwell, pas celle d'un premier coke daté.
+Quatre réserves méritent d'être posées clairement.
 
-**« Il manquait une contrainte » est élégant et difficile à vérifier.** C'est une reconstruction après coup : elle explique ce qui s'est passé sans permettre de prédire grand-chose. Toute explication de la grande divergence souffre du même défaut, y compris celle de Pomeranz ; c'est une raison de la présenter comme une hypothèse, la plus économe, pas comme un résultat.
-
-**Je saute des siècles.** Entre les Song et 1978, il y a l'invasion mongole, le repli Ming, les guerres de l'opium, les traités inégaux, la République, la guerre civile, le Grand Bond en avant et la Révolution culturelle. Ces épisodes pèsent lourd dans la trajectoire, et un article qui va de 1078 à aujourd'hui les traite comme un intervalle vide. Ils ne le sont pas.
-
-**Et « fabriquer plutôt qu'inventer » vieillit peut-être mal.** La lecture tient sur les technologies bas carbone. Elle tient moins sur les modèles d'IA ouverts, où plusieurs équipes chinoises publient des travaux originaux, ni sur les brevets, dont le nombre dit la quantité et pas la qualité. Décrire la Chine comme un atelier qui exécute est un raccourci confortable pour un lecteur occidental.
-
-## Le vrai arbitrage
-
-La question de départ contient une hypothèse qu'il faut retirer : celle qu'une société qui invente devrait mécaniquement industrialiser.
-
-Les Song montrent le contraire. On peut avoir le charbon, sans doute le coke, l'acier, le crédit, l'imprimerie et cent millions d'habitants, et ne pas basculer, parce que **basculer n'est pas rentable quand la main-d'œuvre est abondante et l'énergie lointaine.** Ce n'est pas un échec, c'est un calcul juste dans les conditions de l'époque.
-
-Et le corollaire vaut pour nous. **Quand une technologie disponible ne se déploie pas, la bonne réponse n'est presque jamais l'ignorance ni la résistance culturelle. C'est le prix relatif de ce qu'elle remplace.**
-
-Cherche la contrainte avant de chercher le génie. En 1078 comme aujourd'hui, c'est elle qui décide.
-
-Et si tu veux une raison de te méfier de ta première réaction devant ce dossier, admiration ou inquiétude, elle est [chez Spinoza](/journal/spinoza-a-l-epreuve-de-l-ia/) : l'espoir et la crainte devant la Chine sont le même affect, né de la même image incertaine du futur. Les chiffres, eux, se vérifient.
+- **Les données médiévales restent des estimations.** Le chiffre de 125 000 tonnes anglaises de Robert Hartwell (1962) pour 1078 repose sur des registres fiscaux impériaux incomplets ; plusieurs historiens l'ont revu à la baisse ou nuancé, même si l'ordre de grandeur — un pic sidérurgique sans équivalent en Europe avant le XVIIIe siècle — reste solide.
+- **L'invention du coke pur sous les Song reste débattue.** Les textes attestent sans doute possible l'usage massif du charbon minéral en métallurgie au XIe siècle ; l'usage généralisé du coke proprement dit (charbon pyrolisé) est probable mais moins directement documenté que chez Darby en 1709.
+- **Le volume de brevets chinois surestime l'innovation de rupture.** Les 1,9 million de demandes recensées par l'OMPI incluent une part importante de dépôts incrémentaux encouragés par des primes administratives.
+- **La surcapacité chinoise a un coût macroéconomique interne.** Les pertes de 5,5 milliards de dollars dans le solaire en 2025, la crise immobilière et le vieillissement démographique rapide pèsent sur les finances locales chinoises : un modèle qui encastre le crédit dans les collectivités locales peut aussi s'étouffer sous sa propre dette.
 
 ## Trois tests pour plus tard
 
 Je note trois prévisions, à relire fin 2027 :
 
-1. **Dans son rapport publié fin 2027 sur l'année 2026, l'OMPI attribue à l'office chinois au moins 45 % des demandes de brevet mondiales : 85 %.**
-2. **Les données de l'AIE publiées en 2027 donnent encore à la Chine au moins 75 % de la fabrication mondiale de modules solaires : 85 %.** Les usines annoncées en Inde, aux États-Unis et en Europe ne changent pas un ordre de grandeur en deux ans.
-3. **Huawei reste le premier déposant mondial de demandes internationales de brevet (PCT) pour l'année 2026 : 80 %.** Il l'est sans interruption depuis 2017.
+1. Dans son rapport publié fin 2027 sur l'année 2026, l'OMPI attribue à l'office chinois au moins 45 % des demandes de brevet mondiales : **85 %**.
+2. Les données de l'AIE publiées en 2027 donnent encore à la Chine au moins 75 % de la fabrication mondiale de modules solaires : **85 %**. Les usines annoncées en Inde, aux États-Unis et en Europe ne changent pas un ordre de grandeur en deux ans.
+3. Huawei reste le premier déposant mondial de demandes internationales de brevet (PCT) pour l'année 2026 : **80 %**. Il l'est sans interruption depuis 2017.
 
----
+## Sources
 
-**Sources**
+### Bibliothèque
+- Karl Polanyi, *La Grande Transformation* (*The Great Transformation*, 1944, trad. fr.), chap. 6 (« Le marché autorégulateur et les marchandises fictives : travail, terre et monnaie ») et analyse des *enclosures*.
+- Paul Mantoux, *La révolution industrielle au XVIIIe siècle* (1906), livre II, chap. III (« Le fer et la houille », Abraham Darby et la pénurie de charbon de bois).
+- Christophe Bonneuil et Jean-Baptiste Fressoz, *L'Événement Anthropocène. La Terre, l'histoire et nous* (2016), sur Kenneth Pomeranz et les « hectares fantômes » de Georg Borgström.
 
-- Robert Hartwell, « A Revolution in the Chinese Iron and Coal Industries during the Northern Sung, 960-1126 A.D. », *Journal of Asian Studies*, 1962 : [cambridge.org](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/revolution-in-the-chinese-iron-and-coal-industries-during-the-northern-sung-9601126-ad/C4ED428E19B0A04C7225BB57822C89DF)
-- Donald B. Wagner, « Chinese blast furnaces from the 10th to the 14th century », *Historical Metallurgy*, 2003 : [hmsjournal.org](https://www.hmsjournal.org/index.php/home/article/view/259) ; Columbia University, *Asia for Educators*, « The Song Dynasty in China » : [afe.easia.columbia.edu](https://afe.easia.columbia.edu/songdynasty-module/econ-rev-iron-steel.html)
-- John Hicks, *The Theory of Wages* (1932) ; Robert C. Allen, *The British Industrial Revolution in Global Perspective* (2009) ; Joel Mokyr, *The Enlightened Economy* (2009) ; Mark Elvin, *The Pattern of the Chinese Past* (1973).
-- Kenneth Pomeranz, *Une grande divergence* (2000, trad. 2010), résumé et chiffré dans Christophe Bonneuil et Jean-Baptiste Fressoz, *L'Événement anthropocène* (2016).
-- Stephen Broadberry et Bishnupriya Gupta, « The early modern great divergence: wages, prices and economic development in Europe and Asia, 1500-1800 », *Economic History Review*, 2006.
-- Daniel Boorstin, *Les Découvreurs* (*natura non facit saltus*) ; Virgile, *Géorgiques*, I, 145-146, dans Jérémie Pinguet, *L'Indispensable sur le travail*.
-- OMPI, *World Intellectual Property Indicators 2025* : [wipo.int](https://www.wipo.int/web-publications/world-intellectual-property-indicators-2025-highlights/en/patents-highlights.html) ; *IP Facts and Figures 2025* : [wipo.int](https://www.wipo.int/web-publications/ip-facts-and-figures-2025/zh/patents-and-utility-models.html)
-- AIE et REN21, parts de la Chine dans la fabrication des technologies énergétiques, 2024 : [ren21.net](https://www.ren21.net/rbe/2026_China_Figure3) ; [iea.org](https://www.iea.org/reports/advancing-clean-technology-manufacturing/executive-summary)
-- OPEP, *Annual Statistical Bulletin 2026* : [opec.org](https://www.opec.org/pr-detail/1784601-29-april-2026.html) ; EIA, part de l'OPEP sans les Émirats : [eia.gov](https://www.eia.gov/todayinenergy/detail.php?id=67804)
-- Recherche personnelle du 4 décembre 2026 dans ma bibliothèque (environ 1 900 livres en texte).
+### Transcriptions et entretiens (dates de mise en ligne)
+- Jean-Marc Jancovici, *Anticipating energy collapse*, Thinkerview, mise en ligne le 14 décembre 2017.
+- Philippe Bihouix, *Le mensonge de la croissance verte*, Thinkerview, mise en ligne le 11 janvier 2018.
+
+### Sources primaires et travaux de référence
+- Robert Hartwell, « A Revolution in the Chinese Iron and Coal Industries during the Northern Sung, 960–1126 A.D. », *Journal of Asian Studies*, 1962.
+- Donald B. Wagner, « Chinese blast furnaces from the 10th to the 14th century », *Historical Metallurgy*, 2003.
+- John Hicks, *The Theory of Wages* (1932) ; Robert C. Allen, *The British Industrial Revolution in Global Perspective* (2009) ; Kenneth Pomeranz, *Une grande divergence* (2000).
+- OMPI (WIPO), *World Intellectual Property Indicators 2026* (communiqué PR/2026/962), 18 novembre 2026 : [wipo.int](https://www.wipo.int/pressroom/en/articles/2026/article_0017.html).
+- Agence internationale de l'énergie (AIE / IEA), *Renewables 2026* (chaînes d'approvisionnement PV, pertes et concentration chinoise jusqu'en 2031), novembre 2026, relayé par *pv magazine* (11 novembre 2026) : [pv-magazine.com](https://www.pv-magazine.com/2026/11/11/over-90-of-chinas-solar-supply-chain-is-reporting-losses-says-iea/).
+- Lucain, *Pharsale*, II, 383 ; Perse, *Satires*, Prologue, 10 ; Virgile, *Géorgiques*, II, 490.

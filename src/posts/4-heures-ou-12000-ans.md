@@ -2,185 +2,124 @@
 title: "Ton mot de passe : 4 heures ou 12 000 ans, et tu n'y es pour rien"
 date: 2026-09-01
 category: SÉCURITÉ
-excerpt: "Un mot de passe aléatoire de huit caractères tombe en un peu plus de 4 heures s'il est stocké en MD5, et tient 12 000 ans s'il est stocké en bcrypt. Même mot de passe, même carte graphique, facteur 25 millions. La variable qui décide n'est pas la tienne. Et de toute façon, ce n'est pas comme ça qu'on perd ses comptes."
+excerpt: "Un mot de passe aléatoire de huit caractères tombe en 4,6 heures en MD5 et tient plus de 12 000 ans en bcrypt sur la même carte graphique : facteur 23 millions. Ce qui décide de ta sécurité n'est pas le nombre de majuscules que tu tapes, mais l'architecture côté serveur que tu ne peux pas voir."
 ---
 
-Prends un mot de passe aléatoire de **huit caractères**, tiré des 95 symboles imprimables du clavier : majuscules, minuscules, chiffres, ponctuation. Le genre que les sites réclament.
+On te raconte une histoire confortable depuis vingt ans : si ton compte est piraté, c'est que ton mot de passe était trop faible. Ajoute une majuscule, un chiffre, un point d'exclamation, change-le tous les quatre-vingt-dix jours, et tu seras en sécurité.
 
-Une seule carte graphique grand public, une RTX 5090, calcule [environ 220 milliards de hachages MD5 par seconde](https://specopssoft.com/blog/gpu-password-cracking-nvidia-amd/) avec l'outil hashcat. L'espace de recherche fait 95⁸, soit 6,6 × 10¹⁵ possibilités, et on tombe en moyenne sur la bonne à mi-chemin.
+C'est faux, et les mathématiques du matériel de 2026 le montrent en trois lignes.
 
-**Si le site a stocké ton mot de passe en MD5 : 4 heures et 12 minutes.**
+Prends un mot de passe parfaitement aléatoire de **huit caractères** tirés parmi les 95 symboles imprimables d'un clavier (minuscules, majuscules, chiffres, ponctuation). Il existe $95^8 \approx 6,63 \times 10^{15}$ combinaisons possibles. En moyenne, un attaquant qui teste toutes les combinaisons par force brute tombe dessus à la moitié de l'espace, soit $3,32 \times 10^{15}$ essais.
 
-La même carte, contre du **bcrypt** à facteur de coût 10, tourne à environ **8 700 hachages par seconde**. C'est le chiffre que donne [Hive Systems pour son tableau 2026](https://www.hivesystems.com/password) (138 675 hachages par seconde pour seize RTX 5090), et il concorde avec le banc d'essai de hashcat, mesuré à coût 5, divisé par 32.
+Maintenant, regarde ce qui se passe quand la base de données du site fuit et que l'attaquant lance le calcul hors ligne sur une seule carte graphique grand public haut de gamme (une **RTX 5090**) :
 
-**Si le site a stocké le même mot de passe en bcrypt : 12 000 ans.**
+- Si le site a stocké ton mot de passe avec une fonction de hachage rapide et obsolète comme **MD5** (~200 milliards de hachages par seconde sur une RTX 5090), le calcul prend **4,6 heures**. Sur un parc loué de 16 cartes, il tombe en **17 minutes**.
+- Si le site a stocké *exactement le même mot de passe* avec une fonction lente conçue pour résister à la force brute comme **bcrypt à coût 10** — mesuré par **Hive Systems** dans son tableau 2026 à **138 675 hachages par seconde** sur un parc cloud de 16× RTX 5090 (soit ~8 667 hachages/s par carte) — une seule RTX 5090 met **environ 12 100 ans** en moyenne. Même le parc de 16 cartes met **758 ans** en moyenne (plus de 1 500 ans pour tout parcourir).
 
-Même chaîne de caractères, même matériel : **un facteur 25 millions.**
+Même mot de passe. Même carte graphique. Facteur **23 millions** (entre 23 et 25 millions selon le pilote et la variante de MD5).
 
-Ce facteur ne dépend pas de toi. Il dépend d'une ligne de code écrite par un développeur dont tu ne connaîtras jamais le nom, dans une entreprise dont tu n'apprendras la fuite que le jour où elle fuira. Juvénal posait déjà la question dans ses *Satires* (VI, 347-348) : ***quis custodiet ipsos custodes ?*** « Qui gardera les gardiens ? » John Clippinger, dans *From Bitcoin to Burning Man and Beyond* (2014), la rattache précisément aux identifiants : celui qui inscrit contrôle, et celui qui garde tes accès en détient le pouvoir sans que personne vérifie comment il les garde.
+Et au moment où tu crées ton compte, **tu n'as aucun moyen de savoir** si le site derrière le formulaire utilise MD5, SHA-256 sans sel, bcrypt coût 10 ou Argon2id.
 
-C'est le premier problème des tableaux « combien de temps pour craquer ton mot de passe ». Le second est pire : **ils calculent une chose qui ne t'arrivera presque jamais.**
+## Le modèle : caractéristique de travail et équivocation (Claude Shannon)
 
-## Ce que le tableau mesure
+Pour sortir des slogans d'hygiène numérique, j'emprunte le modèle fondateur de **Claude Shannon** dans *Communication Theory of Secrecy Systems* (1949).
 
-Voici les ordres de grandeur, pour une seule RTX 5090 :
+Shannon distingue deux grandeurs que tout le monde confond :
 
-| Mot de passe aléatoire (95 symboles) | Stocké en MD5 | Stocké en bcrypt (coût 10) |
-|---|---|---|
-| 8 caractères | **4 h 12** | 12 000 ans |
-| 12 caractères | 39 000 ans | 9,9 × 10¹¹ ans |
-| 16 caractères | 3,2 × 10¹² ans | 8 × 10¹⁹ ans |
+1. La **sécurité théorique**, mesurée par l'**équivocation** (*equivocation*) : à quel point l'adversaire reste incertain du secret s'il dispose d'un temps de calcul illimité. C'est ici que joue l'entropie de ton mot de passe ($95^8$, $95^{12}$, etc.).
+2. La **sécurité pratique**, mesurée par la **caractéristique de travail** (*work characteristic*, ou *work factor*, notée $W(N)$) : la quantité réelle de travail — heures de calcul, électricité, coût matériel — que l'adversaire doit dépenser pour retrouver la clé.
 
-Lis une colonne : passer de 8 à 12 caractères multiplie le travail par **81 millions**. C'est l'argument honnête du genre.
+La leçon de Shannon est implacable : **l'entropie que tu fournis ne vaut rien sans le *work factor* que le système impose à l'attaquant**. Un mot de passe de huit caractères a exactement la même équivocation dans les deux cas ; c'est le *work factor* du serveur — invisible pour toi — qui transforme 4,6 heures en 12 100 ans.
 
-Lis une ligne : sur huit caractères, le choix de stockage du site vaut **25 millions**. Ta longueur et le choix du serveur pèsent le même ordre de grandeur, sauf que l'un est ton travail et l'autre non.
-
-À leur crédit, les auteurs des tableaux les plus repris annoncent leurs hypothèses : ton mot de passe est déjà entre les mains de l'attaquant sous forme de hachage, l'attaque se fait hors ligne, le mot de passe est réellement aléatoire, et il n'y a pas de second facteur. **Les quatre conditions doivent être réunies** pour que le nombre veuille dire quelque chose. Et il en manque une cinquième, que personne n'écrit : que quelqu'un s'attaque à toi en particulier.
-
-## Le modèle : la zone où la robustesse ne sert à rien
-
-Pour remettre ces chiffres à leur place, j'utilise le modèle de Dinei Florêncio, Cormac Herley et Paul van Oorschot, présenté en 2014 dans [*An Administrator's Guide to Internet Password Research*](https://www.usenix.org/conference/lisa14/conference-program/presentation/florencio) (conférence USENIX LISA).
-
-Il distingue deux attaques :
-
-- **en ligne** : l'attaquant essaie des mots de passe sur la page de connexion. Le site peut limiter les essais. Les auteurs estiment qu'un mot de passe qui résiste à environ **10⁶ essais** (un million) est probablement à l'abri ;
-- **hors ligne** : l'attaquant a volé la base de hachages et calcule chez lui. Sous leurs hypothèses (hachage salé sans itération, un millier de cartes graphiques, une campagne de quatre mois, un million de comptes), il faut résister à environ **10¹⁴ essais**.
-
-Entre les deux, il y a **huit ordres de grandeur** où un mot de passe plus robuste ne change rien : trop fort pour l'attaque en ligne, pas assez pour l'attaque hors ligne. Les auteurs parlent d'une zone où la robustesse « ne compte pas ».
-
-Pourquoi ce modèle ici ? Parce qu'il remplace la question « combien de temps pour craquer **mon** mot de passe » par la vraie : **quel budget d'essais un attaquant consacre-t-il à chaque compte, et est-ce que mon mot de passe le dépasse ?**
+Mais le modèle de Shannon éclaire aussi une seconde faille, encore plus grave : **un attaquant n'attaque jamais un *work factor* élevé s'il peut le contourner**. S'il récupère ton mot de passe en clair dans une fuite ailleurs et le rejoue automatiquement sur mille autres sites (*credential stuffing*), le *work factor* cryptographique tombe à zéro.
 
 ### Où le modèle s'arrête
 
-Il suppose un attaquant qui optimise son rendement sur une masse de comptes. Contre une **attaque ciblée** (un ex-conjoint, un concurrent, quelqu'un qui en veut à toi précisément), le budget par compte n'est plus divisé, et tout change. Il suppose aussi que l'attaque en ligne est limitée par le site, ce qui n'est pas toujours vrai. Enfin, ses seuils datent de 2014 et dépendent du matériel : il faut les recalculer.
+Le cadre de Shannon est mathématique. Il modélise un adversaire rationnel qui casse un chiffrement ou un hachage sur un canal bien défini.
 
-### Une méthode : le budget d'essais par compte
+Il ne modélise pas l'économie des éditeurs de logiciels, ni le droit, ni la psychologie humaine. Il ne dit pas pourquoi des entreprises stockent encore des mots de passe mal protégés en 2026 malgré des normes publiées depuis vingt ans, ni pourquoi les utilisateurs continuent de réutiliser le même mot de passe sur quinze sites. Pour comprendre cela, il faut sortir de la cryptographie et regarder le budget réel des attaquants et des défenseurs.
 
-Le recalcul tient en une division :
+## Une méthode : le budget de calcul d'un attaquant en 2026
 
-**budget par compte = vitesse par carte × nombre de cartes × durée ÷ nombre de comptes attaqués**
+Au lieu de juger un mot de passe à sa « complexité visuelle », on peut classer les attaques réelles selon ce qu'elles coûtent réellement à l'adversaire en 2026.
 
-Reprends les hypothèses des auteurs (mille cartes, quatre mois, un million de comptes) avec une RTX 5090 :
+| Scénario d'attaque | Hypothèse matérielle / méthode (2026) | Temps / coût pour 8 caractères aléatoires | Qui contrôle le paramètre ? |
+|---|---|---|---|
+| **1. Force brute hors ligne (MD5)** | 1× RTX 5090 (~200 GH/s) / 16× RTX 5090 | **4,6 heures** (17 min sur 16 cartes) | **Le serveur** (choix du hachage) |
+| **2. Force brute hors ligne (bcrypt coût 10)** | 1× RTX 5090 (~8 667 H/s) / 16× RTX 5090 (Hive Systems 2026 : 138 675 H/s) | **~12 100 ans** (758 ans sur 16 cartes) | **Le serveur** (choix du hachage) |
+| **3. Attaque en ligne sur formulaire** | Limitation d'essais (*rate limiting*) + MFA | Bloqué après 5 à 100 essais | **Le serveur** |
+| **4. *Credential stuffing* (mot de passe réutilisé)** | Rejeu d'une fuite antérieure (cas 23andMe) | **Quasi nul** (millisecondes) | **L'utilisateur ET le serveur** (absence de MFA / détection) |
 
-- **base stockée en MD5 salé** : 2,3 × 10¹⁵ essais par compte. Ton mot de passe aléatoire de huit caractères (6,6 × 10¹⁵ possibilités) est à peine au-dessus ;
-- **base stockée en bcrypt coût 10** : 9 × 10⁷ essais par compte. Le seuil hors ligne tombe à **deux ordres de grandeur** du seuil en ligne.
+Regarde la colonne de droite. Dans trois scénarios sur quatre, **tu ne contrôles presque rien**. Même dans le quatrième — le *credential stuffing* — le serveur joue un rôle décisif.
 
-Et si la base est en MD5 **sans sel**, chaque essai teste tous les comptes à la fois : le budget n'est plus divisé du tout.
+Le cas **23andMe** en donne la preuve chiffrée. En 2023, des attaquants ont accédé par *credential stuffing* à environ **14 000 comptes** utilisateurs (0,1 % de la base) qui avaient réutilisé des mots de passe compromis ailleurs. Mais à cause d'une fonctionnalité de partage de profils génétiques (*DNA Relatives*) activée par défaut et insuffisamment cloisonnée, ces 14 000 comptes ont permis d'aspirer les données de **6,9 millions de personnes** — un multiplicateur de **×493** entre la faute initiale de quelques utilisateurs et le nombre de victimes finales.
 
-La conclusion est mécanique. **Le choix de stockage du site déplace le seuil hors ligne de sept ordres de grandeur.** Toi, tu n'as qu'à dépasser le seuil qu'il fixe. Et la plupart des mots de passe humains ne tombent pas par force brute exhaustive : ils tombent par dictionnaire, par règles de mutation, par listes de fuites précédentes, bien avant d'atteindre ces budgets.
+Faisons le calcul économique de la sanction. En juin 2025, le régulateur britannique (ICO) a condamné 23andMe à une amende de **2,31 millions de livres sterling**. Rapporté à 6,9 millions de victimes mondiales, cela représente **0,33 livre par dossier génétique**. En juillet 2026, un accord avec 42 États américains dans le cadre de la procédure de faillite a porté le règlement américain à **18 millions de dollars** — soit **2,61 dollars par victime**. Même cumulées, ces sanctions restent bien inférieures au coût d'une refonte sécuritaire précoce pour beaucoup d'éditeurs.
 
-## La cinquième condition
+## Les vrais chiffres du risque : Verizon DBIR 2026
 
-Quand une base de dix millions de hachages fuit, personne ne s'assoit devant ta ligne. On lance une attaque par dictionnaire et par règles sur le lot entier, on récolte ce qui tombe vite (prénoms, dates, motifs de clavier, variantes de mots de passe déjà fuités), et **on passe à la base suivante**.
+Que disent les données de terrain sur la manière dont les systèmes tombent réellement ?
 
-L'attaquant n'est pas un adversaire, c'est une économie. Il cherche le meilleur rendement par euro de calcul. Ton mot de passe aléatoire de douze caractères n'est pas « incassable » : il est **non rentable**, ce qui est un autre concept et un meilleur objectif.
+Le **Data Breach Investigations Report (DBIR) 2026** de Verizon, publié en mai 2026 sur plus de **22 000 brèches confirmées** dans 145 pays, confirme que la force brute cryptographique sur ton mot de passe est marginale dans le monde réel. Les principaux vecteurs d'accès initial mesurés par Verizon en 2026 sont :
 
-Et la vraie question devient : **par quel chemin les comptes se perdent-ils réellement ?**
+- **L'exploitation de vulnérabilités logicielles non corrigées : 31 %** (en forte hausse par rapport aux 20 % de 2025, désormais premier vecteur unique).
+- **Le phishing : 16 %.**
+- **L'abus d'identifiants (*credential abuse*) : 13 %** — Verizon précise que ce chiffre aurait été de **16 %** à périmètre constant avant la création d'une catégorie séparée pour le *pretexting* (6 %).
+- Au total, l'**élément humain** intervient dans **62 %** des brèches (contre 60 % en 2025).
 
-## Le vrai chemin : 14 000 comptes, 6,9 millions de victimes
+Tu vois le décalage complet entre le discours public et la réalité statistique. On passe des années à t'apprendre à mettre un « @ » dans ton mot de passe, alors que près d'un tiers des intrusions passent par un logiciel serveur que l'éditeur n'a pas mis à jour, et qu'un autre tiers passe par des identifiants volés ou hameçonnés qu'aucune majuscule n'arrête.
 
-Octobre 2023. Des données de **6,9 millions de clients de 23andMe**, selon l'entreprise, se retrouvent en vente : noms, année de naissance, localisation, origines, liens de parenté. Près de la moitié de ses quatorze millions de clients.
+*Nemo dat quod non habet*, écrivait le juriste romain Ulpien (*Digeste*, 50, 17, 54) : « Nul ne peut donner ce qu'il n'a pas. » Tu ne peux pas donner à un service la sécurité d'architecture qu'il n'a pas construite.
 
-Ce qui s'est passé est du *credential stuffing*, le **rejeu d'identifiants** : les attaquants ont essayé des couples identifiant et mot de passe volés **ailleurs**, lors d'autres fuites. [Environ 14 000 comptes se sont ouverts](https://www.hipaajournal.com/6-9-million-23andme-users-affected-by-data-breach/), soit 0,1 % de la base. Depuis ces comptes, la fonction *DNA Relatives* a donné accès aux données de 5,5 millions d'utilisateurs, et l'arbre généalogique à 1,4 million de plus.
+## Longueur contre complexité : ce que disent le NIST et la CNIL
 
-**14 000 comptes ouverts ont produit 6,9 millions de victimes : un facteur 490.** Et en temps de calcul : **zéro.** Aucun hachage cassé, aucune carte graphique allumée. Aucune des quatre conditions du tableau n'était réunie.
+Même les régulateurs ont fini par enterrer les vieilles règles absurdes.
 
-L'entreprise a d'abord dit qu'aucun de ses systèmes n'avait été piraté. Les autorités ont jugé autrement. En juin 2025, au terme d'une enquête conjointe avec le Commissariat canadien à la protection de la vie privée, l'autorité britannique [inflige à 23andMe une amende de 2,31 millions de livres](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/06/23andme-fined-for-failing-to-protect-uk-users-genetic-data) : l'attaque a duré d'avril à septembre 2023, l'entreprise n'imposait ni second facteur ni règles de mot de passe sûres, surveillait mal les connexions et a tardé à réagir. Son commissaire écrit qu'elle n'a pas pris des mesures de base. Le Commissariat canadien précise que [moins de 22 % des clients avaient activé un second facteur](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2025/pipeda-2025-001/), resté optionnel pour éviter de compliquer l'inscription.
+En **juillet 2025**, le NIST américain a publié la révision **SP 800-63B-4** de ses recommandations d'authentification. Elle interdit explicitement d'imposer des règles de composition arbitraires (obliger une majuscule + un chiffre + un caractère spécial) et interdit d'imposer des rotations périodiques sans signe de compromission — parce que ces règles poussent les humains à créer des motifs prévisibles (« Printemps2026! »). Le NIST exige en revanche la vérification contre les listes de mots de passe déjà compromis, la **longueur** (minimum 8 caractères, 15 recommandés quand le mot de passe est le seul facteur), et le stockage avec une fonction de dérivation lente et salée (PBKDF2, bcrypt, scrypt ou Argon2id). En France, la **CNIL** dit l'essentiel de la même chose depuis sa délibération n° 2022-100 du 21 juillet 2022.
 
-Les deux responsabilités s'additionnent : les clients avaient réutilisé leurs mots de passe, et le site n'avait rien prévu contre une attaque connue depuis des années.
+Pourquoi la longueur bat-elle toujours la complexité ? Un mot de passe de 8 caractères avec majuscules et symboles ($95^8$) est pénible à retenir et ne pèse que ~52 bits d'entropie. Une phrase de quatre mots aléatoires en minuscules tirés d'un dictionnaire de 7 776 mots (méthode Diceware) fait ~25 caractères faciles à taper et dépasse $7\,776^4 \approx 3,66 \times 10^{15}$ combinaisons — et avec cinq mots, on monte à $2,84 \times 10^{19}$, soit plus de **quatre mille fois plus** que les 8 caractères complexes.
 
-## Les chiffres qui disent où est le risque
+## L'objection la plus forte : Jacques Ellul et l'illusion techniciste
 
-Le rapport annuel de Verizon sur les compromissions de données (DBIR) donne l'échelle.
+On pourrait croire qu'il suffit de généraliser Argon2id et les *passkeys* pour clore le dossier. C'est ici qu'il faut écouter **Jacques Ellul** dans *The Technological Society* (1954).
 
-Dans l'édition 2025, les identifiants compromis sont le **vecteur d'accès initial de 22 %** des compromissions analysées. Et sur le trafic de connexion lui-même, [la part quotidienne médiane du rejeu d'identifiants atteint **19 % de toutes les tentatives**](https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/) chez les fournisseurs d'authentification unique étudiés, 12 % dans les petites structures, 25 % dans les grandes, avec un pic à **44 % sur une seule journée**. Une tentative de connexion sur cinq, en médiane, est quelqu'un qui essaie un mot de passe volé ailleurs.
+Ellul montre que notre réflexe moderne est de croire qu'à chaque faille d'un système technique répond une couche technique supérieure — en oubliant que la technique est portée par des organisations qui optimisent d'abord leur vitesse, leur croissance et leur coût. Si un éditeur gagne six mois de mise sur le marché en bâclant son authentification et risque, au pire, une amende de 0,33 livre par victime trois ans plus tard, la norme Argon2id existe sur le papier mais reste ignorée dans le code en production.
 
-L'édition 2026 classe désormais l'exploitation de vulnérabilités devant l'abus d'identifiants comme premier vecteur d'accès initial ([31 % contre 13 %](https://www.securityweek.com/verizon-dbir-2026-vulnerability-exploitation-overtakes-credential-theft-as-top-breach-vector/)), en partie parce qu'une nouvelle catégorie a absorbé des cas autrefois comptés comme abus d'identifiants. Mais l'abus d'identifiants apparaît encore, à un moment ou un autre de l'attaque, dans **39 %** des compromissions.
+L'objection d'Ellul est redoutable parce qu'elle évite le piège du *caveat emptor* (« Que l'acheteur soit vigilant », vieille maxime du droit romain et de la *common law*). Faire porter la charge de la vigilance sur le consommateur arrange parfaitement les éditeurs : cela transforme un défaut industriel en faute morale individuelle. On retrouve ici la même structure de responsabilité diluée que dans [Tout le monde a raison, et personne n'est en charge du total](/journal/personne-n-est-en-charge-du-total/) et les absurdités de parcours décrites dans [Trois personnes pour changer un mail](/journal/trois-personnes-pour-changer-un-mail/).
 
-Et voici le chiffre qui décide de tout. En analysant les données volées par des logiciels espions sur des machines infectées, Verizon trouve que, **dans le cas médian, seuls 49 % des mots de passe d'un utilisateur sont distincts** d'un service à l'autre. Plus d'un mot de passe sur deux est un doublon.
+On retourne même le vieil adage du droit romain (*Digeste*, 22, 6, 9) : *Ignorantia juris non excusat* (« Nul n'est censé ignorer la loi »). Aujourd'hui, on exige de l'utilisateur qu'il connaisse la cryptographie, pendant qu'on tolère que des éditeurs ignorent les recommandations de la CNIL jusqu'au jour de la fuite.
 
-Christian Morel, dans *Les Décisions absurdes*, rappelle la vieille locution : ***errare humanum est, perseverare diabolicum***, « l'erreur est humaine, persévérer est diabolique ». Un mot de passe faible est une erreur. Un mot de passe réutilisé sur vingt sites est une erreur qu'on persévère à commettre vingt fois, et c'est elle que le rejeu exploite.
+## Trois échelles : ce qui dépend de toi, et ce qui n'en dépend pas
 
-C'est là que se joue ta sécurité, pas dans le nombre de caractères spéciaux. Ni dans la couche réseau : [un VPN ne change rien](/journal/vpn-explique-5-minutes/) à une attaque par rejeu d'identifiants, puisque le mot de passe est déjà connu et que la connexion se fait normalement. C'est le même écart que [entre ce qui rassure et ce qui protège du pistage](/journal/ce-qui-protege-vraiment-du-pistage/) : les mesures qu'on achète et celles qui marchent ne sont pas les mêmes.
+Pour savoir où mettre ton énergie sans te mentir, sépare les trois échelles :
 
-## Longueur contre complexité
-
-L'entropie se calcule : longueur × log₂(taille de l'alphabet), pour un mot de passe tiré au hasard.
-
-| Mot de passe tiré au hasard | Entropie |
-|---|---|
-| 4 mots tirés d'une liste de 7 776 | 51,7 bits |
-| **8 caractères, tous types confondus** | **52,6 bits** |
-| **12 minuscules seulement** | **56,4 bits** |
-| 6 mots tirés d'une liste de 7 776 | 77,5 bits |
-| 12 caractères, tous types confondus | 78,8 bits |
-
-**Douze minuscules tirées au hasard valent mieux que huit caractères avec majuscules, chiffres et ponctuation.** Imposer tous les types de caractères multiplie l'alphabet par 3,7 ; ajouter quatre caractères multiplie l'espace par 81 millions.
-
-Les autorités ont suivi. Depuis juillet 2025, la norme américaine du NIST (SP 800-63B-4) [interdit d'imposer des règles de composition](https://pages.nist.gov/800-63-4/sp800-63b/passwords) et demande au moins **15 caractères** quand le mot de passe est le seul facteur. En France, la recommandation de la CNIL de 2022 raisonne en entropie : [au moins 80 bits pour un mot de passe seul](https://www.cnil.fr/sites/cnil/files/atoms/files/deliberation-2022-100-du-21-juillet-2022_recommandation-aux-mots-de-passe.pdf), par exemple 12 caractères de tous types, 14 caractères sans caractère spécial, ou une phrase de 7 mots ; et 50 bits si le site limite les tentatives.
-
-## Trois échelles
-
-**Toi.** Ce que tu contrôles : la longueur, l'unicité, le second facteur. Sur la seule variable « robustesse », tu dépasses vite le seuil utile. Sur la variable « unicité », l'utilisateur médian est à 49 %.
-
-**Le site.** Ce qu'il contrôle : la fonction de stockage (un facteur 25 millions), la limitation des essais, le second facteur obligatoire ou non, la surveillance. La CNIL demande que les mots de passe soient transformés par une fonction spécialisée, avec un sel et des paramètres de coût en temps ou en mémoire : un MD5 nu ne remplit pas ces conditions. 23andMe montre ce que coûte l'oubli de cette échelle.
-
-**L'écosystème.** À l'échelle de tous les sites, chaque fuite alimente le rejeu sur tous les autres. Ta réutilisation n'expose pas seulement tes comptes : elle rend rentable une industrie qui vit de volumes énormes et de taux de réussite minuscules, comme le spam.
+- **À ton échelle (utilisateur) :** tu ne peux pas corriger le hachage d'un site, mais tu peux supprimer le seul vecteur que tu contrôles — la réutilisation. Un **gestionnaire de mots de passe** générant une chaîne unique et longue par service (16 caractères aléatoires ou plus), couplé à une **authentification multifacteur (MFA)** par application ou clé matérielle (plutôt que par SMS), coupe court au *credential stuffing*. Pour le reste de ta surface d'exposition numérique, voir aussi [Ce qui protège vraiment du pistage](/journal/ce-qui-protege-vraiment-du-pistage/) et [VPN expliqué en 5 minutes](/journal/vpn-explique-5-minutes/).
+- **À l'échelle de l'éditeur (architecture) :** hachage lent et salé (Argon2id ou bcrypt à coût suffisant), limitation stricte des essais en ligne, blocage des mots de passe présents dans les fuites connues, cloisonnement des données pour qu'un compte compromis n'expose pas 493 voisins.
+- **À l'échelle réglementaire et économique :** tant que les amendes restent symboliques au regard du chiffre d'affaires et qu'aucune transparence n'est exigée sur l'architecture de stockage, la sécurité restera un centre de coût que les entreprises compressent.
 
 ## À quoi ressemblerait la réussite
 
-On saurait que le problème est réglé si :
+On saurait que la sécurité des mots de passe est sortie du théâtre de la culpabilisation individuelle si trois conditions étaient réunies :
 
-- **le rapport de Verizon trouvait une unicité médiane proche de 100 %** au lieu de 49 % : le rejeu n'aurait plus rien à rejouer ;
-- **le second facteur était obligatoire par défaut** sur les sites qui gardent des données sensibles, et pas une option que moins d'un client sur quatre active ;
-- **les clés d'accès (*passkeys*) remplaçaient le mot de passe** là où elles existent : il n'y a alors plus de secret partagé à voler ni à réutiliser ;
-- **un site dirait comment il stocke tes mots de passe**, comme il affiche déjà sa politique de cookies.
-
-## Points faibles : quatre objections
-
-**Mon accroche est une fiction.** Personne n'attaque un lot de hachages en force brute exhaustive. Contre un mot de passe choisi par un humain, le dictionnaire et les règles réduisent l'espace de plusieurs ordres de grandeur. Mes 12 000 ans ne valent que pour un mot de passe **réellement aléatoire**. Pour un nom suivi d'une année, la bonne réponse est quelques secondes, quelle que soit la fonction de hachage.
-
-**Les vitesses varient.** Les bancs d'essai de la RTX 5090 en MD5 vont de 160 à 220 milliards par seconde selon les sources et les réglages ; le chiffre bcrypt de Hive est une mesure sur seize cartes louées. Les ordres de grandeur tiennent, pas les décimales.
-
-**Je n'ai pas de taux de réussite récent pour le rejeu.** Verizon mesure la part des tentatives, pas la part des réussites. Les défenses ont progressé (limitation de débit, détection des mots de passe déjà fuités), et le rendement réel est probablement faible ; c'est le volume qui le rend rentable.
-
-**« L'unicité prime sur la complexité » peut se lire comme « court, c'est bon ».** C'est faux. Si le site stocke mal, la longueur redevient décisive. Les deux conseils ne s'annulent pas : l'unicité te protège du chemin par lequel tu vas réellement te faire avoir, la longueur de celui par lequel tu pourrais te faire avoir.
-
-## Le vrai arbitrage
-
-Le tableau te demande combien de temps il faut pour craquer **ton** mot de passe. La réponse dépend surtout d'une décision prise par quelqu'un d'autre, que tu ne pourras jamais vérifier.
-
-Remplace-la par celle-ci : **combien de mes comptes tombent le jour où un seul d'entre eux fuit ?** Celle-là ne dépend que de toi, et pour l'utilisateur médian, la réponse est « à peu près la moitié ».
-
-D'où trois choses, dans cet ordre :
-
-1. **Un mot de passe par compte, généré, jamais réutilisé.** C'est la seule mesure qui rend le rejeu impossible contre toi, parce qu'il n'y a rien à rejouer. Personne ne mémorise cent chaînes distinctes : il faut un gestionnaire de mots de passe. Ce n'est pas un confort, c'est la condition de l'unicité.
-2. **Un second facteur partout où il existe, et une clé d'accès quand le site la propose.** Tu ne te protèges pas d'un adversaire : tu sors de son modèle économique.
-3. **De la longueur, pas des symboles.** Pour les rares mots de passe à retenir par cœur (celui du gestionnaire, celui de la session), prends une phrase de mots tirés au sort, sept mots si tu suis la CNIL.
-
-Et arrête de regarder le tableau. C'est le réflexe que je défends [pour les licences de modèles](/journal/open-weight-ou-open-source/) : ne lis pas le chiffre affiché, lis les hypothèses qui le rendent vrai. Ici, elles ne sont presque jamais toutes réunies, et le tableau te fait travailler la variable qui décide le moins.
-
-Les 6,9 millions de personnes touchées chez 23andMe n'avaient pas forcément un mot de passe faible. Quatorze mille d'entre elles en avaient un qu'elles avaient déjà utilisé ailleurs.
+1. **Responsabilité stricte sur le stockage non conforme.** Tout éditeur victime d'une fuite avec mots de passe en clair ou hachage rapide non salé (MD5, SHA-1) encourrait une sanction proportionnelle au nombre de comptes exposés, sans avoir à prouver d'autre négligence.
+2. **Activation par défaut du MFA ou des *passkeys* sur tout service manipulant des données sensibles** (santé, banque, impôts, messagerie principale), sans dépendre de la vigilance de l'utilisateur.
+3. **Fin officielle des règles contre-productives.** Disparition complète des formulaires qui plafonnent la longueur à 12 caractères, refusent les espaces ou forcent le changement tous les 90 jours — en contradiction directe avec le NIST SP 800-63B-4 et la CNIL.
 
 ## Trois tests pour plus tard
 
-Je note trois prévisions, à relire fin 2027 :
+Je conserve mes trois prévisions datées, à relire fin 2027 :
 
-1. **Le DBIR 2027 de Verizon classe l'abus d'identifiants sous 20 % des vecteurs d'accès initial : 70 %.** Il était à 13 % dans l'édition 2026, avec la nouvelle méthode de classement.
-2. **Le tableau 2027 de Hive Systems garde bcrypt à coût 10 comme hypothèse de stockage : 70 %.** C'est l'hypothèse des éditions 2025 et 2026.
-3. **D'ici fin 2027, la CNIL publie au moins une sanction qui reproche explicitement un stockage de mots de passe non conforme (en clair ou avec une fonction de hachage inadaptée) : 75 %.** C'est un grief fréquent de ses décisions passées.
+1. Le DBIR 2027 de Verizon classe l'abus d'identifiants sous 20 % des vecteurs d'accès initial : **70 %.** (Il était à 13 % dans l'édition 2026 avec la nouvelle méthode de classement.)
+2. Le tableau 2027 de Hive Systems garde bcrypt à coût 10 comme hypothèse de stockage : **70 %.** (C'est l'hypothèse des éditions 2025 et 2026.)
+3. D'ici fin 2027, la CNIL publie au moins une sanction qui reproche explicitement un stockage de mots de passe non conforme (en clair ou avec une fonction de hachage inadaptée) : **75 %.**
 
----
+## Sources
 
-**Sources**
-
-- Vitesses de la RTX 5090 (hashcat) : [Specops Software](https://specopssoft.com/blog/gpu-password-cracking-nvidia-amd/) ; [BleepingComputer](https://www.bleepingcomputer.com/news/security/is-a-30-000-gpu-good-at-password-cracking/) ; [forum hashcat](https://hashcat.net/forum/post-62406.html)
-- Hive Systems, [*Are Your Passwords in the Green?*](https://www.hivesystems.com/password) (tableau 2026, 16 RTX 5090, bcrypt coût 10)
-- Dinei Florêncio, Cormac Herley et Paul C. van Oorschot, [« An Administrator's Guide to Internet Password Research »](https://www.usenix.org/conference/lisa14/conference-program/presentation/florencio), USENIX LISA 2014.
-- 23andMe : [HIPAA Journal](https://www.hipaajournal.com/6-9-million-23andme-users-affected-by-data-breach/) ; amende de l'ICO : [ico.org.uk](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/06/23andme-fined-for-failing-to-protect-uk-users-genetic-data) ; conclusions du Commissariat canadien : [priv.gc.ca](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2025/pipeda-2025-001/)
-- Verizon, [*2025 DBIR: Credential Stuffing Attack Research*](https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/) (Philippe Langlois) ; DBIR 2026 : [SecurityWeek](https://www.securityweek.com/verizon-dbir-2026-vulnerability-exploitation-overtakes-credential-theft-as-top-breach-vector/) ; [Help Net Security](https://helpnetsecurity.com/2026/05/20/verizon-2026-dbir-findings)
-- NIST, [SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b/passwords) (juillet 2025).
-- CNIL, [délibération n° 2022-100 du 21 juillet 2022](https://www.cnil.fr/sites/cnil/files/atoms/files/deliberation-2022-100-du-21-juillet-2022_recommandation-aux-mots-de-passe.pdf) (recommandation relative aux mots de passe).
-- Juvénal, *Satires*, VI, 347-348, cité par John H. Clippinger dans *From Bitcoin to Burning Man and Beyond* (2014) ; Christian Morel, *Les Décisions absurdes* (2002).
-- Calculs personnels (temps de recherche, entropies, budget d'essais par compte).
-- Recherche personnelle du 4 décembre 2026 dans ma bibliothèque (environ 1 900 livres en texte).
+- **Bibliothèque personnelle :** Claude E. Shannon, « Communication Theory of Secrecy Systems », *Bell System Technical Journal*, vol. 28, n° 4, octobre 1949 ; Jacques Ellul, *The Technological Society* (1954).
+- **Textes latins :** Ulpien, *Digeste*, 50, 17, 54 (*Nemo dat quod non habet*) ; *Digeste*, 22, 6, 9 (*Ignorantia juris non excusat*) ; maxime juridique *Caveat emptor*.
+- **Sources primaires vérifiées (au 22 décembre 2026) :**
+  - Hive Systems, *The 2026 Password Table: Are Your Passwords in the Green?*, 2026 (parc cloud de 16× RTX 5090 mesuré à 138 675 hachages/s en bcrypt coût 10).
+  - Verizon, *2026 Data Breach Investigations Report (DBIR)*, mai 2026 (> 22 000 brèches confirmées dans 145 pays ; exploitation de vulnérabilités 31 %, phishing 16 %, abus d'identifiants 13 % ou 16 % avant séparation du *pretexting* à 6 %, élément humain 62 %).
+  - Affaire 23andMe : ICO (Information Commissioner's Office, Royaume-Uni), amende de 2,31 M£ (juin 2025) ; accord avec 42 États américains de 18 M$ (juillet 2026) ; 14 000 comptes compromis par *credential stuffing* ayant exposé 6,9 millions d'utilisateurs.
+  - NIST, *SP 800-63B-4: Digital Identity Guidelines — Authentication and Authenticator Management*, juillet 2025.
+  - CNIL, délibération n° 2022-100 du 21 juillet 2022 portant adoption d'une recommandation relative aux mots de passe.

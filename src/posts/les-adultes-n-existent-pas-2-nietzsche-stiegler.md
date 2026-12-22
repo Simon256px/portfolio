@@ -2,113 +2,140 @@
 title: "Les adultes n'existent pas (II) : Nietzsche et la pensée confisquée"
 date: 2026-08-04
 category: RÉFLEXION
-excerpt: "L'essai de George Mack décrit ce qu'on ressent en découvrant qu'il n'y a personne aux commandes. Il ne dit pas ce qui produit cette situation. Nietzsche explique pourquoi le trône ne reste jamais vide ; Smith et Marx, comment on perd un savoir en le confiant à une machine. L'IA est au croisement."
+excerpt: "Dans le premier volet, Kant décrivait la paresse qui nous pousse vers des tuteurs. Mais face à l'IA, l'hypothèse la plus dérangeante est ailleurs : et si la majorité d'entre nous désirait activement ne plus devenir adulte ? Nietzsche, Günther Anders et les premières mesures d'atrophie cognitive."
 ---
 
-J'ai écrit il y a quelques jours un billet sur [*The Adults Don't Exist*](/journal/les-adultes-n-existent-pas-et-l-ia-non-plus/), l'essai de George Mack. Sa thèse : la classe d'adultes compétents qu'on imaginait enfant n'existe pas, il n'y a que d'anciens enfants qui improvisent, donc personne ne viendra jamais t'autoriser à commencer.
+Dans [le premier volet de cette réflexion](/journal/les-adultes-n-existent-pas-et-l-ia-non-plus/), je partais d'un essai de George Mack (*The Adults Don't Exist*, juin 2026) et de la réponse d'Emmanuel Kant : nous restons mineurs parce qu'il est commode de payer des tuteurs pour penser, décider et trancher à notre place.
 
-Mack décrit très bien **ce qu'on ressent**. Il ne dit rien de **ce qui produit** cette situation. Or je ne crois pas que ce soit un accident individuel. Mon hypothèse : l'humain cherche des repères, et cette recherche ne s'arrête pas quand il trouve. **Elle s'arrête quand il est inséré dans un ensemble qui pense à sa place.** À partir de là, sa pensée sert d'abord à faire tourner cet ensemble.
+Mais ce diagnostic de Kant reste, au fond, encore trop poli envers nous-mêmes. Il suppose qu'au fond de chaque être humain sommeille un adulte empêché, qui ne demande qu'un peu de courage (*Sapere aude !*) pour s'émanciper.
 
-Je n'y vois pas un complot : personne n'a besoin de le vouloir. C'est un **mécanisme**, et trois textes anciens le décrivent mieux que moi, chacun sous un angle.
+Posons une hypothèse beaucoup plus inconfortable : **et si la majorité des gens préféraient réellement ne pas devenir adultes ?**
 
-## Le modèle : le trône et la chaîne
+Pas sous la contrainte d'une dictature. Pas manipulés par un complot de la Silicon Valley. Mais par **consentement actif** — parce qu'être adulte coûte cher en doute, en lenteur, en responsabilité personnelle et en solitude, tandis que déléguer son jugement à une machine rapide, polie et disponible à trois heures du matin offre un soulagement immédiat.
 
-Je construis l'article sur deux pièces qui s'emboîtent.
+C'est ce que révèle la confrontation entre deux diagnostics philosophiques redoutables — le « dernier homme » de Friedrich Nietzsche et la « honte prométhéenne » de Günther Anders — et les premières mesures empiriques d'atrophie cognitive publiées entre 2025 et 2026.
 
-- **Le trône jamais vide** (Nietzsche) dit *qui* prend la place de l'adulte absent.
-- **La chaîne de dépossession** (Smith, puis Marx) dit *comment* on perd la capacité de s'en passer : un savoir confié à un dispositif finit par ne plus être su par la personne.
+## Le confort de la tutelle : Nietzsche et le « dernier homme »
 
-Ce que ce modèle mesure : ce qui reste à quelqu'un quand on lui retire l'outil. Où il cesse de s'appliquer : il ne dit pas si l'outil est bon ou mauvais, seulement ce qu'il coûte en capacité ; et il suppose que la capacité perdue avait de la valeur, ce qui n'est pas toujours vrai (personne ne regrette de ne plus savoir faire un feu sans allumettes).
+Dans le prologue d'*Also sprach Zarathustra* (1885), **Friedrich Nietzsche** ne craint pas d'abord le tyran qui écrase les peuples par la force. Il craint un type humain beaucoup plus ordinaire, beaucoup plus proche de nous : **le dernier homme** (*der letzte Mensch*).
 
-## Nietzsche : le trône ne reste jamais vide
+À quoi reconnaît-on le dernier homme chez Nietzsche ? Ce n'est pas un esclave enchaîné. C'est quelqu'un qui a fait du confort, de l'absence de friction et de la petite sécurité son seul horizon. *« Nous avons inventé le bonheur — disent les derniers hommes, et ils clignent de l'œil. »* Il ne veut plus rien de trop dur, ni penser trop longtemps, ni porter le poids d'une erreur qui n'appartiendrait qu'à lui. Il préfère une vie tiède, sans risque, où les réponses arrivent déjà mâchées.
 
-Dans le prologue d'*Ainsi parlait Zarathoustra* (1883-1885), Nietzsche décrit la figure qu'il redoute le plus : **le dernier homme**. Ce n'est pas un méchant, c'est pire : c'est celui qui a arrêté. On a son petit plaisir pour le jour et son petit plaisir pour la nuit. « Nous avons inventé le bonheur », disent les derniers hommes, et ils clignent de l'œil. Il ne tend plus vers rien au-delà de lui-même. Il est confortable, et il est fini.
+Dans le même livre (*Vom neuen Götzen*, « De la nouvelle idole »), Nietzsche montre que lorsque les anciennes autorités s'effondrent, le trône ne reste jamais vide : les humains s'empressent d'y installer une nouvelle idole capable de les dispenser du vertige de la liberté. Dans *Von den drei Verwandlungen* (« Des trois métamorphoses »), il rappelle combien il est rare de passer du chameau (qui porte docilement les fardeaux qu'on lui pose) au lion (qui sait dire non), puis à l'enfant qui crée ses propres valeurs.
 
-Le dernier homme, c'est exactement ma figure : quelqu'un dont la recherche s'est arrêtée non par découverte, mais par insertion réussie.
+Applique cette grille à l'arrivée des grands modèles de langage dans notre quotidien. Personne ne t'a mis un pistolet sur la tempe pour faire rédiger tes mails, résumer tes livres, préparer tes entretiens ou arbitrer tes choix par un assistant conversationnel. Nous nous sommes précipités dessus en quelques mois. Pourquoi ? Parce que l'IA ne se contente pas d'automatiser une corvée : **elle automatise la part la plus pénible du métier d'adulte** — affronter une page blanche, douter d'une formulation, lire un texte difficile jusqu'au bout, trancher sans filet.
 
-Nietzsche nomme aussi ce qui l'accueille. Dans le chapitre « De la nouvelle idole », il vise l'État, « le plus froid de tous les monstres froids », qui ment froidement : « Moi, l'État, je suis le peuple. » Il distribue des valeurs, des honneurs, un langage, et ceux qui les acceptent se croient libres au moment où ils deviennent interchangeables.
+## Pourquoi nous trouvons la machine plus légitime que nous : Günther Anders
 
-C'est là que Nietzsche va plus loin que Mack. Mack dit : arrête de chercher un nouvel adulte. Nietzsche explique *pourquoi* on en trouve toujours un : la place est toujours occupée. Retire Dieu, l'État s'y assoit. Conteste l'État, le marché s'y assoit. Le trône ne reste jamais vide.
+Mais le désir de confort ne suffit pas à expliquer la vitesse de notre capitulation. Il y a un second ressort, plus intime, que **Günther Anders** a nommé avec soixante-dix ans d'avance dans *Die Antiquiertheit des Menschen* (tome 1, 1956), présent dans ma bibliothèque : **la honte prométhéenne** (*prometheische Scham*).
 
-Et Zarathoustra tire la seule conclusion cohérente pour un maître : « Maintenant je vous ordonne de me perdre et de vous trouver. » Un repère qui exige qu'on le quitte, c'est un repère qui refuse de devenir idole.
+Anders part d'un fait massif qu'il appelle le **décalage prométhéen** (*das prometheische Gefälle*) : l'écart qui ne cesse de se creuser entre ce que nous sommes capables de *produire* techniquement et ce que nous sommes capables de *comprendre*, de *représenter* et de *critiquer*.
 
-## Smith et Marx : la chaîne de dépossession
+De cet écart naît un sentiment étrange : face à la rapidité, à l'assurance et à la perfection apparente de ses propres machines, l'être humain finit par **avoir honte de sa propre lenteur biologique**. Il se regarde lui-même comme un appareil mal fini, fatigant, sujet aux oublis et aux hésitations. Dès qu'une machine répond en trois secondes avec une syntaxe impeccable, l'humain cesse de se sentir l'auteur légitime de sa propre pensée. Il se range derrière l'écran par modestie inversée : *« Elle le dit mieux que moi, plus vite que moi, sans faute d'orthographe. À quoi bon m'entêter ? »*
 
-Nietzsche dit qui prend la place. Il ne dit pas pourquoi on n'arrive plus à s'en passer. Pour ça, il faut remonter à l'économie.
+Regarde comment Nietzsche et Anders s'emboîtent :
+- **Nietzsche** explique l'appât : le confort tiède de ne plus porter le poids de sa propre autonomie.
+- **Anders** explique la reddition : la honte silencieuse devant un outil qui paraît plus propre, plus fluide et plus compétent que notre propre cerveau fatigué.
 
-En 1776, dans *La Richesse des nations* (livre V), Adam Smith, celui-là même qui fait l'éloge de la division du travail, décrit son prix. L'homme qui passe sa vie à répéter quelques opérations simples n'a jamais l'occasion d'exercer son intelligence : il en perd l'habitude, et devient, écrit Smith, aussi stupide et ignorant qu'une créature humaine peut le devenir. Ce n'est pas un critique du marché qui parle, c'est son premier théoricien.
+Ensemble, ils décrivent exactement le **consentement actif à la tutelle**. Nous ne sommes pas seulement victimes d'une confiscation technique de la pensée : nous signons volontairement la décharge.
 
-En 1867, Marx décrit l'étape suivante dans *Le Capital* : la grande industrie achève la séparation entre le travail manuel et les « puissances intellectuelles de la production », qui deviennent des pouvoirs du capital. L'habileté de l'ouvrier paraît chétive devant la science incorporée au système mécanique. Le savoir n'a pas disparu ; il a changé de propriétaire. Il est dans la machine, et la machine appartient à un autre.
+Sénèque avait déjà une formule sèche pour cette érudition par procuration : *« Turpe est seni aut prospicienti senectutem ex commentario sapere »* — « Il est honteux pour un adulte, ou pour qui approche de la maturité, de ne tirer son savoir que d'un carnet de notes » (*Lettres à Lucilius*, XXXIII, 7). Aujourd'hui, le carnet de notes répond tout seul et s'excuse poliment quand on le corrige.
 
-La chaîne a continué. Le savoir-faire de l'artisan est passé dans la machine ; une partie du savoir-vivre, quoi manger, quoi désirer, comment occuper sa soirée, est passée dans le marketing et les recommandations. Le maillon qui arrive maintenant, c'est le savoir-penser : résumer, argumenter, juger, écrire. À chaque étape on gagne en efficacité, et on perd une capacité qu'on ne remarque qu'au moment où l'outil manque.
+## Ce que montrent les premières mesures : l'atrophie n'est pas une métaphore
 
-Marx cite Horace pour dire au lecteur allemand que l'histoire anglaise le concerne : ***Mutato nomine de te fabula narratur***, « sous un autre nom, c'est de toi que parle l'histoire ». Remplace « fileur » par « rédacteur », « métier à tisser » par « assistant conversationnel » : l'histoire est la même.
+On pourrait me reprocher de faire de la philosophie pessimiste sur un simple outil de productivité. Après tout, Platon racontait déjà dans le *Phèdre* (274e–275b) que le roi Thamus craignait que l'écriture, inventée par le dieu Theuth, ne ruine la mémoire humaine — et nous avons survécu à l'écriture.
 
-## Ce qu'on mesure déjà, à trois échelles
+La différence, c'est qu'entre 2025 et 2026, nous disposons des premières mesures concrètes de ce qui arrive à un cerveau et à un métier quand la délégation devient habituelle. Trois échelles se complètent.
 
-Ce n'est plus seulement de la philosophie : la perte commence à se mesurer.
+### 1. L'échelle du cerveau au travail : l'étude EEG du MIT (2025)
 
-**Une personne.** Au MIT, en 2025, l'équipe de Nataliya Kosmyna a fait écrire des essais à 54 participants répartis en trois groupes : avec un assistant d'IA, avec un moteur de recherche, ou sans rien. L'activité cérébrale mesurée par électroencéphalogramme était la plus faible dans le groupe IA, qui avait aussi le plus de mal à citer ce qu'il venait d'écrire et se sentait le moins propriétaire de son texte. C'est une prépublication sur un petit échantillon, mais elle décrit précisément le dernier homme de Nietzsche : un texte produit sans qu'on y soit.
+En 2025, l'équipe de Nataliya Kosmyna au MIT Media Lab a publié une prépublication portant sur **54 participants** chargés de rédiger des essais selon trois conditions : assistés par un modèle de langage, assistés par un moteur de recherche classique, ou sans aucun outil. Les enregistrements par électroencéphalogramme (EEG) ont révélé l'engagement neuronal le plus faible dans le groupe assisté par IA, accompagné d'une moindre appropriation du texte produit et d'une capacité réduite à citer ou reconstruire ses propres arguments peu après l'exercice.
 
-**Une profession.** En août 2025, *The Lancet Gastroenterology & Hepatology* a publié une étude menée dans plusieurs centres en Pologne (Budzyń et collègues). Des endoscopistes expérimentés ont travaillé plusieurs mois avec une IA qui signale les polypes pendant les coloscopies. Quand ils opéraient **sans** l'IA, leur taux de détection des adénomes est passé de 28,4 % avant l'arrivée de l'outil à 22,4 % après : un cinquième de lésions repérées en moins, chez des médecins qui n'avaient rien désappris consciemment. Une étude norvégienne publiée en 2026 n'a pas retrouvé cet effet ; la question est ouverte, mais elle est posée avec des chiffres.
+Le détail le plus révélateur n'est pas que le texte final soit mauvais — il est souvent propre en surface. Le détail révélateur est que **le cerveau comprend instantanément qu'il n'a plus besoin de s'engager** dès qu'un tuteur crédible prend le relais.
 
-**Un système.** À l'échelle d'un pays ou d'un marché, le trône de Nietzsche a un nouvel occupant. Dieu disait « je suis la vérité », l'État « je suis le peuple ». L'IA conversationnelle dit quelque chose de plus efficace, parce que c'est personnel : *je suis ta réponse*. Et elle cumule les deux pièces du modèle : elle occupe la place de l'adulte, et elle contient le savoir qu'elle te dispense d'acquérir.
+### 2. L'échelle d'une profession experte : la coloscopie en Pologne (*The Lancet*, 2025)
 
-## Parenthèse : le symptôme
+L'objection facile face au MIT serait de dire : « Ce sont des étudiants qui rédigent des essais, pas des professionnels chevronnés. »
 
-Il existe une newsletter, [The Micro-Philosopher](https://themicrophilosopher.substack.com), tenue par Paul Musso, qui propose d'apprendre à se construire une philosophie personnelle, et qui vend désormais un cours payant pour ça.
+En août/octobre 2025, *The Lancet Gastroenterology & Hepatology* a publié une étude observationnelle multicentrique conduite en Pologne (Krzysztof Budzyń et al.) portant sur **1 443 patients** ayant subi une coloscopie *sans assistance IA* — **795 patients avant** que leurs médecins ne travaillent plusieurs mois avec un système de détection par IA, et **648 patients après** cette période d'exposition.
 
-Je ne m'en moque pas : le constat de départ est juste. Mais l'objet est un diagnostic à lui seul : **il faut s'abonner pour réapprendre à penser seul**. Le remède est vendu dans la boutique du problème. Zarathoustra ordonnait qu'on le perde ; le format d'aujourd'hui demande qu'on reste abonné.
+Résultat mesuré chez ces endoscopistes expérimentés, lorsqu'ils opéraient de nouveau sans l'écran d'assistance : leur taux de détection des adénomes (ADR) a chuté de **28,4 % avant l'introduction de l'IA à 22,4 % après**.
 
-## Le remède et le poison
+Faisons le calcul exact de ce que représentent ces 6 points de pourcentage :
+- **Baisse relative de détection :** (28,4 − 22,4) ÷ 28,4 = **−21,1 %**. Plus d'un cinquième des lésions qu'ils savaient repérer auparavant leur échappent dès que l'outil s'éteint.
+- **Traduction clinique sur 1 000 examens sans IA :** on passe de **284 adénomes détectés à 224**, soit **60 lésions manquées pour 1 000 patients**.
 
-Ce qui empêche ce raisonnement de tourner à la nostalgie, c'est un texte de Platon, plus vieux que tous les autres.
+Par rigueur scientifique, il faut ajouter immédiatement un contre-point : une étude norvégienne publiée en 2026 n'a pas retrouvé cette baisse de performance dans son propre protocole. Le phénomène n'est donc pas encore établi comme une loi universelle. Mais le débat a quitté le café du commerce : il est désormais mesuré au bloc opératoire.
 
-Dans le *Phèdre* (274e-275b), le dieu Theuth présente l'écriture au roi Thamus comme « un remède » contre la difficulté d'apprendre et de savoir. Thamus répond qu'elle produira l'oubli : ceux qui s'y fient n'auront que « le nom de la science sans la réalité ». En grec, le mot pour remède, *pharmakon*, veut aussi dire poison.
+### 3. L'échelle d'un secteur entier : l'aviation et la note FAA SAFO 13002
 
-Thamus avait raison sur le mécanisme et tort sur le bilan : l'écriture a affaibli la mémoire, et c'est pourtant elle qui a rendu possibles la philosophie, la science et ce blog. Un outil technique est toujours les deux à la fois. Ce qui décide n'est pas l'outil, c'est ce qu'on organise autour : la dose, le cadre, et ce qu'on continue d'apprendre à faire soi-même. Penser, dans ce sens, ce n'est pas produire des opinions : c'est prendre soin de ses propres capacités et de celles des autres.
+Si l'on veut savoir comment se termine une décennie de délégation confortable dans un métier complexe, l'aviation civile a déjà payé pour le savoir.
 
-Nietzsche dit la même chose avec les trois métamorphoses de l'esprit. Le chameau porte les valeurs qu'on lui a données ; le lion les refuse ; l'enfant seul crée, « un nouveau commencement, un jeu ». Le lion ne suffit jamais : dire non à l'idole ne fabrique rien. Et c'est là que Mack atterrissait sans le savoir : on ne devient pas sa version plus sage, on la fabrique. L'enfant de Nietzsche et l'ancien enfant de Mack sont la même figure.
+Le **4 janvier 2013**, la Federal Aviation Administration américaine a publié l'alerte de sécurité **SAFO 13002** (« Manual Flight Operations »). Son constat était limpide : à force de voler presque exclusivement sous pilote automatique, les équipages perdaient leurs réflexes de pilotage manuel — précisément le jour où l'automatisme décroche dans une situation anormale. La FAA a dû recommander officiellement aux compagnies d'imposer aux pilotes de **reprendre régulièrement les commandes à la main**, non parce que l'humain fait mieux dans les cas routiniers, mais parce qu'une compétence qu'on n'exerce plus disparaît.
 
-## À quoi ressemblerait la réussite
+| Échelle | Domaine observé | Source | Ce que produit la délégation confortable |
+| --- | --- | --- | --- |
+| **Individu** | Rédaction d'essais (54 participants) | MIT Media Lab (Kosmyna et al., 2025, EEG) | Engagement neuronal minimal, moindre mémorisation et appropriation du texte |
+| **Profession** | Coloscopie sans IA après usage IA (1 443 patients) | *The Lancet* (Budzyń et al., 2025) | ADR de 28,4 % → 22,4 % (**−21,1 %** relatif ; −60 lésions / 1 000 examens) |
+| **Industrie** | Pilotage commercial sous automatisation | FAA SAFO 13002 (4 janv. 2013) | Perte des réflexes manuels en situation dégradée ; obligation de pratique sans automate |
 
-Il existe déjà un secteur qui a pris ce problème au sérieux : l'aviation. Le pilote automatique vole mieux qu'un humain dans l'immense majorité des cas, et c'est justement le danger. Le 4 janvier 2013, l'administration américaine de l'aviation (FAA) a publié une alerte de sécurité, la SAFO 13002, qui demande aux compagnies de faire pratiquer le **pilotage manuel**, en ligne et en formation, parce que l'usage continu de l'automatisme dégrade la capacité à reprendre l'avion en main ; elle l'a renforcée en 2017. Personne n'y a proposé de retirer le pilote automatique. On a organisé la dose.
+## Les trois objections sérieuses : Turing, Andy Clark et l'histoire des outils
 
-Appliqué à l'IA, ça donne trois niveaux :
+Un texte honnête ne peut pas ignorer les contre-arguments les plus solides. Ma bibliothèque en contient au moins deux qui méritent d'être pris au sérieux.
 
-- **Pour moi.** Garder des tâches « en pilotage manuel » : écrire le premier jet sans assistant, résoudre un problème avant de demander la solution, vérifier qu'on sait encore faire ce qu'on délègue. *Fabricando fit faber* : c'est en forgeant qu'on devient forgeron, et on cesse de l'être quand on ne forge plus.
-- **Pour une profession.** Mesurer ce que les gens savent encore faire sans l'outil, comme l'étude polonaise l'a fait pour les endoscopistes, et prévoir des séances sans assistance, comme les heures de vol manuel.
-- **Pour une école.** Évaluer ce qui reste quand l'outil est retiré, pas seulement ce qui est produit quand il est là.
+La première vient d'**Alan Turing** (*Intelligent Machinery*, 1948) et d'**Andy Clark** (*Machine Intelligence*, 2012). Clark défend la thèse de l'**esprit étendu** : l'intelligence humaine n'a jamais été enfermée dans la boîte crânienne. Nous avons toujours pensé avec des carnets, des cartes, des abaques, des bibliothèques, des calculatrices. Perdre une habileté basse pour libérer de la bande passante vers un niveau supérieur n'est pas forcément une mutilation — c'est le mécanisme même du progrès technique. Quand les comptables ont abandonné le calcul mental pour le tableur, ils ont perdu en vitesse d'addition manuelle mais gagné en capacité d'analyse financière.
 
-## Points faibles
+La seconde objection porte sur **l'hétérogénéité des usages**. Günther Anders écrivait face à la télévision des années 1950 : un flux unidirectionnel où le spectateur est totalement passif. Une IA conversationnelle peut, au contraire, servir de contradicteur féroce si tu l'utilises pour attaquer tes propres arguments, vérifier une source ou débroussailler un domaine technique (j'ai détaillé cet usage sur l'école dans [Le retard n'est pas l'outil](/journal/le-retard-n-est-pas-l-outil/) et sur l'autonomie de la raison dans [Spinoza à l'épreuve de l'IA](/journal/spinoza-a-l-epreuve-de-l-ia/)).
 
-- **Les preuves sont jeunes.** L'étude du MIT est une prépublication sur 54 personnes ; l'étude polonaise est observationnelle, et une étude norvégienne ne retrouve pas l'effet. Le mécanisme de Smith est solide depuis 250 ans ; son ampleur avec l'IA n'est pas encore mesurée.
-- **Toute perte n'en est pas une.** Ne plus savoir calculer une racine carrée à la main n'a appauvri presque personne. Le modèle ne dit pas quelles capacités méritent d'être gardées ; c'est un choix, et il faut le faire explicitement.
-- **Le trône peut rester vide un moment.** Nietzsche décrit une tendance, pas une loi : des communautés ont vécu sans idole centrale. C'est rare, et ça demande un effort constant.
+Alors où est le problème ?
 
-## Ma conclusion
+Le problème n'est pas l'outil en soi. Le problème est la **nature de la faculté qu'on externalise**.
 
-La question à poser à une IA n'est pas « est-ce qu'elle a raison ». C'est : **est-ce que son usage me rend capable, ou est-ce qu'il me dispense d'être capable ?** Le *pharmakon* ne se juge pas dans l'outil, il se juge dans la dose.
+Externaliser le stockage d'un numéro de téléphone ou le calcul d'une racine carrée ne touche pas à ta capacité de juger si le résultat a du sens. Externaliser la lecture, la synthèse, le tri des sources et la formulation de ton propre jugement touche à l'organe même qui devrait **contrôler l'outil**. Si tu ne sais plus distinguer un bon raisonnement d'un texte lisse et plausible, tu ne peux même plus superviser la machine qui écrit pour toi. L'esprit étendu suppose qu'il reste un esprit au centre pour vérifier l'extension.
 
-Les adultes n'existent pas. Les idoles, elles, se remplacent toutes seules, et de plus en plus vite. Le seul geste qui reste disponible est celui de l'enfant : recommencer, sans permission, et à la main de temps en temps.
+## Pourquoi le « oui » silencieux est plus dur à combattre que la censure
+
+Revenons à la question du titre : pourquoi est-il si difficile de résister à cette tutelle ?
+
+Parce qu'elle ne ressemble pas à une privation. Elle ressemble à une récompense immédiate. Tu gagnes vingt minutes sur un rapport, tu évites l'angoisse de la page blanche, tu rends un texte plus propre que ton premier jet. L'atrophie, elle, est lente, indolore et invisible pendant des mois.
+
+Tacite l'avait observé sur la servitude politique dans la *Vie d'Agricola* (3) : *« Subit quippe etiam ipsius inertiae dulcedo, et invisa primo desidia postremo amatur »* — « La douceur même de l'inertie s'insinue en nous, et la paresse, d'abord odieuse, finit par être aimée. » C'est probablement la phrase la plus exacte sur ce que nous vivons avec l'IA en 2026.
+
+Horace donnait l'antidote minimal dans ses *Épîtres* (I, 2, 40) : *« Dimidium facti, qui coepit, habet : sapere aude »* — « Qui a commencé tient déjà la moitié de l'ouvrage : ose penser par toi-même. » Et Nietzsche, dans *Von der schenkenden Tugend* (3), résumait la seule posture qui échappe au dernier homme : *« On récompense mal un maître si l'on reste toujours un élève. »*
+
+En pratique, refuser le consentement passif à la tutelle ne veut pas dire vivre sans IA. Cela veut dire réintroduire volontairement des **zones de friction choisie** :
+
+1. **Des créneaux « vol manuel » dans les métiers critiques.** Exactement comme la FAA avec sa note SAFO 13002 : en médecine, en droit, en ingénierie, en rédaction, maintenir des pratiques régulières sans assistance pour que la compétence de base ne s'évapore pas.
+2. **Ne jamais déléguer le premier jet d'une conviction.** Utilise l'IA pour critiquer un texte que tu as d'abord formulé toi-même, jamais pour découvrir ce que tu penses (voir aussi [1 069 mots](/journal/1069-mots/)).
+3. **Évaluer la capacité à détecter l'erreur, pas la fluidité.** À l'école et à l'université, c'est l'oral contradictoire, la vérification de sources et la chasse aux raisonnements plausibles mais faux qui fabriquent des adultes — pas la production de dissertations propres.
+
+## Points faibles : ce que cette analyse laisse ouvert
+
+- **Des données encore jeunes.** L'étude du MIT (2025) est une prépublication sur 54 personnes, et l'étude polonaise de Budzyń (*The Lancet*, 2025) est observationnelle et contredite par une étude norvégienne de 2026. Présenter l'atrophie comme une loi universelle déjà démontrée partout serait malhonnête.
+- **Perte ou déplacement de compétence ?** Nous ne savons pas encore où se stabilisera l'équilibre entre facultés abandonnées et nouvelles compétences de supervision critique.
+- **L'écart entre débutants et experts.** Plusieurs travaux suggèrent que les débutants gagnent très vite en productivité apparente avec une IA tout en risquant de ne jamais construire les fondations mentales qui permettent de repérer ses erreurs.
 
 ## Deux tests pour plus tard
 
 À relire le 31 décembre 2027 :
 
-1. **Une étude randomisée publiée dans une revue à comité de lecture montre une baisse mesurée d'une compétence professionnelle après usage régulier d'une IA, dans un domaine autre que l'endoscopie : 65 %.** Les chercheurs cherchent activement cet effet et les outils sont partout ; le principal obstacle est le temps qu'il faut pour suivre des professionnels sur plusieurs mois.
+1. **Une étude randomisée publiée dans une revue à comité de lecture montre une baisse mesurée d'une compétence professionnelle après usage régulier d'une IA, dans un domaine autre que l'endoscopie : 65 %.** Les chercheurs cherchent activement cet effet et les outils sont partout ; le principal obstacle est le temps nécessaire pour suivre des professionnels sur plusieurs mois.
 2. **Une autorité de santé ou une société savante européenne recommande officiellement des pratiques sans IA pour maintenir les compétences, comme la FAA pour le pilotage manuel : 25 %.** L'aviation a mis des décennies d'accidents à en arriver là ; la médecine commence à peine à mesurer.
 
 ---
 
-**Sources**
+## Sources
 
-- George Mack, « The Adults Don't Exist », 16 juin 2026 : [essays.highagency.com](https://essays.highagency.com/p/adults-dont-exist)
-- Friedrich Nietzsche, *Also sprach Zarathustra* (prologue, 5 ; « Von den drei Verwandlungen » ; « Vom neuen Götzen » ; « Von der schenkenden Tugend », 3), texte allemand dans ma bibliothèque.
-- Adam Smith, *An Inquiry into the Nature and Causes of the Wealth of Nations*, 1776, livre V, chapitre 1, texte anglais dans ma bibliothèque.
-- Karl Marx, *Le Capital*, livre I, 1867, traduction française dans ma bibliothèque (chapitre sur la grande industrie ; citation d'Horace, *Satires* I, 1).
-- Platon, *Phèdre*, 274e-275b, traduction française dans ma bibliothèque.
-- Alain Rey et Sophie Chantreau, *Dictionnaire des expressions et locutions* (« Fabricando fit faber »), dans ma bibliothèque.
-- Nataliya Kosmyna et collègues, « Your Brain on ChatGPT », MIT Media Lab, prépublication, juin 2025 : [arxiv.org](https://arxiv.org/abs/2506.08872)
-- Krzysztof Budzyń et collègues, « Endoscopist deskilling after exposure to artificial intelligence in colonoscopy », *The Lancet Gastroenterology & Hepatology*, 2025 : [wrap.warwick.ac.uk](https://wrap.warwick.ac.uk/id/eprint/191005)
-- FAA, SAFO 13002, « Manual Flight Operations », 4 janvier 2013 : [faa.gov](https://www.faa.gov/sites/faa.gov/files/other_visit/aviation_industry/airline_operators/airline_safety/SAFO13002.pdf)
+**Bibliothèque personnelle (`savoir-vids&books`) :**
+- Friedrich Nietzsche, *Also sprach Zarathustra* (1885) : prologue 5 (*der letzte Mensch*), *Von den drei Verwandlungen*, *Vom neuen Götzen*, *Von der schenkenden Tugend*, 3.
+- Günther Anders, *Die Antiquiertheit des Menschen*, tome 1 (1956, éd. 2002) : *Über prometheische Scham* et le décalage prométhéen.
+- Alan Turing, *Intelligent Machinery* (1948).
+- Andy Clark, *Machine Intelligence* (2012).
+- Platon, *Phèdre*, 274e–275b (le mythe de Theuth et Thamus).
+
+**Sources primaires :**
+- George Mack, « The Adults Don't Exist », 16 juin 2026 : `essays.highagency.com`.
+- Nataliya Kosmyna et al. (MIT Media Lab), prépublication 2025 sur l'activité EEG lors de la rédaction d'essais avec et sans LLM (54 participants).
+- Krzysztof Budzyń et al., « Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study », *The Lancet Gastroenterology & Hepatology*, août/octobre 2025 (1 443 patients, ADR de 28,4 % à 22,4 %).
+- Federal Aviation Administration (FAA), Safety Alert for Operators SAFO 13002, « Manual Flight Operations », 4 janvier 2013.
+- Citations latines : Sénèque, *Epistulae morales ad Lucilium*, XXXIII, 7 ; Horace, *Epistulae*, I, 2, 40 ; Tacite, *Agricola*, 3.

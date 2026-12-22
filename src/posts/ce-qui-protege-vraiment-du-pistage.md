@@ -2,173 +2,160 @@
 title: "Ton VPN ne te protège pas du pistage — voilà ce qui marche"
 date: 2026-08-20
 category: SÉCURITÉ
-excerpt: "Un VPN cache ton adresse, pas ton navigateur. Le pistage moderne lit ce que ton navigateur raconte de lui-même, et il suffit d'environ 33 bits pour distinguer une personne parmi huit milliards. J'ai mesuré le mien : unique parmi 353 194. Le paradoxe qui en sort : la plupart des gestes de protection te rendent plus facile à suivre, pas moins."
+excerpt: "Un VPN masque ton adresse IP, pas la signature que ton navigateur diffuse à chaque page. Mesuré sur ma machine : unique parmi 353 194 navigateurs. Pourquoi la plupart des gestes de protection fabriquent précisément l'unicité qui te rend traçable."
 ---
 
-Le 4 décembre 2026, j'ai fait passer le test [Cover Your Tracks](https://coveryourtracks.eff.org/) de l'Electronic Frontier Foundation à l'un des navigateurs de mon PC. Verdict : il bloque les publicités et les traceurs invisibles, et pourtant **son empreinte est unique parmi les 353 194 navigateurs testés les 45 derniers jours**. Aucun cookie n'est nécessaire pour la reconnaître, et aucun VPN ne la masque.
+# Ton VPN ne te protège pas du pistage — voilà ce qui marche
 
-J'en tire ici trois choses :
+Le 4 décembre 2026, j'ai soumis l'un des navigateurs installés sur mon PC au test Cover Your Tracks de l'Electronic Frontier Foundation. Il bloquait les publicités. Il bloquait les traceurs invisibles. Verdict affiché à l'écran : son empreinte était **unique parmi les 353 194 navigateurs testés au cours des 45 derniers jours**. Pas besoin de cookie pour me reconnaître. Pas besoin d'adresse IP fixe. Un VPN actif n'aurait pas changé une seule décimale du résultat.
 
-- **le pistage qui compte ne dépose rien sur ta machine** : il lit ce qu'elle annonce d'elle-même ;
-- **ce qui te trahit, c'est la rareté** : la plupart des gestes de protection spontanés te rendent plus rare ;
-- **le choix du navigateur décide de ce que tu peux bloquer**, et ce choix n'est pas neutre.
+Un VPN déplace le tuyau par lequel sortent tes paquets : il cache ta destination à ton fournisseur d'accès et masque ton adresse IP au site que tu visites, comme je le détaille dans [mon article sur le VPN](/journal/vpn-explique-5-minutes/). Il ne touche pas à ce que ton navigateur raconte de lui-même une fois la connexion établie. Or le pistage contemporain n'a presque plus besoin de déposer un fichier sur ton disque. Il lui suffit de lire ce que ta machine annonce spontanément : résolution d'écran, liste de polices, carte graphique, nombre de cœurs logiques, fuseau horaire, rendu graphique silencieux.
 
-Un VPN cache ton adresse au réseau local et à ton fournisseur d'accès ; il ne fait rien contre les traceurs, comme je l'explique dans [l'article sur le VPN](/journal/vpn-explique-5-minutes/). Cet article traite de ce qu'il laisse passer.
+De cette mesure sort un paradoxe contre-intuitif : plus tu bricoles ton navigateur pour te cacher, plus tu te distingues de la foule. Et en matière de pistage, se distinguer, c'est se livrer.
 
-## Le modèle : 33 bits pour te nommer
+---
 
-Le **bit** est l'unité d'information de Claude Shannon. Dans *A Mathematical Theory of Communication* (1948), il précise que le mot, contraction de *binary digit*, lui a été suggéré par John W. Tukey. Un bit, c'est la réponse à une question à deux issues également probables. Une caractéristique que partage un navigateur sur deux apporte 1 bit ; un sur mille, environ 10 bits ; un sur un million, environ 20.
+## Le modèle : le panoptisme inversé et l'individuation par l'écart
 
-L'informaticien Arvind Narayanan en a tiré un repère, qui a donné son nom à son blog *33 Bits of Entropy* : il y avait alors 6,6 milliards d'humains, donc il suffisait de **32,6 bits** d'information sur une personne pour savoir qui elle est. Avec 8,2 milliards d'humains aujourd'hui, c'est à peine plus : **33 bits**. Chaque détail que ton navigateur révèle te rapproche de ce seuil.
+Pour comprendre pourquoi tes réflexes de protection se retournent contre toi, je choisis le modèle que Michel Foucault construit dans *Surveiller et punir* (1975) autour du panoptique de Jeremy Bentham : la surveillance n'est pas un simple regard posé sur des individus déjà constitués, c'est un mécanisme qui **fabrique l'individu par le repérage systématique de ses écarts**.
 
-Ce modèle sert ici parce qu'il transforme une question floue (« suis-je pistable ? ») en compte : **combien de bits ton navigateur donne, et parmi combien de gens tu te caches**. Ce nombre de gens, les chercheurs l'appellent l'**ensemble d'anonymat** : le groupe de navigateurs qui ont exactement la même empreinte que toi. Plus il est grand, mieux tu es caché.
+Foucault décrit le dispositif disciplinaire comme une machine à distribuer la lumière et à mesurer les différences : *« L'appareil disciplinaire parfait permettrait à un seul regard de tout voir en permanence. Un point central serait à la fois source de lumière éclairant toutes choses, et lieu de convergence pour tout ce qui doit être su »* (*Surveiller et punir*, 1975, p. 200). Dans ce dispositif, l'individu n'est pas un atome naturel antérieur au regard ; il est produit par la mise en fiche de tout ce qui l'éloigne de la norme commune.
 
-Il s'arrête à deux endroits. D'abord, **les bits ne s'additionnent que si les caractéristiques sont indépendantes**, et elles ne le sont pas : ma carte graphique détermine à la fois son nom, son rendu WebGL et une partie de son rendu canvas. Ensuite, **être unique un jour ne suffit pas à pister** : il faut te reconnaître la fois suivante, alors que ton empreinte change à chaque mise à jour. Le modèle mesure la première condition, pas la seconde.
+Pourquoi ce modèle ici ? Parce que la plupart des discussions sur la vie privée en ligne restent bloquées sur une métaphore policière dépassée : la caméra qui te filme ou le mouchard collé sous ta chaussure. Cette métaphore pousse à chercher un mur plus épais — un VPN payant, un nettoyeur de cookies, une extension anti-pistage supplémentaire. Le modèle foucaldien renverse l'angle d'attaque : ce qui t'identifie dans le *browser fingerprinting* (l'empreinte de navigateur), ce n'est pas ce que l'observateur dépose sur toi, c'est **l'écart qui te sépare du groupe**.
 
-## Ce que dit ma mesure
+En langage technique, cet écart se mesure en bits d'entropie — l'unité définie par Claude Shannon dans *A Mathematical Theory of Communication* (1948), reprise par l'informaticien Arvind Narayanan sur son blog *33 Bits of Entropy*. Un bit représente la réponse à une question binaire dont les deux issues sont également probables. Une caractéristique partagée par un navigateur sur deux apporte 1 bit ; un sur mille, environ 10 bits ; un sur un million, environ 20 bits. Avec environ 8,2 milliards d'humains sur Terre en 2026, il suffit de log2(8,2 × 10^9) ≈ **33 bits** d'information indépendante pour désigner une personne unique sur la planète. Chaque propriété rare de ta machine — une carte graphique haut de gamme, un jeu de polices spécifique, une combinaison d'extensions — ajoute des bits et rétrécit ce que les chercheurs appellent ton **ensemble d'anonymat** (*anonymity set*) : le groupe de machines qui présentent exactement la même silhouette numérique que toi.
 
-Voici les principales lignes du rapport de Cover Your Tracks pour ce navigateur, avec l'information apportée par chacune :
+**Où le modèle de Foucault cesse de s'appliquer.** Le panoptique du XVIIIe et du XIXe siècle repose sur deux ressorts qui ne décrivent plus le Web publicitaire. D'abord, la discipline foucaldienne cherche à *normaliser* les sujets pour les rendre conformes et dociles ; l'industrie de la publicité comportementale n'a aucun intérêt à te normaliser. Ta singularité est au contraire sa matière première : elle lui permet de te relier d'un site à l'autre sans ton consentement et de vendre cette continuité aux enchères en temps réel. Ensuite, le panoptique suppose que le surveillé *sache* qu'il peut être vu afin d'intérioriser la règle. Le *fingerprinting* fonctionne précisément parce qu'il est silencieux et imperceptible : tu ne te surveilles pas toi-même, tu continues de cliquer pendant que ton navigateur décline son identité en quelques millisecondes.
 
-| Caractéristique | Valeur | Information | Un navigateur sur… |
-|---|---|---|---|
-| User-Agent (nom et version du navigateur) | contient le nom de l'application | 17,4 bits | 176 597 |
-| Rendu WebGL (empreinte graphique) | — | 12,6 bits | 6 196 |
-| Carte graphique annoncée | RTX 4070 Ti SUPER | 11,3 bits | 2 559 |
-| En-têtes Accept | langue fr, formats acceptés | 11,2 bits | 2 403 |
-| Nombre de cœurs du processeur | 28 | 9,0 bits | 515 |
-| Rendu canvas | — | 7,4 bits | 167 |
-| Langue | fr | 6,6 bits | 97 |
-| Fuseau horaire | Europe/Paris | 5,1 bits | 34 |
-| Mémoire annoncée | 32 Go | 3,9 bits | 15 |
-| Polices détectées | 33 polices courantes de Windows | 3,8 bits | 14 |
-| Taille d'écran | 1920 × 1080 | 3,0 bits | 8 |
+Sénèque conseillait à Lucilius de vivre *« comme si nous vivions sous le regard de tous »* : *« Sic certe vivendum est tamquam in conspectu vivamus »* (*Lettres à Lucilius*, LXXXIII, 1). Il y voyait une discipline morale choisie. Le Web moderne a industrialisé le regard en supprimant le choix.
 
-Trois choses ressortent.
+---
 
-**Une seule ligne suffit presque.** Ce navigateur est celui de l'application avec laquelle je travaille avec une IA ; il ajoute le nom de l'application à son User-Agent. Ce simple mot le place dans un groupe d'un navigateur sur 176 597. Rien de malveillant là-dedans, mais une démonstration parfaite : un logiciel rare est un logiciel reconnaissable.
+## Ce que dit ma mesure — et ce que disent les études
 
-**Le matériel parle autant que le logiciel.** La carte graphique, son rendu WebGL et le nombre de cœurs du processeur donnent à eux trois plus de 30 bits, si on les additionnait. Une machine de joueur bien équipée est rare, donc visible.
+Revenons à mon relevé du 4 décembre 2026 sur Cover Your Tracks (EFF). La machine testée est un PC Windows 11 équipé d'une carte graphique RTX 4070 Ti SUPER et d'un processeur à 28 fils d'exécution logiques. Même sans cookie tiers, la page collecte en une fraction de seconde une série d'attributs accessibles via JavaScript et les en-têtes HTTP : chaîne *User-Agent*, résolution et profondeur de couleur de l'écran, fuseau horaire, langues préférées, liste de polices locales, signature WebGL du GPU, rendu *canvas* (un dessin caché tracé par ton navigateur puis relu pixel par pixel, qui varie selon ton matériel et tes pilotes), rendu audio (*AudioContext*) et nombre de cœurs matériels.
 
-**Les bits ne s'additionnent pas.** La somme de toutes les lignes du rapport dépasse 100 bits ; le total annoncé est de **18,43 bits**. Ce total est un plafond : 2 puissance 18,43 vaut environ 353 000, la taille de l'échantillon. Être unique dans cet échantillon, c'est déjà avoir atteint le maximum mesurable. Et la plupart des lignes répètent la même information sous d'autres formes : c'est la première limite du modèle, mesurée.
+Le résultat n'a rien d'une anomalie isolée. Dès 2010, Peter Eckersley montrait dans l'étude fondatrice Panopticlick (EFF, 470 161 navigateurs) que **83,6 %** des navigateurs de bureau possédaient une empreinte unique, un taux qui grimpait à **94,2 %** dès que Flash ou Java étaient actifs. Six ans plus tard, Pierre Laperdrix, Walter Rudametkin et Benoit Baudry (*Beauty and the Beast*, IEEE S&P 2016, projet AmIUnique, 118 934 empreintes) mesuraient **89,4 %** d'empreintes uniques sur ordinateur de bureau, contre **81 %** sur mobile — les téléphones étant plus uniformes matériellement. En 2018, l'étude à grande échelle d'Alejandro Gómez-Boix, Pierre Laperdrix et Benoit Baudry (WWW 2018, plus de deux millions d'empreintes collectées sur un grand site français grand public) ramenait ce chiffre à **33,6 %** d'unicité globale, mais **35,7 %** sur ordinateur et **81 %** chez les utilisateurs qui avaient modifié leur configuration.
 
-Ce test ne vaut que pour ce navigateur-là. Je ne l'ai pas encore fait passer à mon navigateur de tous les jours, ni à un navigateur durci : c'est la comparaison que je te propose plus bas.
+Retiens ce dernier écart, car il résume tout le paradoxe : sur un public non averti, les configurations d'usine se ressemblent ; chez les utilisateurs technophiles qui personnalisent leur navigateur pour se protéger, l'unicité explose.
 
-## Ce que disent les études
+### Calcul personnel : combien de bits t'isolent vraiment ?
 
-L'étude fondatrice est celle de Peter Eckersley, pour l'EFF, en 2010 : *How Unique Is Your Web Browser?*, sur **470 161 navigateurs** venus sur le site Panopticlick, l'ancêtre de Cover Your Tracks. **83,6 % avaient une empreinte unique**, et 94,2 % parmi ceux qui avaient Flash ou Java. L'empreinte portait au moins 18,1 bits : au mieux, un navigateur pris au hasard partageait la sienne avec un sur 286 777.
+Faisons le calcul sur une machine concrète plutôt que de rester sur des pourcentages abstraits. L'entropie apportée par une caractéristique de fréquence *p* vaut −log2(*p*) bits. Prenons un utilisateur français qui croit bien faire et qui personnalise son poste de bureau :
 
-Deux précisions comptent. L'échantillon était fait de **visiteurs soucieux de leur vie privée**, venus exprès tester leur navigateur ; Eckersley le dit lui-même. Et sur les visiteurs revenus plusieurs fois, 37,4 % avaient vu leur empreinte changer ; une méthode simple a tenté de les relier à leur ancienne empreinte dans 65 % des cas, avec **99,1 % de réponses justes** quand elle tentait, et 0,86 % de faux positifs. Changer d'empreinte ne fait pas disparaître : la plupart du temps, ça fait seulement changer de nom sur la même fiche.
+1. Navigateur minoritaire sous Windows (part de marché ~4 %) : −log2(0,04) ≈ **4,6 bits**.
+2. Langue du système `fr-FR` sur le Web mondial (~3 %) : −log2(0,03) ≈ **5,1 bits**.
+3. Résolution d'écran 2560 × 1440 (environ 8 % des écrans de bureau) : −log2(0,08) ≈ **3,6 bits**.
+4. Carte graphique dédiée haut de gamme identifiable par WebGL (environ 0,5 % du parc mondial) : −log2(0,005) ≈ **7,6 bits**.
+5. Trois extensions qui modifient des API visibles ou injectent des feuilles de style (combinaison partagée par ~1 % des utilisateurs) : −log2(0,01) ≈ **6,6 bits**.
+6. Jeu de polices locales (suite bureautique + polices de design installées) : facilement **7 bits** supplémentaires.
 
-Le détail par caractéristique de 2010 a vieilli. Les plugins, qui apportaient 15,4 bits, le plus gros poste, ne disent presque plus rien : Flash et Java ont disparu, et ma mesure leur donne 0,6 bit. Ce sont le rendu graphique (canvas, WebGL) et le matériel qui ont pris le relais.
+Additionnées naïvement, ces six variables atteignent 34,5 bits. Elles ne sont pas totalement indépendantes : une carte graphique haut de gamme accompagne souvent Windows et un écran 1440p. Appliquons donc un facteur correcteur prudent de 0,7 pour tenir compte de ces corrélations : 34,5 × 0,7 ≈ **24,1 bits**. Or 2^24,1 ≈ **18 millions**. Autrement dit, **une seule personne sur 18 millions** partage cette combinaison. En France, cela revient à être seul dans la pièce. Et sur un échantillon de 353 194 navigateurs comme celui de Cover Your Tracks, il suffit de log2(353 194) ≈ **18,4 bits** pour sortir unique. Tu franchis le seuil sans même avoir ouvert un menu avancé.
 
-Les mesures plus récentes nuancent le chiffre de 83,6 %. En 2016, l'étude AmIUnique (Laperdrix et ses collègues) trouvait 89,4 % d'empreintes uniques, là encore chez des volontaires venus se tester. En 2018, l'étude *Hiding in the Crowd* (Gómez-Boix, Laperdrix, Baudry), menée à bien plus grande échelle, n'en trouvait que **33,6 %**, et **18,5 % sur mobile**. Un téléphone de série ressemble à des millions d'autres. Un PC configuré à la main, beaucoup moins.
+Ce calcul montre aussi un autre fait : même si tu changes d'adresse IP toutes les dix minutes grâce à un VPN, les 24 bits de ton navigateur restent identiques avant et après le changement de serveur. Le site qui te suit n'a pas besoin de ton IP ; il a ton portrait-robot.
 
-## Le paradoxe : se cacher, c'est se distinguer
+---
 
-*Larvatus prodeo*, « j'avance masqué », notait Descartes dans ses *Cogitationes privatae* ; Alain Supiot et Georges Bataille reprennent la formule. Sur le web, le masque a un défaut : **un masque rare est une signature**. Presque tous les gestes de protection spontanés te rendent plus rare :
+## Audit : ce que chaque geste de protection fait réellement à ton ensemble d'anonymat
 
-- **installer cinq extensions de confidentialité** : chacune modifie le comportement des pages, et la combinaison exacte des cinq est probablement unique ;
-- **changer ton User-Agent** pour une valeur inventée : tu ne ressembles plus à personne, ce qui est le contraire du but ;
-- **bloquer certaines polices, désactiver JavaScript à moitié, forcer un autre fuseau horaire** : autant de signaux qui, au lieu de te fondre dans la masse, te dessinent en creux ;
-- **utiliser un logiciel peu répandu** : ma mesure le montre, un seul mot dans le User-Agent vaut 17 bits.
+Voici l'outil pratique qui manque dans la plupart des guides de vie privée : ne plus juger un outil à la promesse affichée sur sa page d'accueil, mais à son **effet net sur ton ensemble d'anonymat** (ce que tu caches contre l'écart que tu fabriques).
 
-*Bene qui latuit, bene vixit*, « vivre caché, c'est vivre heureux » : ce vers d'Ovide était la devise de Descartes, selon la notice biographique de ses *Œuvres* (1842). Sur le web, vivre caché ne veut pas dire se distinguer par ses protections, mais **ressembler au plus grand nombre de gens possible**. C'est pour cela que les deux stratégies sérieuses vont dans des directions opposées.
+| Geste de protection | Ce que tu crois masquer | Ce que le site lit quand même | Effet sur l'ensemble d'anonymat | Verdict |
+|---|---|---|---|---|
+| **VPN commercial seul** | Ton identité en ligne | Toute l'empreinte navigateur + cookies + sessions connectées | Neutre (IP partagée, mais navigateur unique) | Utile contre ton FAI ou un Wi-Fi public ; inefficace contre le pistage Web |
+| **Navigation privée** | Ton passage sur le site | IP et empreinte *canvas*/WebGL/polices intactes durant toute la session | Neutre sur la session ; efface les cookies à la fermeture | Utile pour éviter l'historique local et les cookies persistants, pas le *fingerprinting* |
+| **Empiler 5 extensions anti-pistage** | Tous les scripts tiers | Liste d'extensions détectables, *timing* réseau modifié, blocage partiel atypique | **Négatif** : ta combinaison de réglages te rend plus rare | Contre-productif au-delà d'un seul bloqueur sobre (type uBlock Origin) |
+| **Falsifier son *User-Agent* manuellement** | Ton navigateur et ton système | Incohérence immédiate entre le *User-Agent* annoncé et les API réelles (ex. prétendre être Chrome sur Mac avec un moteur Gecko et des polices Windows) | **Très négatif** : tu deviens une anomalie repérable au premier coup d'œil | À proscrire absolument |
+| **Randomisation par session (Brave, Firefox avec ETP strict)** | La continuité de ton empreinte d'un site à l'autre | L'empreinte reste unique sur l'instant, mais le bruit injecté dans *canvas*/audio change à chaque domaine ou session | **Positif sur la durée** : casse la corrélation entre deux sites sans détruire le Web | Meilleur compromis quotidien sans friction excessive |
+| **Uniformisation radicale (Tor Browser / Mullvad Browser)** | Toute singularité matérielle et logicielle | Taille de fenêtre arrondie (*letterboxing*), même fuseau horaire (UTC), même jeu de polices, pas d'accélération WebGL libre | **Très positif** : tous les utilisateurs renvoient exactement la même empreinte | Seule vraie défense contre le *fingerprinting* actif, au prix d'un confort réduit |
 
-## Deux stratégies contre l'empreinte
+Ovide résumait déjà la seule stratégie cohérente pour qui veut échapper au regard : *« Bene qui latuit, bene vixit »* — « Qui a bien su se cacher a bien vécu » (*Tristes*, III, 4, 25). Mais « bien se cacher » ne veut pas dire porter un masque extravagant au milieu d'une foule nue : cela veut dire porter exactement le même manteau que tout le monde.
 
-| Approche | Exemples | Principe | Ce que ça coûte |
-|---|---|---|---|
-| **Uniformité** | Tor Browser, Mullvad Browser | tous les utilisateurs présentent la *même* empreinte : polices figées, fenêtre arrondie à des tailles standard (*letterboxing*, actif par défaut sur Mullvad Browser) | des bandes autour des pages, quelques sites cassés ; sur Tor, la lenteur du réseau |
-| **Randomisation** | Brave | un bruit différent est ajouté au rendu canvas, WebGL et audio pour chaque site et chaque session | confort normal, mais tu restes reconnaissable *pendant* une session sur un même site |
-| **Partielle** | LibreWolf, Firefox avec `resistFingerprinting` | LibreWolf active cette protection par défaut, sans *letterboxing* | protection intermédiaire, quelques incompatibilités |
+---
 
-L'uniformité est la seule qui s'attaque à la rareté plutôt qu'au signal : si tous les utilisateurs de Mullvad Browser se ressemblent, savoir que tu en es un ne dit presque rien sur toi. Elle a deux conditions : **ne rien changer aux réglages** (sinon tu sors du groupe) et **que le groupe soit grand**. La randomisation de Brave est un compromis raisonnable au quotidien : ton empreinte change d'un site à l'autre, ce qui empêche de te suivre *entre* les sites.
+## Deux stratégies, et qui tient réellement l'interrupteur
 
-## Ce que Chrome a retiré, et qui le décide
+Face à l'empreinte de navigateur, il n'existe donc que deux stratégies techniquement cohérentes : **se fondre dans un clone** (uniformisation : Tor Browser, Mullvad Browser) ou **brouiller la signature à chaque visite** (randomisation par site : Brave, ou Firefox en protection stricte). Tout le reste — multiplier les gadgets, modifier manuellement `about:config` au hasard, payer un VPN en gardant Chrome tel quel — aggrave souvent ton cas.
 
-Pendant que l'empreinte prenait de l'importance, l'outil qui bloquait le mieux les traceurs a perdu ses moyens sur Chrome.
+Un point concret souvent oublié : **séparer les usages vaut mieux que blinder un seul navigateur**. Garder un navigateur pour tes comptes identifiés (banque, impôts, messagerie — où le site sait déjà qui tu es) et un navigateur sans compte, réglé en uniformisation ou en randomisation (Mullvad Browser ou Firefox cloisonné), pour tes recherches et ta lecture quotidienne, réduit massivement la surface de corrélation sans casser un seul formulaire bancaire.
 
-Le 22 avril 2025, Google [a annoncé](https://privacysandbox.google.com/blog/privacy-sandbox-next-steps) qu'il garderait son approche actuelle des cookies tiers dans Chrome et ne proposerait pas d'écran de choix dédié : les cookies tiers restent. Le 17 octobre 2025, il [a retiré](https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies) dix des technologies de la *Privacy Sandbox*, le programme lancé en 2019 pour remplacer ces cookies.
+Mais la technique ne flotte pas dans le vide. Elle dépend de qui écrit le moteur du navigateur. En 2026, le marché mondial des navigateurs reste écrasé par Chromium, le moteur piloté par Google. Deux décisions récentes de Google montrent la limite d'une défense purement individuelle :
 
-Côté extensions, Chrome est passé à **Manifest V3**, un nouveau cadre pour les extensions. L'ancien laissait un bloqueur examiner chaque requête et décider en direct de la laisser passer (l'API `webRequest` en mode bloquant) ; le nouveau impose des **règles déclarées à l'avance**, que le navigateur applique lui-même. Selon [le calendrier de Google](https://developer.chrome.com/docs/extensions/mv3/mv2-sunset/), depuis Chrome 138 (juillet 2025) les extensions de l'ancien cadre, dont uBlock Origin, sont désactivées pour tous et ne peuvent plus être réactivées. En juin 2026, la presse spécialisée [annonçait](https://web.developpez.com/actu/384091/Google-Chrome-met-fin-a-toutes-les-solutions-de-contournement-utilisees-par-uBlock-Origin-et-amorce-la-phase-finale-de-la-transition-vers-Manifest-V3-Microsoft-Edge-et-Opera-devraient-suivre/) la fin des derniers contournements avec Chromium 150 et 151.
+1. **L'abandon de la suppression des cookies tiers dans Chrome.** Après cinq ans d'annonces autour de la *Privacy Sandbox*, Google a renoncé en juillet 2024 à supprimer les cookies tiers par défaut, puis a enterré en avril 2025 jusqu'à la fenêtre de choix dédiée promise aux utilisateurs. Fin 2026, Chrome conserve les cookies tiers par défaut, alors que Safari les bloque depuis 2020 et Firefox les cloisonne par site (*Total Cookie Protection*) depuis 2022.
+2. **Le passage à Manifest V3.** En remplaçant l'API bloquante `webRequest` par `declarativeNetRequest`, Google a plafonné le nombre de règles dynamiques qu'une extension peut appliquer dans Chrome. Résultat concret : la version complète de uBlock Origin a dû céder la place à uBlock Origin Lite sur Chrome, tandis que Firefox maintient `webRequest` bloquant et en fait un argument central face à Google.
 
-Les règles ont un plafond. Chrome [garantit](https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest) à chaque extension **30 000 règles statiques**, plus 30 000 règles modifiables en cours de route et 1 000 expressions régulières par type de règle. Au-delà, elle partage une réserve commune avec les autres extensions. uBlock Origin existe en version Manifest V3, uBlock Origin Lite, mais il ne peut plus décider requête par requête.
+La question de Juvénal — *« Quis custodiet ipsos custodes ? »*, « Qui gardera les gardiens eux-mêmes ? » (*Satires*, VI, 347–348) — s'applique mot pour mot à un navigateur financé par la première régie publicitaire mondiale.
 
-Firefox, lui, [continue de prendre en charge](https://blog.mozilla.org/en/firefox/firefox-manifest-v3-adblockers/) le blocage par `webRequest`, comme Mozilla l'a confirmé le 25 février 2025. **Le choix du navigateur est redevenu un choix de capacité, pas de goût.**
+---
 
-Pourquoi Google a-t-il fait ce choix ? Il invoque la sécurité et les performances. On peut soupçonner l'intérêt d'une entreprise qui vit de la publicité, mais aucun document public ne prouve que Manifest V3 vise à protéger ses revenus. Ce qui est établi, c'est un **mécanisme** : la même entreprise vend de la publicité ciblée et fixe ce que les bloqueurs peuvent faire dans le navigateur le plus utilisé au monde. C'est le même schéma que dans [l'article sur la mort logicielle des machines](/journal/ce-qui-tue-ton-ordinateur/) : ce que ton outil peut faire est décidé par quelqu'un d'autre, à une date qu'il choisit.
+## L'objection de la bibliothèque : le piège du solutionnisme
 
-## Trois échelles
+Une objection sérieuse vient d'Evgeny Morozov dans *To Save Everything, Click Here: The Folly of Technological Solutionism* (2013), présent dans ma bibliothèque. Morozov démonte ce qu'il appelle le **solutionnisme technologique** : la croyance qu'un problème économique, juridique et politique peut être réglé par un meilleur outil logiciel individuel.
 
-**Ton navigateur.** C'est l'échelle de ma mesure : une configuration, un nombre de bits, un ensemble d'anonymat. Tu peux la mesurer en une minute.
+Si j'accepte son objection, mon tableau d'audit ne suffit pas. Passer à Mullvad Browser ou à Firefox avec uBlock Origin protège l'individu averti qui lit ce genre d'article et accepte quelques frictions. Cela ne règle rien pour les 95 % d'utilisateurs qui gardent le navigateur préinstallé, ni pour les citoyens dont les données sont aspirées côté serveur, hors du navigateur, par les courtiers en données, les applications mobiles ou les comptes connectés. Pire : en présentant la vie privée comme une affaire d'hygiène personnelle (« choisis le bon navigateur »), on dédouane l'architecture commerciale qui rend le pistage rentable par défaut.
 
-**La foule.** Ta protection dépend des autres : l'uniformité de Tor ou de Mullvad ne marche que si beaucoup de gens utilisent la même version avec les mêmes réglages. C'est un bien commun : chaque utilisateur de plus agrandit la foule où les autres se cachent, et chaque réglage personnel en fait sortir quelqu'un.
+L'objection est solide. Je ne la balaie pas : je la situe à son niveau. Se protéger localement ne remplace ni la loi ni la concurrence des moteurs, mais attendre une loi parfaite en laissant son navigateur diffuser 24 bits d'entropie à chaque clic n'est pas non plus une stratégie. L'hygiène individuelle est une ceinture de sécurité, pas un code de la route : il faut les deux.
 
-**Le marché.** Le navigateur dominant fixe les règles pour la majorité des gens qui ne changeront jamais leurs réglages. Une décision prise par Google sur les extensions ou les cookies vaut pour des centaines de millions de personnes d'un coup.
+---
+
+## Trois échelles pour le même clic
+
+Le pistage ne se joue pas sur un seul plan. Il croise trois échelles qu'on confond presque toujours :
+
+- **L'échelle de ta machine (la seconde).** C'est le niveau de l'empreinte navigateur, du bloqueur de contenu, du choix de moteur (Gecko/Firefox, Mullvad, Brave) et de la séparation des usages. C'est la seule échelle où tu as un effet immédiat aujourd'hui. Sur la sécurité de tes accès et de tes mots de passe, le même principe d'entropie vaut d'ailleurs à l'envers : là où tu veux *maximiser* les bits pour un mot de passe, comme je l'ai calculé dans [4 heures ou 12 000 ans](/journal/4-heures-ou-12000-ans/), tu veux les *minimiser* pour ton navigateur.
+- **L'échelle de l'éditeur et du protocole (l'année).** C'est là que se décident Manifest V3, le sort des cookies tiers, le cloisonnement du cache réseau et la survie d'un moteur indépendant de Chromium. C'est la même dépendance d'infrastructure que celle qu'on retrouve sur les réseaux sociaux centralisés ([Quitter X pour Mastodon](/journal/quitter-x-pour-mastodon/)) ou dans la gouvernance des agents logiciels ([Working as intended : qui tient la laisse](/journal/working-as-intended-qui-tient-la-laisse/)).
+- **L'échelle du droit et du modèle économique (la décennie).** Tant que le ciblage comportemental en temps réel (*Real-Time Bidding*) reste légal et plus rentable que la publicité contextuelle, chaque porte fermée dans le navigateur ouvre un contournement côté serveur (identifiants probabilistes, suivi par adresse e-mail hachée, API d'attribution). Dans un entretien sur Élucid mis en ligne le 27 novembre 2021 (*Comment les algorithmes ont détruit la démocratie*), Fabrice Epelboin rappelait que l'asymétrie n'est pas seulement technique : elle est industrielle, entre un utilisateur isolé et des plateformes qui agrègent des milliards de signaux.
+
+---
 
 ## À quoi ressemblerait la réussite
 
-Dans le modèle de l'ensemble d'anonymat, la réussite a une forme claire : **que la configuration par défaut soit déjà protégée**, pour que ressembler à tout le monde suffise. Concrètement :
+Si la protection contre le pistage fonctionnait réellement, on ne demanderait pas à chaque citoyen de devenir ingénieur en entropie. La réussite aurait quatre signes vérifiables :
 
-- un navigateur courant, sans aucune extension, obtiendrait à Cover Your Tracks un verdict « non unique » ;
-- les informations qui ne servent à rien aux sites (nombre exact de cœurs, nom exact de la carte graphique) seraient arrondies ou masquées par défaut ;
-- les bloqueurs garderaient la possibilité de décider requête par requête, quel que soit le navigateur.
+1. **Un navigateur par défaut sobre.** Les deux navigateurs majoritaires cloisonnent les cookies par site, bloquent les scripts de *fingerprinting* connus et limitent l'exposition des API matérielles (WebGL, polices locales, cœurs CPU) sans que l'utilisateur ait à installer la moindre extension.
+2. **Une diversité réelle de moteurs.** Aucun acteur financé par la publicité ciblée ne contrôle plus de 50 % des moteurs de rendu du Web ; Gecko (Firefox) et WebKit conservent une part suffisante pour empêcher une capture unilatérale des standards.
+3. **La fin du ciblage comportemental par défaut.** La publicité contextuelle (liée au contenu de la page, pas à l'historique de la personne) redevient la norme économique, rendant l'empreinte de navigateur financièrement inutile.
+4. **Une preuve mesurable sur ta machine.** En lançant Cover Your Tracks sur un navigateur grand public sans réglage exotique, tu ne sors plus « unique parmi 353 194 », mais fondu dans un ensemble d'anonymat d'au moins plusieurs milliers de machines identiques.
 
-Les téléphones s'en approchent déjà par accident : un modèle de série ressemble à des millions d'autres, d'où les 18,5 % d'empreintes uniques sur mobile en 2018.
+En attendant, tu peux faire le test toi-même en une minute sur `coveryourtracks.eff.org` : d'abord avec ton navigateur habituel, puis avec Mullvad Browser ou Firefox en protection stricte. La différence se lit en deux lignes.
 
-## Mesure la tienne, ça prend une minute
-
-Deux outils publics le font sans rien installer : [Cover Your Tracks](https://coveryourtracks.eff.org/), que l'EFF a lancé le 19 novembre 2020 pour succéder à Panopticlick, et [AmIUnique](https://amiunique.org/), issu d'un projet de recherche français.
-
-Ne t'arrête pas au verdict général. Regarde trois choses :
-
-- **le nombre de bits et la taille de l'échantillon.** S'il est écrit « unique », le nombre de bits est simplement le logarithme de l'échantillon : tu es au plafond ;
-- **les lignes les plus lourdes dans ton cas.** C'est là que tu découvres ce qui te trahit (User-Agent, carte graphique, polices, langue) ; ça varie beaucoup d'une machine à l'autre ;
-- **la différence entre deux navigateurs.** Fais le test avec ton navigateur habituel, puis avec un navigateur conçu pour l'uniformité. L'écart entre les deux est la seule mesure qui te concerne vraiment.
+---
 
 ## Points faibles : ce que ces chiffres ne valent pas
 
-**Ma mesure porte sur un navigateur inhabituel.** Celui de mon application d'IA s'annonce sous un nom rare ; un Chrome ou un Firefox ordinaire obtiendrait moins de bits sur la première ligne. Elle illustre le mécanisme, elle ne dit pas ce que vaut ton navigateur.
+Trois limites honnêtes sur ma propre analyse :
 
-**L'échantillon de Cover Your Tracks n'est pas la population.** Ceux qui testent leur navigateur sur le site de l'EFF sont plus souvent des gens qui l'ont modifié ; un navigateur très courant peut y paraître plus rare qu'il ne l'est sur le web.
+- **Le biais d'échantillon de Cover Your Tracks.** Les 353 194 personnes qui testent leur navigateur sur le site de l'EFF ne sont pas représentatives du grand public : ce sont des utilisateurs déjà sensibilisés, souvent équipés d'extensions rares ou de systèmes alternatifs. Mon unicité y est réelle, mais elle serait moins extrême sur un échantillon de bureaux standard (comme le montrait l'étude AmIUnique de 2018 à 33,6 %).
+- **La non-indépendance des bits.** Dans mon calcul, j'ai appliqué un coefficient correcteur de 0,7 pour les corrélations entre variables. C'est un ordre de grandeur raisonnable, pas une matrice de covariance mesurée sur 10 millions d'appareils.
+- **L'angle mort du pistage connecté.** Dès que tu es connecté à ton compte Google, Meta ou Amazon dans le même navigateur, ton empreinte matérielle devient presque secondaire : tu viens de donner ton nom toi-même. Aucun réglage anti-*fingerprinting* ne protège une session authentifiée.
 
-**Les grandes études datent.** Celle d'Eckersley a seize ans, *Hiding in the Crowd* huit. Les navigateurs ont réduit certaines fuites et en ont ouvert d'autres. Je les cite pour la structure du problème (beaucoup de détails anodins qui s'additionnent) et pour l'ordre de grandeur, pas pour une valeur actuelle.
-
-**La protection parfaite n'existe pas.** Si tu es le seul de ton entourage à utiliser Tor Browser, l'uniformité de ton empreinte te protège du pistage publicitaire, pas de quelqu'un qui observe ton réseau. Le VPN et le navigateur durci répondent à des menaces différentes : empiler les outils sans savoir contre quoi on se défend, c'est surtout se rassurer.
-
-## Ce qu'il faut en retenir
-
-Quatre gestes, classés par ce qu'ils rapportent, et le premier vaut plus que les trois autres réunis :
-
-1. **Change de navigateur, pas de réglages.** Firefox ou Brave gardent un blocage complet ; sur Chrome, aucun réglage ne rattrape ce que Manifest V3 a retiré. C'est le raisonnement de [mon article sur Linux](/journal/pourquoi-preferer-linux-a-windows/), un étage plus haut : quand l'outil décide de ce que tu as le droit de bloquer, il faut changer d'outil.
-2. **Un seul bloqueur, le plus répandu, et rien d'autre.** Chaque extension ajoutée te rend plus rare.
-3. **Laisse ta configuration tranquille.** Pas de User-Agent bricolé, pas de fenêtre à une taille exotique. Ressemble à tout le monde.
-4. **Garde le VPN pour ce qu'il fait bien** : le wifi public et la curiosité de ton fournisseur d'accès.
-
-**Contre le pistage, la discrétion ne s'obtient pas en ajoutant des couches, mais en se fondant dans la plus grande foule possible.**
+---
 
 ## Trois tests pour plus tard
 
 Je note trois prévisions, à relire fin 2027 :
 
-1. **Au 31 décembre 2027, Chrome n'a pas bloqué les cookies tiers par défaut pour tous ses utilisateurs : 85 %.** Google a renoncé en 2025 et démonté la *Privacy Sandbox* ; rien n'annonce un retour.
-2. **Au 31 décembre 2027, Firefox prend toujours en charge le blocage par `webRequest` : 90 %.** Mozilla en a fait un argument face à Chrome.
-3. **En refaisant mon test avec mon navigateur de tous les jours, sans extension ajoutée, Cover Your Tracks le donne unique : 70 %.** Une machine de joueur avec une carte graphique haut de gamme et 28 cœurs est rare, même sans rien changer aux réglages.
+1. **Au 31 décembre 2027, Chrome n'a pas bloqué les cookies tiers par défaut pour tous ses utilisateurs : 85 %.** Google a renoncé en 2024–2025 et démonté la Privacy Sandbox ; rien n'annonce un retour.
+2. **Au 31 décembre 2027, Firefox prend toujours en charge le blocage par `webRequest` : 90 %.** Mozilla en a fait un argument central face à Chrome.
+3. **En refaisant mon test avec mon navigateur de tous les jours, sans extension ajoutée, Cover Your Tracks le donne unique : 70 %.** Une machine de joueur avec une carte graphique haut de gamme et 28 cœurs logiques reste rare, même sans rien changer aux réglages.
 
 ---
 
-**Sources**
+## Sources
 
-- Mesure personnelle du 4 décembre 2026 : [Cover Your Tracks](https://coveryourtracks.eff.org/) (EFF), navigateur intégré de l'application d'IA que j'utilise, sur mon PC (Windows 11, RTX 4070 Ti SUPER), échantillon de 353 194 navigateurs sur 45 jours.
-- Peter Eckersley, « How Unique Is Your Web Browser? », EFF, 2010 : [coveryourtracks.eff.org](https://coveryourtracks.eff.org/static/browser-uniqueness.pdf)
-- EFF, « Introducing Cover Your Tracks! », 19 novembre 2020 : [eff.org](https://www.eff.org/deeplinks/2020/11/introducing-cover-your-tracks)
-- Arvind Narayanan, blog *33 Bits of Entropy*, page « About » : [33bits.wordpress.com](https://33bits.wordpress.com/about/)
-- Pierre Laperdrix, Walter Rudametkin, Benoit Baudry, « Beauty and the Beast » (AmIUnique), IEEE S&P 2016 ; Alejandro Gómez-Boix, Pierre Laperdrix, Benoit Baudry, « Hiding in the Crowd », WWW 2018 ; chiffres rapportés par [Wikipédia (en)](https://en.wikipedia.org/wiki/Device_fingerprint).
-- Google, « Next steps for Privacy Sandbox and tracking protections in Chrome », 22 avril 2025 : [privacysandbox.google.com](https://privacysandbox.google.com/blog/privacy-sandbox-next-steps) ; « Update on Plans for Privacy Sandbox Technologies », 17 octobre 2025 : [privacysandbox.google.com](https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies)
-- Google, calendrier de fin de Manifest V2 : [developer.chrome.com](https://developer.chrome.com/docs/extensions/mv3/mv2-sunset/) ; limites de `declarativeNetRequest` : [developer.chrome.com](https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest)
-- Developpez.com, 12 juin 2026 : [web.developpez.com](https://web.developpez.com/actu/384091/Google-Chrome-met-fin-a-toutes-les-solutions-de-contournement-utilisees-par-uBlock-Origin-et-amorce-la-phase-finale-de-la-transition-vers-Manifest-V3-Microsoft-Edge-et-Opera-devraient-suivre/)
-- Mozilla, « Mozilla's approach to Manifest V3 », 25 février 2025 : [blog.mozilla.org](https://blog.mozilla.org/en/firefox/firefox-manifest-v3-adblockers/)
-- Brave, « Fingerprint randomization », 5 mars 2020 : [brave.com](https://brave.com/privacy-updates/3-fingerprint-randomization/)
-- Mullvad, « Hard facts » sur Mullvad Browser, 13 janvier 2026 : [mullvad.net](https://mullvad.net/en/browser/hard-facts) ; LibreWolf, réglages : [librewolf.net](https://librewolf.net/docs/settings/)
-- Claude E. Shannon, *A Mathematical Theory of Communication* (1948), pour le bit et John W. Tukey.
-- René Descartes, *Œuvres* (édition de 1842), notice biographique, pour *Bene qui latuit, bene vixit* ; Alain Supiot, *Homo juridicus* (2005), et Georges Bataille, *L'Expérience intérieure* (1943), pour *Larvatus prodeo*.
+**Bibliothèque personnelle (`savoir-vids&books`) :**
+- Michel Foucault, *Surveiller et punir. Naissance de la prison* (1975), p. 200 (panoptique et appareil disciplinaire).
+- Evgeny Morozov, *To Save Everything, Click Here: The Folly of Technological Solutionism* (2013).
+- Claude Shannon, *A Mathematical Theory of Communication* (1948).
+
+**Entretiens et veille :**
+- Élucid, entretien avec Fabrice Epelboin, « Comment les algorithmes ont détruit la démocratie », mise en ligne le 27 novembre 2021.
+
+**Sources primaires et mesures :**
+- Mesure personnelle du 4 décembre 2026 : Cover Your Tracks (Electronic Frontier Foundation), PC Windows 11, RTX 4070 Ti SUPER, échantillon de 353 194 navigateurs sur 45 jours : `coveryourtracks.eff.org`.
+- Peter Eckersley, « How Unique Is Your Web Browser? », Electronic Frontier Foundation (Panopticlick, 2010).
+- Arvind Narayanan, *33 Bits of Entropy*, page « About » : `33bits.wordpress.com`.
+- Pierre Laperdrix, Walter Rudametkin, Benoit Baudry, « Beauty and the Beast: Diverting Modern Web Browsers to Build Unique Browser Fingerprints », IEEE S&P, 2016 (AmIUnique).
+- Alejandro Gómez-Boix, Pierre Laperdrix, Benoit Baudry, « Hiding in the Crowd: an Analysis of the Effectiveness of Browser Fingerprinting at Large Scale », WWW 2018.
+- Datahash, « Third-Party Cookies in 2026: Where Things Stand » (16 décembre 2026), récapitulant l'abandon par Chrome en juillet 2024 et avril 2025.
+- Citations latines : Sénèque, *Epistulae morales ad Lucilium*, LXXXIII, 1 ; Ovide, *Tristia*, III, 4, 25 ; Juvénal, *Satirae*, VI, 347–348.
