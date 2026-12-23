@@ -24,7 +24,7 @@ export const projects = [
     repo: "https://github.com/simon256px/CNRS-flux",
     description:
       "Agrégateur d'actualité scientifique collectant et indexant les flux RSS d'organismes de recherche et de revues spécialisées.",
-    stack: ["Deno 2", "Fresh 2", "Hono", "Deno KV"],
+    stack: ["Bun 1.5", "Hono", "SQLite"],
   },
   {
     index: "03",

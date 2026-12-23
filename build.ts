@@ -154,6 +154,9 @@ interface LayoutOpts {
   description?: string;
   isPost?: boolean;
   nav?: "accueil" | "journal" | "contact";
+  lang?: "fr" | "en";
+  frUrl?: string;
+  enUrl?: string;
   bgVariant?: string;
   bgBlur?: number;
   bgSpeed?: number;
@@ -163,24 +166,33 @@ interface LayoutOpts {
 }
 
 function renderBase(opts: LayoutOpts): string {
-  const desc = opts.description || "Développeur & designer indépendant — j'imagine, je dessine et je code des expériences web sobres et sur mesure, de l'esquisse au déploiement.";
+  const lang = opts.lang ?? "fr";
+  const isEn = lang === "en";
+  const desc = opts.description || (isEn
+    ? "Independent developer & designer — crafting lean, bespoke web experiences from first sketch to deployment."
+    : "Développeur & designer indépendant — j'imagine, je dessine et je code des expériences web sobres et sur mesure, de l'esquisse au déploiement.");
   const pageTitle = opts.isPost ? `${opts.title} — Simon Courtois` : opts.title;
   const navActive = (name: string) => (opts.nav === name ? ' class="active" aria-current="page"' : "");
+  const frUrl = opts.frUrl ?? (opts.nav === "journal" ? "/journal/" : opts.nav === "contact" ? "/contact/" : "/");
+  const enUrl = opts.enUrl ?? (opts.nav === "journal" ? "/en/journal/" : opts.nav === "contact" ? "/en/contact/" : "/en/");
+  const hreflangTags = !opts.isPost
+    ? `<link rel="alternate" hreflang="fr" href="${SITE_URL}${frUrl}">\n<link rel="alternate" hreflang="en" href="${SITE_URL}${enUrl}">\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}${frUrl}">\n`
+    : "";
   return `<!DOCTYPE html>
-<html lang="fr">
+<html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(pageTitle)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="theme-color" content="#0A0A0C">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2016%2016'%3E%3Crect%20width%3D'16'%20height%3D'16'%20fill%3D'%230A0A0C'%2F%3E%3Ccircle%20cx%3D'8'%20cy%3D'8'%20r%3D'4'%20fill%3D'%23D84122'%2F%3E%3C%2Fsvg%3E">
+${hreflangTags}<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2016%2016'%3E%3Crect%20width%3D'16'%20height%3D'16'%20fill%3D'%230A0A0C'%2F%3E%3Ccircle%20cx%3D'8'%20cy%3D'8'%20r%3D'4'%20fill%3D'%23D84122'%2F%3E%3C%2Fsvg%3E">
 <link rel="preload" href="/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" type="application/rss+xml" title="Journal — Simon Courtois" href="/feed.xml">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body class="${opts.isPost ? "is-post" : ""}">
-<a href="#main-content" class="skip-link">Aller au contenu</a>
+<a href="#main-content" class="skip-link">${isEn ? "Skip to content" : "Aller au contenu"}</a>
 <div class="bg bg--${esc(opts.bgVariant ?? "journal")}" aria-hidden="true">
   <canvas id="bg-canvas" data-blur="${opts.bgBlur ?? 18}" data-speed="${opts.bgSpeed ?? 1}" data-opacity="${opts.bgOpacity ?? 0.6}"></canvas>
   <div class="veil-a"></div>
@@ -188,15 +200,20 @@ function renderBase(opts: LayoutOpts): string {
 </div>
 <div class="grain" aria-hidden="true"></div>
 <header class="site-header" id="site-header">
-  <a href="/" class="brand">SC <span class="brand-sep">—</span> ©2026</a>
-  <nav aria-label="Navigation principale">
-    <a href="/"${navActive("accueil")}>ACCUEIL</a>
-    <a href="/journal/"${navActive("journal")}>JOURNAL</a>
-    <a href="/contact/"${navActive("contact")}>CONTACT</a>
-    <a href="https://nocturea.com/" target="_blank" rel="noopener">NOCTUREA ↗</a>
+  <a href="${isEn ? "/en/" : "/"}" class="brand">SC <span class="brand-sep">—</span> ©2026</a>
+  <nav aria-label="${isEn ? "Main navigation" : "Navigation principale"}">
+    <a href="${isEn ? "/en/" : "/"}"${navActive("accueil")}>${isEn ? "HOME" : "ACCUEIL"}</a>
+    <a href="${isEn ? "/en/journal/" : "/journal/"}"${navActive("journal")}>JOURNAL</a>
+    <a href="${isEn ? "/en/contact/" : "/contact/"}"${navActive("contact")}>CONTACT</a>
+    <a href="https://nocturea.com/${isEn ? "" : "fr/"}" target="_blank" rel="noopener">NOCTUREA ↗</a>
     <a href="https://apiculture.simoncourtois.com/" target="_blank" rel="noopener" class="nav-extra">APICULTURE ↗</a>
   </nav>
   <div class="right">
+    <span class="lang-switch" aria-label="${isEn ? "Language" : "Langue"}">
+      <a href="${frUrl}"${!isEn ? ' class="active" aria-current="true"' : ""} hreflang="fr" lang="fr">FR</a>
+      <span class="lang-sep" aria-hidden="true">/</span>
+      <a href="${enUrl}"${isEn ? ' class="active" aria-current="true"' : ""} hreflang="en" lang="en">EN</a>
+    </span>
     <span class="clock">FR — <span class="js-clock">··:··:··</span></span>
   </div>
 </header>
@@ -209,12 +226,12 @@ ${opts.content}
     <span class="footer-sep">·</span>
     <a href="/feed.xml">RSS</a>
     <span class="footer-sep">·</span>
-    <a href="${esc(kofiUrl)}" target="_blank" rel="noopener">SOUTENIR ↗</a>
+    <a href="${esc(kofiUrl)}" target="_blank" rel="noopener">${isEn ? "SUPPORT ↗" : "SOUTENIR ↗"}</a>
   </div>
   <span class="socials">
     ${Object.values(links).map((n) => `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.label.toUpperCase())}</a>`).join("\n    ")}
   </span>
-  <span class="top-link"><a href="#" id="to-top">HAUT ↑</a></span>
+  <span class="top-link"><a href="#" id="to-top">${isEn ? "TOP ↑" : "HAUT ↑"}</a></span>
 </footer>
 <script type="module" src="/js/site.js"></script>
 ${opts.extraScript ? `<script type="module" src="${esc(opts.extraScript)}"></script>\n` : ""}</body>
@@ -720,6 +737,405 @@ ${items}
 `;
 }
 
+
+const PROJECTS_EN = [
+  {
+    index: "01",
+    name: "Nocturea",
+    kind: "INDEPENDENT STUDIO",
+    year: "2026",
+    url: "https://nocturea.com/",
+    description:
+      "Bespoke web design and development studio. Websites and visual identities crafted without templates, from first sketch to deployment.",
+    stack: ["Bespoke", "Design", "Deployment"],
+  },
+  {
+    index: "02",
+    name: "CNRS//FLUX",
+    kind: "OPEN SOURCE TOOL",
+    year: "2026",
+    url: "https://flux.simoncourtois.com/?lang=en",
+    repo: "https://github.com/simon256px/CNRS-flux",
+    description:
+      "Scientific news aggregator collecting and indexing RSS feeds from major research institutions and specialized journals.",
+    stack: ["Bun 1.5", "Hono", "SQLite"],
+  },
+  {
+    index: "03",
+    name: "Apiculture",
+    kind: "FIELD NOTEBOOK",
+    year: "2026",
+    url: "https://apiculture.simoncourtois.com/",
+    description:
+      "Field notes, observations, and practical references dedicated to beekeeping and the living world.",
+    stack: ["Publishing", "Static web"],
+  },
+  {
+    index: "04",
+    name: "simoncourtois.com",
+    kind: "PORTFOLIO & JOURNAL",
+    year: "2026",
+    url: "/en/journal/",
+    repo: "https://github.com/Simon256px/portfolio",
+    description:
+      "This site: static architecture with zero front-end frameworks, a single self-hosted typeface, generative wind background, and long-form essays.",
+    stack: ["Bun", "Vanilla JS", "SQLite"],
+  },
+];
+
+const MONTHS_EN = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December",
+];
+
+function dateLongEn(d: Date): string {
+  return `${MONTHS_EN[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
+}
+
+function formatNumberEn(n: number): string {
+  return Number(n ?? 0).toLocaleString("en-US");
+}
+
+
+function renderHomeEn(posts: Post[]): string {
+  const featured = posts[0];
+  const recents = posts.slice(0, 5);
+  const cats = [...new Set(posts.map((p) => p.category))];
+  const postsIndexJson = JSON.stringify(
+    posts.map((p) => ({
+      slug: p.basename,
+      url: p.url,
+      title: p.title,
+      category: p.category,
+      color: dotColor(p.category),
+      minutes: p.readingTime,
+      date: p.date.toISOString(),
+    }))
+  ).replace(/</g, "\\u003c");
+  const content = `<section class="hero">
+  <div class="hero-top fade d-15">
+    <span>( 01 ) — HOME</span>
+    <span>PORTFOLIO &amp; JOURNAL · 2026</span>
+  </div>
+  <div class="hero-middle">
+    <h1 class="sr-only">Simon Courtois — independent developer and designer</h1>
+    <div class="title-wrap" aria-hidden="true">
+      <canvas id="title-canvas"></canvas>
+    </div>
+    <div class="hint fade d-100">BLOW ON THE PARTICLES</div>
+  </div>
+  <div class="hero-bottom">
+    <div class="avail fade d-45">
+      <div class="avail-label"><span class="pulse-dot"></span>AVAILABLE — FREELANCE &amp; STUDIO</div>
+      <p>Independent developer &amp; designer, founder of <a href="https://nocturea.com/" target="_blank" rel="noopener" class="inline-link">Nocturea</a>. I design and build lean, bespoke websites from the first sketch to deployment.</p>
+    </div>
+    <div class="scroll-cue fade d-7">
+      <span>( SCROLL )</span>
+      <span class="fil"></span>
+    </div>
+    <div class="hero-latest fade d-55">
+      ${featured ? `<span class="hero-latest-label">LATEST ESSAY (FR) · ${dmy(featured.date)}</span>
+      <a href="${esc(featured.url)}" class="hero-latest-link">${esc(featured.title)} ↗</a>` : ""}
+    </div>
+  </div>
+</section>
+
+<section class="home-projects">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="kicker">( 02 ) — WORK &amp; PROJECTS</div>
+        <h2>What I build</h2>
+      </div>
+      <a href="/en/contact/" class="btn-outline">START A PROJECT ↗</a>
+    </div>
+
+    <div class="projects-grid">
+      ${PROJECTS_EN.map((proj) => `<article class="project-card">
+        <div class="project-top">
+          <span class="project-idx">${esc(proj.index)}</span>
+          <span class="project-kind">${esc(proj.kind)}</span>
+          <span class="project-year">${esc(proj.year)}</span>
+        </div>
+        <h3 class="project-name">
+          <a href="${esc(proj.url)}"${proj.url.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>
+            ${esc(proj.name)} <span class="project-arrow">↗</span>
+          </a>
+        </h3>
+        <p class="project-desc">${esc(proj.description)}</p>
+        <div class="project-foot">
+          <div class="project-tags">
+            ${proj.stack.map((tag) => `<span>${esc(tag)}</span>`).join("\n            ")}
+          </div>
+          ${proj.repo ? `<a href="${esc(proj.repo)}" target="_blank" rel="noopener" class="project-repo">CODE ↗</a>` : ""}
+        </div>
+      </article>`).join("\n      ")}
+    </div>
+
+    <div class="principles-bar">
+      <div class="principle">
+        <span class="principle-num">01</span>
+        <div>
+          <h3>Bespoke, zero templates</h3>
+          <p>Every interface starts from its subject, typography, and rhythm — never from a pre-made theme.</p>
+        </div>
+      </div>
+      <div class="principle">
+        <span class="principle-num">02</span>
+        <div>
+          <h3>Lean &amp; resilient</h3>
+          <p>Zero bloat, zero trackers: semantic HTML, native CSS, and a few kilobytes of JS built to age well.</p>
+        </div>
+      </div>
+      <div class="principle">
+        <span class="principle-num">03</span>
+        <div>
+          <h3>One person end to end</h3>
+          <p>Art direction, front-end, back-end, and production deployment handled under one roof.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-journal">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="kicker">( 03 ) — JOURNAL · WRITTEN IN FRENCH</div>
+        <h2>Journal</h2>
+      </div>
+      <a href="/en/journal/" class="btn-outline">VIEW ALL — ( ${pad2(posts.length)} ) ↗</a>
+    </div>
+
+    ${featured ? `<a href="${esc(featured.url)}" class="featured-post">
+      <div class="featured-meta">
+        <span class="featured-badge">FEATURED</span>
+        <span class="cat"><span class="mono-dot" style="background:${dotColor(featured.category)}"></span>${esc(featured.category)}</span>
+        <span>${dateLongEn(featured.date)}</span>
+        <span>${featured.readingTime} MIN READ</span>
+        <span class="lang-badge">FR</span>
+      </div>
+      <h3 class="featured-title">${esc(featured.title)}</h3>
+      ${featured.excerpt ? `<p class="featured-excerpt">${esc(featured.excerpt)}</p>` : ""}
+      <span class="featured-cta">READ ESSAY (FR) ↗</span>
+    </a>` : ""}
+
+    <div class="cols">
+      <div>
+        <div class="col-head"><span>RECENT</span><span>( ${pad2(recents.length)} )</span></div>
+        ${recents.map((p, i) => `<a href="${esc(p.url)}" class="mini-row">
+          <span class="num">${pad2(i + 1)}</span>
+          <span>
+            <span class="title">${esc(p.title)}<span class="lang-badge">FR</span></span>
+            <span class="meta">
+              <span class="mono-dot" style="background:${dotColor(p.category)}"></span>${esc(p.category)} · ${p.readingTime} MIN
+            </span>
+          </span>
+          <span class="side">${dmy(p.date)} ↗</span>
+        </a>`).join("\n        ")}
+      </div>
+      <div>
+        <div class="col-head"><span>MOST LIKED</span><span>( ${pad2(recents.length)} )</span></div>
+        <div id="top-liked">
+          ${recents.map((p, i) => `<a href="${esc(p.url)}" class="mini-row">
+            <span class="num">${pad2(i + 1)}</span>
+            <span>
+              <span class="title">${esc(p.title)}<span class="lang-badge">FR</span></span>
+              <span class="meta">
+                <span class="mono-dot" style="background:${dotColor(p.category)}"></span>${esc(p.category)} · ${p.readingTime} MIN
+              </span>
+            </span>
+            <span class="side"><span class="likes" data-slug="${esc(p.basename)}">—</span> ♥</span>
+          </a>`).join("\n          ")}
+        </div>
+      </div>
+    </div>
+
+    <div class="home-cats">
+      <span class="home-cats-label">JOURNAL TOPICS:</span>
+      ${cats.map((c) => `<a href="/en/journal/?cat=${encodeURIComponent(c)}" class="cat-pill">
+        <span class="mono-dot" style="background:${dotColor(c)}"></span>${esc(c)} (${posts.filter((p) => p.category === c).length})
+      </a>`).join("\n      ")}
+    </div>
+  </div>
+</section>
+
+<script type="application/json" id="posts-index">${postsIndexJson}</script>`;
+
+  return renderBase({
+    title: "Simon Courtois — Developer & Designer",
+    description: "Independent developer & designer — crafting lean, bespoke web experiences from first sketch to deployment.",
+    nav: "accueil",
+    lang: "en",
+    frUrl: "/",
+    enUrl: "/en/",
+    bgVariant: "home",
+    bgBlur: 18,
+    bgSpeed: 1,
+    bgOpacity: 0.92,
+    extraScript: "/js/home.js",
+    content,
+  });
+}
+
+function renderJournalEn(posts: Post[]): string {
+  const cats = [...new Set(posts.map((p) => p.category))];
+  const totalWords = posts.reduce((acc, p) => acc + p.wordCount, 0);
+  const content = `<section class="journal-hero">
+  <div class="wrap">
+    <div class="kicker fade d-1">( 02 ) — JOURNAL · WRITTEN IN FRENCH</div>
+    <div class="head-row">
+      <h1 class="fade d-22">Journal<span class="count">( ${pad2(posts.length)} )</span></h1>
+      <div class="meta-blurb fade d-34">
+        ${formatNumberEn(totalWords)} WORDS ON CODE, LEAN WEB,<br>
+        SECURITY, SCIENCE &amp; PHILOSOPHY · ARTICLES IN FRENCH
+      </div>
+    </div>
+
+    <div class="journal-controls fade d-4">
+      <div class="filters" role="group" aria-label="Filter by category">
+        <button type="button" class="chip active" data-cat="TOUS" aria-pressed="true">
+          ALL ( ${pad2(posts.length)} )
+        </button>
+        ${cats.map((c) => `<button type="button" class="chip" data-cat="${esc(c)}" aria-pressed="false">
+          <span class="mono-dot" style="background:${dotColor(c)}"></span>${esc(c)} ( ${pad2(posts.filter((p) => p.category === c).length)} )
+        </button>`).join("\n        ")}
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <input type="search" id="search" class="search-input" placeholder="Search a title, topic… ( / )" aria-label="Search articles" autocomplete="off">
+          <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>×</button>
+        </div>
+        <div class="toolbar-right">
+          <label class="sort-wrap">
+            <span class="sort-label">SORT:</span>
+            <select id="sort-select" class="sort-select" aria-label="Sort articles">
+              <option value="date-desc">Most recent</option>
+              <option value="likes-desc">Most liked</option>
+              <option value="read-asc">Shortest read</option>
+              <option value="read-desc">Longest read</option>
+            </select>
+          </label>
+          <span class="result-count" id="result-count">${pad2(posts.length)} / ${pad2(posts.length)}</span>
+          <a href="/feed.xml" class="rss-link" title="Journal RSS feed">RSS ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="journal-list">
+  <div class="wrap" id="articles-container">
+    ${posts.map((p, i) => `<a
+      href="${esc(p.url)}"
+      class="article-row"
+      data-slug="${esc(p.basename)}"
+      data-cat="${esc(p.category)}"
+      data-date="${p.date.toISOString()}"
+      data-minutes="${p.readingTime}"
+      data-search="${esc(`${p.title} ${p.excerpt} ${p.category}`)}"
+    >
+      <span class="left">
+        <span class="idx">${pad2(i + 1)}</span>
+        <span>${dmy(p.date)}</span>
+      </span>
+      <span class="article-body">
+        <span class="title">${esc(p.title)}<span class="lang-badge">FR</span></span>
+        ${p.excerpt ? `<span class="excerpt">${esc(p.excerpt)}</span>` : ""}
+      </span>
+      <span class="side">
+        <span class="cat"><span class="mono-dot" style="background:${dotColor(p.category)}"></span>${esc(p.category)}</span>
+        <span class="stats">${p.readingTime} MIN · <span class="likes" data-slug="${esc(p.basename)}">—</span> ♥</span>
+        <span class="arrow">↗</span>
+      </span>
+    </a>`).join("\n    ")}
+    <div class="no-result" id="no-result">
+      NO MATCHING ARTICLES — TRY ANOTHER KEYWORD OR RESET FILTERS.
+    </div>
+  </div>
+</section>`;
+
+  return renderBase({
+    title: "Journal — Simon Courtois",
+    description: "Essays and notes in French on code, lean web, security, science, and philosophy.",
+    nav: "journal",
+    lang: "en",
+    frUrl: "/journal/",
+    enUrl: "/en/journal/",
+    bgVariant: "journal",
+    bgBlur: 20,
+    bgSpeed: 0.8,
+    bgOpacity: 0.5,
+    extraScript: "/js/journal.js",
+    content,
+  });
+}
+
+function renderContactEn(): string {
+  const nets = Object.values(links);
+  const content = `<section class="contact-hero">
+  <div class="wrap">
+    <div class="kicker fade d-1">( 03 ) — CONTACT</div>
+    <h1 class="fade d-22">Let's work<br>together.</h1>
+    <p class="lead fade d-34">A bespoke website, a lean redesign, a visual identity, or simply a chat about code and typography — my door is open.</p>
+
+    <div class="email-block fade d-46">
+      <div class="email-label">DIRECT EMAIL — REPLY WITHIN 24H</div>
+      <div class="email-row">
+        <a href="mailto:${esc(email)}" class="email-link">${esc(email)}<span>↗</span></a>
+      </div>
+      <div class="email-alt">
+        For a studio project via <a href="https://nocturea.com/" target="_blank" rel="noopener">Nocturea ↗</a>:
+        <a href="mailto:${esc(studioEmail)}">${esc(studioEmail)}</a>
+      </div>
+    </div>
+
+    <div class="info-grid fade d-58">
+      <div>
+        <div class="info-label">STATUS</div>
+        <div class="info-value"><span class="pulse-dot"></span>AVAILABLE — PROJECTS &amp; FREELANCE</div>
+      </div>
+      <div>
+        <div class="info-label">BASE</div>
+        <div class="info-value">FRANCE — <span class="js-clock">··:··:··</span></div>
+      </div>
+      <div>
+        <div class="info-label">SETUP</div>
+        <div class="info-value">FREELANCE · NOCTUREA STUDIO</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="networks">
+  <div class="wrap">
+    <div class="col-head"><span>NETWORKS &amp; PROFILES</span><span>( ${pad2(nets.length)} )</span></div>
+    ${nets.map((n, i) => `<a href="${esc(n.url)}" target="_blank" rel="noopener" class="net-row">
+      <span class="num">${pad2(i + 1)}</span>
+      <span class="name">${esc("long" in n && n.long ? n.long : n.label)}</span>
+      <span class="handle">${esc(n.handle)}</span>
+      <span class="arrow">↗</span>
+    </a>`).join("\n    ")}
+  </div>
+</section>`;
+
+  return renderBase({
+    title: "Contact — Simon Courtois",
+    description: "A bespoke web project, freelance mission, or a conversation — my door is open.",
+    nav: "contact",
+    lang: "en",
+    frUrl: "/contact/",
+    enUrl: "/en/contact/",
+    bgVariant: "contact",
+    bgBlur: 18,
+    bgSpeed: 1,
+    bgOpacity: 0.6,
+    content,
+  });
+}
+
 function writeOut(relPath: string, content: string): void {
   const full = join(OUT_DIR, relPath);
   mkdirSync(join(full, ".."), { recursive: true });
@@ -740,6 +1156,9 @@ const posts = loadPosts();
 writeOut("index.html", renderHome(posts));
 writeOut("journal/index.html", renderJournal(posts));
 writeOut("contact/index.html", renderContact());
+writeOut("en/index.html", renderHomeEn(posts));
+writeOut("en/journal/index.html", renderJournalEn(posts));
+writeOut("en/contact/index.html", renderContactEn());
 writeOut("404.html", render404());
 writeOut("feed.xml", renderRss(posts));
 
@@ -748,4 +1167,4 @@ for (let i = 0; i < posts.length; i++) {
 }
 
 const ms = (performance.now() - t0).toFixed(1);
-console.log(`Built ${posts.length} articles + 4 pages + feed.xml into _site/ in ${ms} ms`);
+console.log(`Built ${posts.length} articles + 7 pages (FR/EN) + feed.xml into _site/ in ${ms} ms`);
