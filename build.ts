@@ -664,6 +664,42 @@ function renderContact(): string {
   </div>
 </section>
 
+<section class="contact-form-section">
+  <div class="wrap">
+    <div class="col-head"><span>ÉCRIRE UN MESSAGE</span><span>( DIRECT )</span></div>
+    <form class="form" id="contact-form" method="POST" action="/api/contact" data-site="simoncourtois" data-lang="fr">
+      <input type="hidden" name="site" value="simoncourtois" />
+      <div class="hp-field" aria-hidden="true">
+        <label for="sc-website">Site web</label>
+        <input id="sc-website" type="text" name="website" tabindex="-1" autocomplete="off" />
+      </div>
+      <div class="grid-2">
+        <div class="field">
+          <label for="sc-name">Nom</label>
+          <input id="sc-name" type="text" name="name" required maxlength="120" autocomplete="name" placeholder="Votre nom ou pseudo" />
+        </div>
+        <div class="field">
+          <label for="sc-email">Email</label>
+          <input id="sc-email" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="vous@domaine.fr" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="sc-subject">Sujet <span class="field-opt">(optionnel)</span></label>
+        <input id="sc-subject" type="text" name="subject" maxlength="200" placeholder="Projet web, mission freelance, question…" />
+      </div>
+      <div class="field">
+        <label for="sc-message">Message</label>
+        <textarea id="sc-message" name="message" required minlength="5" maxlength="5000" rows="5" placeholder="Votre message…"></textarea>
+      </div>
+      <p class="form__status" id="form-status" role="status" aria-live="polite" hidden></p>
+      <div class="form__foot">
+        <span class="form__note">Vos coordonnées servent uniquement à vous répondre.</span>
+        <button type="submit" class="btn-solid">Envoyer le message</button>
+      </div>
+    </form>
+  </div>
+</section>
+
 <section class="networks">
   <div class="wrap">
     <div class="col-head"><span>RÉSEAUX &amp; PROFILS</span><span>( ${pad2(nets.length)} )</span></div>
@@ -684,6 +720,7 @@ function renderContact(): string {
     bgBlur: 18,
     bgSpeed: 1,
     bgOpacity: 0.6,
+    extraScript: "/js/contact.js",
     content,
   });
 }
@@ -1109,6 +1146,42 @@ function renderContactEn(): string {
   </div>
 </section>
 
+<section class="contact-form-section">
+  <div class="wrap">
+    <div class="col-head"><span>SEND A MESSAGE</span><span>( DIRECT )</span></div>
+    <form class="form" id="contact-form" method="POST" action="/api/contact" data-site="simoncourtois" data-lang="en">
+      <input type="hidden" name="site" value="simoncourtois" />
+      <div class="hp-field" aria-hidden="true">
+        <label for="sc-website-en">Website</label>
+        <input id="sc-website-en" type="text" name="website" tabindex="-1" autocomplete="off" />
+      </div>
+      <div class="grid-2">
+        <div class="field">
+          <label for="sc-name-en">Name</label>
+          <input id="sc-name-en" type="text" name="name" required maxlength="120" autocomplete="name" placeholder="Your name or handle" />
+        </div>
+        <div class="field">
+          <label for="sc-email-en">Email</label>
+          <input id="sc-email-en" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@domain.com" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="sc-subject-en">Subject <span class="field-opt">(optional)</span></label>
+        <input id="sc-subject-en" type="text" name="subject" maxlength="200" placeholder="Web project, freelance mission, question…" />
+      </div>
+      <div class="field">
+        <label for="sc-message-en">Message</label>
+        <textarea id="sc-message-en" name="message" required minlength="5" maxlength="5000" rows="5" placeholder="Your message…"></textarea>
+      </div>
+      <p class="form__status" id="form-status" role="status" aria-live="polite" hidden></p>
+      <div class="form__foot">
+        <span class="form__note">Your details are used to reply and nothing else.</span>
+        <button type="submit" class="btn-solid">Send message</button>
+      </div>
+    </form>
+  </div>
+</section>
+
 <section class="networks">
   <div class="wrap">
     <div class="col-head"><span>NETWORKS &amp; PROFILES</span><span>( ${pad2(nets.length)} )</span></div>
@@ -1132,6 +1205,7 @@ function renderContactEn(): string {
     bgBlur: 18,
     bgSpeed: 1,
     bgOpacity: 0.6,
+    extraScript: "/js/contact.js",
     content,
   });
 }
