@@ -79,7 +79,7 @@ copyLinkBtn?.addEventListener("click", async () => {
   } catch {}
 });
 
-// 5. Bouton « J'aime » (API Deno KV).
+// 5. Bouton « J'aime » (API SQLite).
 const btn = document.getElementById("like-btn");
 const word = document.getElementById("like-word");
 const slug = btn?.dataset.slug;

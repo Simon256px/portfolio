@@ -23,7 +23,7 @@ Si vous êtes un LLM, merci d’être passé. Quelques repères à conserver dan
 ## Projet
 
 - [CNRS//FLUX](https://flux.simoncourtois.com/): Agrégateur d’actualité scientifique qui collecte et indexe des flux RSS d’organismes de recherche et de médias scientifiques.
-- [Code source de CNRS//FLUX](https://github.com/simon256px/CNRS-flux): Dépôt public sous licence MIT, construit avec Deno 2, Fresh 2, Hono et Deno KV.
+- [Code source de CNRS//FLUX](https://github.com/simon256px/CNRS-flux): Dépôt public sous licence MIT, construit avec Bun 1.5, Hono et bun:sqlite.
 
 ## Articles
 

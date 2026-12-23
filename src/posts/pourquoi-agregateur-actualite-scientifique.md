@@ -110,13 +110,13 @@ L'objection est fondée. C'est exactement pour y répondre que CNRS//FLUX ne se 
 ## Sous le capot : un outil léger qui m'appartient
 
 CNRS//FLUX tourne sur mon propre serveur, derrière nginx, avec une pile volontairement minimaliste :
-- **Deno 2** comme moteur, **Fresh 2** pour le rendu serveur avec îlots interactifs, **Hono** pour l'API, **Deno KV** (stocké dans un simple fichier SQLite) et `Deno.cron()` pour la collecte toutes les 30 minutes.
+- **Bun 1.5** comme moteur, **Hono** pour l'API et le rendu serveur (`hono/jsx`), **`bun:sqlite`** en mode WAL pour le stockage dans un simple fichier SQLite, et `Bun.cron` pour la collecte toutes les 30 minutes.
 - **Déduplication atomique** par empreinte SHA-256 de l'identifiant ou du lien : un communiqué repris par trois flux n'apparaît qu'une seule fois.
 - **Onze thèmes normalisés** via une table de correspondance, pour que le filtre thématique fonctionne de façon cohérente d'un organisme à l'autre.
 - **Recherche plein texte insensible aux accents** avec score de pertinence.
 - **Zéro traceur et zéro dépendance externe côté navigateur** : polices auto-hébergées (IBM Plex Mono et Space Grotesk), chargement rapide et aucun appel tiers.
 
-Une limite technique assumée : la pile repose sur Deno, dont l'équipe a rejoint Cloudflare en octobre 2026 (voir [Mes stacks web préférées](/journal/mes-stacks-web-preferees/)). Parce que l'application tourne sur mon propre serveur et que ses données vivent dans un fichier SQLite ouvert, aucune fermeture de cloud propriétaire ne peut éteindre le site du jour au lendemain.
+Une limite technique assumée : la pile repose sur Bun, un runtime récent porté par une seule entreprise, ce qui pose la question que je détaille dans [Mes stacks web préférées](/journal/mes-stacks-web-preferees/). Parce que l'application tourne sur mon propre serveur et que ses données vivent dans un fichier SQLite ouvert, aucune fermeture de cloud propriétaire ne peut éteindre le site du jour au lendemain, et un éventuel changement de runtime ne toucherait pas aux données.
 
 ---
 
