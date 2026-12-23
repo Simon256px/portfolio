@@ -1,6 +1,6 @@
 # Déploiement sur VPS (Fedora / RHEL / Rocky / Alma) derrière nginx
 
-Le site tourne comme un service Deno écoutant sur `127.0.0.1:8000` (site statique + API likes sur un fichier SQLite via Deno KV). nginx fait le reverse proxy et le HTTPS. À chaque `git push` sur `main`, GitHub Actions se connecte en SSH au VPS et lance `deploy/deploy.sh` (git pull + rebuild + restart).
+Le site tourne comme un service Bun 1.5 écoutant sur `127.0.0.1:8000` (site statique + API likes sur un fichier SQLite, via `bun:sqlite`). nginx fait le reverse proxy et le HTTPS. À chaque `git push` sur `main`, GitHub Actions se connecte en SSH au VPS et lance `deploy/deploy.sh` (git pull + rebuild + restart).
 
 Toutes les commandes ci-dessous sont à lancer **sur le VPS**, en root (ou avec `sudo`), sauf indication contraire.
 
@@ -12,12 +12,12 @@ Toutes les commandes ci-dessous sont à lancer **sur le VPS**, en root (ou avec 
 sudo dnf install -y git unzip nginx certbot python3-certbot-nginx
 ```
 
-Deno, installé à l'échelle système dans `/usr/local` (chemin stable pour le service systemd) :
+Bun 1.5, installé à l'échelle système dans `/usr/local` (chemin stable pour le service systemd) :
 
 ```bash
-curl -fsSL https://deno.land/install.sh | sudo env DENO_INSTALL=/usr/local sh
-deno --version                      # vérifie
-sudo restorecon -v /usr/local/bin/deno   # contexte SELinux correct pour l'exécutable
+curl -fsSL https://bun.sh/install | sudo env BUN_INSTALL=/usr/local bash
+bun --version                       # vérifie
+sudo restorecon -v /usr/local/bin/bun    # contexte SELinux correct pour l'exécutable
 ```
 
 ## 2. Utilisateur et dépôt
@@ -32,7 +32,7 @@ sudo chown deploy:deploy /srv/portfolio
 sudo -u deploy git clone https://github.com/Simon256px/portfolio.git /srv/portfolio
 
 # Premier build + dossier des likes
-sudo -u deploy bash -c 'cd /srv/portfolio && DENO_DIR=/srv/portfolio/.deno /usr/local/bin/deno task build && mkdir -p data'
+sudo -u deploy bash -c 'cd /srv/portfolio && /usr/local/bin/bun run build && mkdir -p data'
 ```
 
 ## 3. Service systemd
@@ -121,10 +121,11 @@ Tester : onglet **Actions** du dépôt → « Déploiement VPS » → **Run work
 ## Dépannage
 
 ```bash
-journalctl -u portfolio -f            # logs du serveur Deno
+journalctl -u portfolio -f            # logs du serveur Bun
 sudo tail -f /var/log/nginx/error.log # logs nginx
 sudo ausearch -m avc -ts recent       # refus SELinux récents (si 502 après config)
 ```
 
-- **502 Bad Gateway** : le service Deno est down (`systemctl status portfolio`) ou SELinux bloque la connexion nginx→8000 (refaire l'étape 4, vérifier avec `ausearch`).
+- **502 Bad Gateway** : le service Bun est down (`systemctl status portfolio`) ou SELinux bloque la connexion nginx→8000 (refaire l'étape 4, vérifier avec `ausearch`).
 - **Les likes ne se sauvegardent pas / repartent à zéro** : vérifier que `/srv/portfolio/data/` existe et appartient à `deploy` ; c'est le seul dossier à sauvegarder pour préserver les compteurs.
+
