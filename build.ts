@@ -205,7 +205,7 @@ ${hreflangTags}<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%
     <a href="${isEn ? "/en/" : "/"}"${navActive("accueil")}>${isEn ? "HOME" : "ACCUEIL"}</a>
     <a href="${isEn ? "/en/journal/" : "/journal/"}"${navActive("journal")}>JOURNAL</a>
     <a href="${isEn ? "/en/contact/" : "/contact/"}"${navActive("contact")}>CONTACT</a>
-    <a href="https://nocturea.com/${isEn ? "" : "fr/"}" target="_blank" rel="noopener">NOCTUREA ↗</a>
+    <a href="https://nocturea.com/${isEn ? "en/" : ""}" target="_blank" rel="noopener">NOCTUREA ↗</a>
     <a href="https://apiculture.simoncourtois.com/" target="_blank" rel="noopener" class="nav-extra">APICULTURE ↗</a>
   </nav>
   <div class="right">
@@ -214,7 +214,7 @@ ${hreflangTags}<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%
       <span class="lang-sep" aria-hidden="true">/</span>
       <a href="${enUrl}"${isEn ? ' class="active" aria-current="true"' : ""} hreflang="en" lang="en">EN</a>
     </span>
-    <span class="clock">FR — <span class="js-clock">··:··:··</span></span>
+    <span class="clock">PARIS — <span class="js-clock">··:··:··</span></span>
   </div>
 </header>
 ${opts.isPost ? '<div class="reading-progress" aria-hidden="true"><div class="reading-progress-bar" id="reading-progress"></div></div>\n' : ""}<main id="main-content">
