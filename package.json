@@ -1,0 +1,10 @@
+{
+  "name": "simoncourtois-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun run build.ts",
+    "start": "bun run serve.ts",
+    "dev": "bun run build.ts && bun run serve.ts"
+  }
+}

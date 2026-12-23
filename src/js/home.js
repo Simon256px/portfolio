@@ -23,12 +23,13 @@ if (box && idx) {
         <span class="num">${String(i + 1).padStart(2, "0")}</span>
         <span>
           <span class="title">${esc(p.title)}</span>
-          <span class="meta">${esc(p.category)} · ${p.minutes} MIN</span>
+          <span class="meta">
+            <span class="mono-dot" style="background:${esc(p.color || "#D84122")}"></span>${esc(p.category)} · ${p.minutes} MIN
+          </span>
         </span>
         <span class="side">${counts[p.slug] ?? 0} ♥</span>
       </a>`).join("");
   } catch {
-    // API indisponible : la liste de repli (articles récents) reste affichée.
     paintCounts({});
   }
 }

@@ -4,8 +4,7 @@
 set -euo pipefail
 
 REPO_DIR=/srv/portfolio
-DENO=/usr/local/bin/deno
-export DENO_DIR="$REPO_DIR/.deno"
+BUN=/usr/local/bin/bun
 
 cd "$REPO_DIR"
 
@@ -14,7 +13,7 @@ git fetch --prune origin
 git reset --hard origin/main
 
 # Reconstruit le site statique dans _site/.
-"$DENO" task build
+"$BUN" run build
 
 # Dossier des likes : hors dépôt, persistant d'un déploiement à l'autre.
 mkdir -p "$REPO_DIR/data"

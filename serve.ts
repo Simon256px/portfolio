@@ -1,34 +1,73 @@
-// Serveur de production (Deno Deploy) et de dev local :
-// - sert le site statique généré par Lume (_site/)
-// - expose l'API likes sur Deno KV
-//
+// Serveur de production et de dev local (Bun 1.5 + bun:sqlite) :
+// - sert le site statique généré dans _site/
+// - expose l'API likes sur SQLite (WAL) :
 //   GET  /api/likes  -> { counts: { "slug": 3, ... } }
 //   POST /api/like   -> body { slug, liked } -> { count, liked }
-//
 // Un like par visiteur : dédoublonnage par empreinte SHA-256(sel + IP + user-agent).
-// L'IP n'est jamais stockée en clair.
 
-import { serveDir } from "jsr:@std/http@1/file-server";
+import { Database } from "bun:sqlite";
+import { existsSync, mkdirSync, statSync } from "node:fs";
+import { dirname, extname, join, resolve } from "node:path";
 
-// KV_PATH : chemin du fichier SQLite des likes sur le VPS (sur Deno Deploy, laisser vide → KV managé).
-const kv = await Deno.openKv(Deno.env.get("KV_PATH") || undefined);
-const SALT = Deno.env.get("LIKE_SALT") ?? "simoncourtois-likes-v1";
+const SITE_DIR = resolve(import.meta.dir, "_site");
+const DB_PATH = process.env.DB_PATH || join(process.env.DATA_DIR || join(import.meta.dir, "data"), "likes.sqlite");
+const SALT = process.env.LIKE_SALT ?? "simoncourtois-likes-v1";
 const SLUG_RE = /^[a-z0-9][a-z0-9-]{0,99}$/;
-const HOSTNAME = Deno.env.get("HOST") || undefined; // 127.0.0.1 derrière nginx, sinon toutes interfaces
-const PORT = Number(Deno.env.get("PORT") ?? 8000);
+const HOSTNAME = process.env.HOST || "0.0.0.0";
+const PORT = Number(process.env.PORT ?? 8000);
 
-// Derrière nginx, l'IP réelle du client arrive dans X-Real-IP / X-Forwarded-For ;
-// remoteAddr vaudrait 127.0.0.1 pour tout le monde et ne distinguerait pas les visiteurs.
-function clientIp(req: Request, info: Deno.ServeHandlerInfo): string {
+mkdirSync(dirname(DB_PATH), { recursive: true });
+const db = new Database(DB_PATH, { create: true });
+db.exec(`
+  PRAGMA journal_mode = WAL;
+  PRAGMA synchronous = NORMAL;
+  CREATE TABLE IF NOT EXISTS counts (
+    slug TEXT PRIMARY KEY,
+    count INTEGER NOT NULL DEFAULT 0
+  );
+  CREATE TABLE IF NOT EXISTS votes (
+    slug TEXT NOT NULL,
+    fp TEXT NOT NULL,
+    PRIMARY KEY (slug, fp)
+  );
+`);
+
+const stmtAllCounts = db.query<{ slug: string; count: number }, []>("SELECT slug, count FROM counts");
+const stmtHasVote = db.query<{ ok: number }, [string, string]>("SELECT 1 AS ok FROM votes WHERE slug = ? AND fp = ?");
+const stmtGetCount = db.query<{ count: number }, [string]>("SELECT count FROM counts WHERE slug = ?");
+const stmtInsertVote = db.query("INSERT OR IGNORE INTO votes (slug, fp) VALUES (?, ?)");
+const stmtDeleteVote = db.query("DELETE FROM votes WHERE slug = ? AND fp = ?");
+const stmtUpsertCount = db.query("INSERT INTO counts (slug, count) VALUES (?, ?) ON CONFLICT(slug) DO UPDATE SET count = excluded.count");
+
+const toggleLikeTx = db.transaction((slug: string, fp: string, liked: boolean): number => {
+  const has = Boolean(stmtHasVote.get(slug, fp));
+  const current = stmtGetCount.get(slug)?.count ?? 0;
+  if (liked === has) return current;
+  const next = liked ? current + 1 : Math.max(0, current - 1);
+  if (liked) stmtInsertVote.run(slug, fp);
+  else stmtDeleteVote.run(slug, fp);
+  stmtUpsertCount.run(slug, next);
+  return next;
+});
+
+function getCounts(): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const row of stmtAllCounts.all()) {
+    counts[row.slug] = row.count;
+  }
+  return counts;
+}
+
+function clientIp(req: Request, server: ReturnType<typeof Bun.serve>): string {
   const real = req.headers.get("x-real-ip");
   if (real) return real.trim();
   const fwd = req.headers.get("x-forwarded-for");
   if (fwd) return fwd.split(",")[0].trim();
-  return (info.remoteAddr as Deno.NetAddr).hostname ?? "";
+  return server.requestIP(req)?.address ?? "";
 }
 
-async function fingerprint(req: Request, info: Deno.ServeHandlerInfo): Promise<string> {
-  const ip = clientIp(req, info);
+async function fingerprint(req: Request, server: ReturnType<typeof Bun.serve>): Promise<string> {
+  const ip = clientIp(req, server);
   const ua = req.headers.get("user-agent") ?? "";
   const data = new TextEncoder().encode(`${SALT}|${ip}|${ua}`);
   const digest = await crypto.subtle.digest("SHA-256", data);
@@ -42,85 +81,106 @@ function json(data: unknown, status = 200): Response {
   });
 }
 
-async function slugExists(slug: string): Promise<boolean> {
+function slugExists(slug: string): boolean {
+  return existsSync(join(SITE_DIR, "journal", slug, "index.html"));
+}
+
+const MIME: Record<string, string> = {
+  ".html": "text/html; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".js": "text/javascript; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+  ".xml": "application/rss+xml; charset=utf-8",
+  ".txt": "text/plain; charset=utf-8",
+  ".woff2": "font/woff2",
+  ".svg": "image/svg+xml",
+  ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
+  ".ico": "image/x-icon",
+};
+
+function cacheControlFor(ext: string): string {
+  if ([".css", ".js", ".woff2", ".png", ".jpg", ".jpeg", ".svg", ".webp", ".ico"].includes(ext)) {
+    return "public, max-age=604800";
+  }
+  return "no-cache";
+}
+
+function serveStatic(pathname: string): Response {
+  let decoded: string;
   try {
-    await Deno.stat(`_site/journal/${slug}/index.html`);
-    return true;
+    decoded = decodeURIComponent(pathname);
   } catch {
-    return false;
+    return new Response("Bad Request", { status: 400 });
   }
-}
-
-async function getCounts(): Promise<Record<string, number>> {
-  const counts: Record<string, number> = {};
-  for await (const e of kv.list<bigint>({ prefix: ["count"] })) {
-    counts[String(e.key[1])] = Number(e.value);
+  const candidate = resolve(SITE_DIR, "." + decoded);
+  if (!candidate.startsWith(SITE_DIR)) {
+    return new Response("Forbidden", { status: 403 });
   }
-  return counts;
-}
-
-async function toggleLike(slug: string, fp: string, liked: boolean): Promise<number> {
-  const voteKey = ["vote", slug, fp];
-  const countKey = ["count", slug];
-  for (let attempt = 0; attempt < 5; attempt++) {
-    const [vote, count] = await kv.getMany<[boolean, bigint]>([voteKey, countKey]);
-    const current = count.value ?? 0n;
-    if (liked === Boolean(vote.value)) return Number(current); // déjà dans l'état voulu
-    const next = liked ? current + 1n : (current > 0n ? current - 1n : 0n);
-    const tx = kv.atomic().check(vote).check(count).set(countKey, next);
-    if (liked) tx.set(voteKey, true);
-    else tx.delete(voteKey);
-    const res = await tx.commit();
-    if (res.ok) return Number(next);
-  }
-  throw new Error("conflit KV persistant");
-}
-
-Deno.serve({ hostname: HOSTNAME, port: PORT }, async (req: Request, info: Deno.ServeHandlerInfo) => {
-  const url = new URL(req.url);
-
-  if (url.pathname === "/api/likes" && req.method === "GET") {
-    return json({ counts: await getCounts() });
-  }
-
-  if (url.pathname === "/api/like" && req.method === "POST") {
-    let body: { slug?: unknown; liked?: unknown };
-    try {
-      body = await req.json();
-    } catch {
-      return json({ error: "corps JSON invalide" }, 400);
+  let filePath: string | null = null;
+  if (existsSync(candidate)) {
+    const st = statSync(candidate);
+    if (st.isDirectory()) {
+      if (!decoded.endsWith("/")) {
+        return Response.redirect(`${pathname}/`, 301);
+      }
+      const idx = join(candidate, "index.html");
+      if (existsSync(idx)) filePath = idx;
+    } else if (st.isFile()) {
+      filePath = candidate;
     }
-    const slug = String(body.slug ?? "");
-    const liked = Boolean(body.liked);
-    if (!SLUG_RE.test(slug) || !(await slugExists(slug))) {
-      return json({ error: "article inconnu" }, 404);
+  }
+  if (!filePath) {
+    const notFound = join(SITE_DIR, "404.html");
+    if (existsSync(notFound)) {
+      return new Response(Bun.file(notFound), {
+        status: 404,
+        headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" },
+      });
     }
-    const fp = await fingerprint(req, info);
-    try {
-      const count = await toggleLike(slug, fp, liked);
+    return new Response("404 Not Found", { status: 404 });
+  }
+  const ext = extname(filePath).toLowerCase();
+  return new Response(Bun.file(filePath), {
+    status: 200,
+    headers: {
+      "content-type": MIME[ext] ?? "application/octet-stream",
+      "cache-control": cacheControlFor(ext),
+    },
+  });
+}
+
+const server = Bun.serve({
+  hostname: HOSTNAME,
+  port: PORT,
+  async fetch(req, srv) {
+    const url = new URL(req.url);
+    if (url.pathname === "/api/likes" && req.method === "GET") {
+      return json({ counts: getCounts() });
+    }
+    if (url.pathname === "/api/like" && req.method === "POST") {
+      let body: { slug?: unknown; liked?: unknown };
+      try {
+        body = (await req.json()) as { slug?: unknown; liked?: unknown };
+      } catch {
+        return json({ error: "corps JSON invalide" }, 400);
+      }
+      const slug = String(body.slug ?? "");
+      const liked = Boolean(body.liked);
+      if (!SLUG_RE.test(slug) || !slugExists(slug)) {
+        return json({ error: "article inconnu" }, 404);
+      }
+      const fp = await fingerprint(req, srv);
+      const count = toggleLikeTx(slug, fp, liked);
       return json({ count, liked });
-    } catch {
-      return json({ error: "réessaie dans un instant" }, 503);
     }
-  }
-
-  // Site statique
-  const res = await serveDir(req, { fsRoot: "_site", quiet: true });
-  if (res.status === 404) {
-    try {
-      const page = await Deno.readFile("_site/404.html");
-      return new Response(page, { status: 404, headers: { "content-type": "text/html; charset=utf-8" } });
-    } catch {
-      return res;
+    if (req.method !== "GET" && req.method !== "HEAD") {
+      return new Response("Method Not Allowed", { status: 405 });
     }
-  }
-  // Cache raisonnable : HTML court, assets plus long (les woff2/js changent rarement).
-  const ct = res.headers.get("content-type") ?? "";
-  if (res.ok) {
-    res.headers.set(
-      "cache-control",
-      ct.includes("text/html") ? "public, max-age=300" : "public, max-age=86400",
-    );
-  }
-  return res;
+    return serveStatic(url.pathname);
+  },
 });
+
+console.log(`Portfolio Bun server listening on http://${server.hostname}:${server.port}`);

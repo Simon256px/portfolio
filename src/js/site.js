@@ -1,4 +1,4 @@
-// Commun à toutes les pages : fond animé, horloge (heure française), retour en haut.
+// Commun à toutes les pages : fond animé, horloge (heure française), thème Nuit/Papier, en-tête, retour en haut.
 import { createFlowField } from "/js/flow-field.js";
 
 const bg = document.getElementById("bg-canvas");
@@ -8,6 +8,14 @@ if (bg) {
     speed: parseFloat(bg.dataset.speed ?? "1"),
     opacity: parseFloat(bg.dataset.opacity ?? "0.9"),
   });
+}
+
+// En-tête : léger fond dépoli au défilement.
+const header = document.getElementById("site-header");
+if (header) {
+  const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 18);
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
 }
 
 // Horloge — mise en pause quand l'onglet est caché (sobriété).
